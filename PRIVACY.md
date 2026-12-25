@@ -26,6 +26,17 @@ Futhok is a keyboard for Android with offline voice dictation and translation. I
 
 The keyboard and the voice features run in parts of the app that Android blocks from the internet. One separate part can connect, for one purpose: downloading the voice models, and only when you ask for them. The files come from Hugging Face (huggingface.co), whose servers see your internet address and which files you fetch, as any download does. Futhok sends nothing about you or your typing.
 
+The files that can be downloaded, and nothing else:
+
+| Model | Used for | Made by | Fetched from |
+| --- | --- | --- | --- |
+| Parakeet TDT 0.6B v3 | Turning speech into text | NVIDIA | huggingface.co/litert-community/parakeet-tdt-0.6b-v3, and its word list from huggingface.co/nvidia/parakeet-tdt-0.6b-v3 |
+| Gemma 4 E2B | Tidying dictated text, and translating | Google | huggingface.co/litert-community/gemma-4-E2B-it-litert-lm |
+| Fun-ASR-Nano | Spoken Chinese, only if you add it | FunAudioLLM, Tongyi Lab | huggingface.co/litert-community/Fun-ASR-Nano-2512 |
+| Phonon 2.5 English | Speech to text, only if Parakeet doesn't work on your phone and you accept the offer | FermionResearch | huggingface.co/litert-community/Phonon-2.5-English |
+
+These are files of numbers that Futhok runs itself. They are not services: once downloaded they work with no connection, in the parts of Futhok that Android blocks from the internet, and their makers receive nothing from your phone. Futhok checks each file against a signed list before using it.
+
 **Report a Problem** opens a page on GitHub in your browser, with your Futhok version, Android version and phone model filled in for you to read first. Nothing is sent unless you submit the report there, under GitHub's own privacy policy.
 
 ## Sharing

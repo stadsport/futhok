@@ -28,6 +28,24 @@ Futhok is free. There is no subscription and no account, and there are no server
 
 How it treats your data, in full: [Privacy Policy](PRIVACY.md).
 
+## The Models
+
+Futhok downloads these only when you ask, from Hugging Face, and checks every file against a signed list before using it. Nothing else is downloaded, and none of them is needed for typing.
+
+| Model | What it does | Made by | Download | License |
+| --- | --- | --- | --- | --- |
+| [Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | Turns speech into text | NVIDIA | 615 MB | CC BY 4.0 |
+| [Gemma 4 E2B](https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm) | Tidies dictated text; translates | Google | 2.5 GB | Apache 2.0 |
+| [Fun-ASR-Nano](https://huggingface.co/litert-community/Fun-ASR-Nano-2512) | Optional: spoken Chinese | FunAudioLLM, Tongyi Lab | 1.3 GB | Apache 2.0 |
+| [Phonon 2.5 English](https://huggingface.co/litert-community/Phonon-2.5-English) | Speech to text, offered only if Parakeet doesn't work on your phone | FermionResearch | 926 MB | CC BY 4.0 |
+
+All four are the LiteRT builds published by litert-community. There are two bundles to pick from:
+
+- **Standard:** Parakeet and Gemma, 3.1 GB, for phones with about 8 GB of memory. Dictation with cleanup, and the translator.
+- **Lite:** Parakeet alone, 615 MB, for phones with about 6 GB. Dictation without cleanup.
+
+Speech is told from silence by [Silero VAD](https://github.com/snakers4/silero-vad) (MIT), which is small enough to ship inside the app. The models run on your phone's processor or graphics chip with Google's LiteRT and LiteRT-LM.
+
 ## Report a Problem
 
 In Futhok, open its settings and choose **Report a Problem** (it is also in the layout editor). That opens a new report here with your Futhok version, Android version and phone model filled in. Or [open a report yourself](../../issues/new).
