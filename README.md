@@ -26,6 +26,8 @@ Layout features like an ergonomic tilted split on large displays, a keyboard you
 
 Futhok is free. There is no subscription and no account, and there are no servers storing your data, because none is collected. Futhok was designed with one goal above all: to be the best keyboard on Android.
 
+How it treats your data, in full: [Privacy Policy](PRIVACY.md).
+
 ## Report a Problem
 
 In Futhok, open its settings and choose **Report a Problem** (it is also in the layout editor). That opens a new report here with your Futhok version, Android version and phone model filled in. Or [open a report yourself](../../issues/new).

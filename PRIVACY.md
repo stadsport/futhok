@@ -1,0 +1,55 @@
+# Futhok Privacy Policy
+
+Last updated: 24 December 2026
+
+Futhok is a keyboard for Android with offline voice dictation and translation. It is made by the developer of this repository (GitHub: stadsport).
+
+**In short: Futhok collects nothing. What you type, say, copy or translate stays on your phone. There are no accounts, ads, analytics or crash reports, and no servers that receive your data.**
+
+## What Futhok can access, and what it does with it
+
+**What you type.** It is never sent anywhere and never written to logs. To improve suggestions, Futhok remembers words you type and averages of where your taps land, in its own private storage on your phone. Both can be turned off in its settings (Learn from Your Typing, Adapt to Where You Tap). In password fields, and in fields that ask keyboards not to learn, such as incognito tabs, it shows no suggestions and learns nothing.
+
+**The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in.
+
+**Cleanup and translation.** If you use them, a second model on your phone tidies dictated text or translates the text in the translator's box. It runs in a part of Futhok that Android blocks from the internet. The texts are held only in memory.
+
+**Reading aloud.** The translator's speakers read a text aloud only when you tap one. For that, Futhok hands the text to your phone's text-to-speech app, which is usually Google's. Futhok asks it to use only voices on the phone and not to go online, but that app is not part of Futhok and has its own privacy policy.
+
+**The clipboard.** Futhok looks at what you copy only if you turn on Clipboard History, which is off unless you do. It then keeps the last 20 texts for an hour each, in memory only.
+
+**Your personal dictionary.** Words you add go into Android's own personal dictionary, which other keyboards on your phone can read too.
+
+**Contacts, location, photos, files.** Futhok does not ask for them.
+
+## The internet
+
+The keyboard and the voice features run in parts of the app that Android blocks from the internet. One separate part can connect, for one purpose: downloading the voice models, and only when you ask for them. The files come from Hugging Face (huggingface.co), whose servers see your internet address and which files you fetch, as any download does. Futhok sends nothing about you or your typing.
+
+**Report a Problem** opens a page on GitHub in your browser, with your Futhok version, Android version and phone model filled in for you to read first. Nothing is sent unless you submit the report there, under GitHub's own privacy policy.
+
+## Sharing
+
+Futhok shares no data with anyone, including its developer. There is nothing to share.
+
+## Keeping and deleting
+
+Everything Futhok remembers is on your phone: learned words, where your taps land, your Names & Terms, your settings and the downloaded models. It is left out of phone backups and transfers. You can erase the learned words in Futhok's settings under Data & Privacy, and removing the app or clearing its data in Android's settings deletes everything. As no data reaches the developer, there is nothing for the developer to delete.
+
+## Security
+
+Learned words are kept in storage that Android encrypts and keeps locked until you first unlock the phone after it starts. Model downloads use HTTPS, and every file is checked against a signed list before it is used.
+
+## Children
+
+Futhok is not aimed at children, and collects no data from anyone.
+
+## Changes
+
+Changes to this policy appear on this page, with a new date.
+
+## Contact
+
+Questions about privacy: contact@mhallenir.com.
+
+You can also [open an issue](../../issues/new) in this repository. Issues are public, so don't include anything private there.
