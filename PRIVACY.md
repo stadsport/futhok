@@ -10,7 +10,7 @@ Futhok is a keyboard for Android with offline voice dictation and translation. I
 
 **What you type.** It is never sent anywhere and never written to logs. To improve suggestions, Futhok remembers words you type and averages of where your taps land, in its own private storage on your phone. Both can be turned off in its settings (Learn from Your Typing, Adapt to Where You Tap). In password fields, and in fields that ask keyboards not to learn, such as incognito tabs, it shows no suggestions and learns nothing.
 
-**The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in.
+**The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. If you are still speaking when you let go or tap, it hears out the word, a fifth of a second. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in.
 
 **Cleanup and translation.** If you use them, a second model on your phone tidies dictated text or translates the text in the translator's box. It runs in a part of Futhok that Android blocks from the internet. The texts are held only in memory.
 
