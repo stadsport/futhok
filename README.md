@@ -1,6 +1,8 @@
 # Futhok
 
-Futhok is a fresh re-imagining of the smartphone keyboard for Android. Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, and ship an autocorrect that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
+Futhok is a predictive software keyboard for Android which features adaptive autocorrect, swipe/glide/gesture typing, split wide layouts with an optional, adjustable ergonomic tilt, a layout editor, completely offline voice dictation with smart formatting and cleanup support, a built-in, in-line translator with both voice dictation and text-to-speech, and full TalkBack accessibility support. Aside from downloading its voice models during setup, Futhok operates completely offline, it does not store or track any of your data (including voice data), does not require a login, it contains no ads, it is open source, and it is free forever.
+
+Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, do who-knows-what with your voice, and ship an autocorrect system that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
 
 Futhok is in testing. This repository holds its source code, and is where its problems are reported and tracked.
 
@@ -14,13 +16,15 @@ Typing never needs the models or the internet at all.
 
 The same on-device models translate without leaving the keyboard or your app: type or dictate in one language and insert it in another, or have either side read aloud by your phone's own speech engine. Translation works between English and Spanish, French and Chinese today, with more languages to come. An optional third model handles spoken Chinese, for those who need it.
 
+If you can speak more than one of the supported languages, natively or not, your feedback would be greatly appreciated.
+
 ## Actually Smart
 
-Futhok's autocorrect learns where your fingers naturally land on your screen and adjusts to it, and you can tune it by hand. Its predictions look at the words around the one you are typing, weigh them against the likely picks, and learn from your corrections. None of this uses a cloud service or a language model: your typing stays in the keyboard.
+Futhok's autocorrect learns where your fingers naturally land on your screen and adjusts to you, and you can tune this calibration by hand. Its predictions look at the words around the one you are typing, weigh them against the likely picks, and learn from your corrections. None of this uses a cloud service or a language model: your typing stays in the keyboard.
 
 ## Flexibility
 
-Layout features like an ergonomic tilted split on large displays, a keyboard you can resize and move, and keys you can widen, move or remove make Futhok truly *your* keyboard.
+Layout features like an ergonomic tilted split on large displays, a keyboard you can resize and move, and keys you can widen, move or remove make Futhok truly *your* keyboard. The system keys, like the Voice Input (Microphone) and Translate keys, can be re-positioned, including into the keyboard itself. Adjust troublesome function keys you hit by accident, put the mic key where it's easier to reach, or remove the emoji kit completely. 
 
 ## No Catch
 
@@ -44,7 +48,7 @@ All four are the LiteRT builds published by litert-community. There are two bund
 - **Standard:** Parakeet and Gemma, 3.1 GB, for phones with about 8 GB of memory. Dictation with cleanup, and the translator.
 - **Lite:** Parakeet alone, 615 MB, for phones with about 6 GB. Dictation without cleanup.
 
-Speech is told from silence by [Silero VAD](https://github.com/snakers4/silero-vad) (MIT), which is small enough to ship inside the app. The models run on your phone's processor or graphics chip with Google's LiteRT and LiteRT-LM.
+Speech is told from silence by [Silero VAD](https://github.com/snakers4/silero-vad) (MIT), which is small enough to ship inside the app. The models run on your phone's processor or graphics chip with Google's LiteRT and LiteRT-LM. 
 
 ## Report a Problem
 
