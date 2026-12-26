@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="suggestions_strip_edit_chip" type="id" />
+    <!-- Screen reader actions on a key in the placement editor. -->
+    <item name="flow_action_remove" type="id" />
+    <item name="flow_action_left" type="id" />
+    <item name="flow_action_right" type="id" />
+    <item name="flow_action_bar" type="id" />
+</resources>

@@ -1,0 +1,49 @@
+[versions]
+agp = "9.5.3"
+# Overrides the Kotlin compiler built into AGP; LiteRT 2.5 needs 2.4 or newer.
+kotlin = "2.4.21"
+compileSdk = "36"
+targetSdk = "36"
+minSdk = "31"
+junit = "4.13.2"
+orgJson = "20250517"
+# Lint's version is AGP's plus 23.0.0.
+lint = "32.5.3"
+androidxCore = "1.17.0"
+androidxAnnotation = "1.9.1"
+androidxCustomview = "1.1.0"
+jsr305 = "3.0.2"
+litert = "2.5.0"
+qnnRuntime = "2.53.0"
+litertlm = "0.21.0"
+# Settings screen (Compose, Material 3).
+composeBom = "2026.06.01"
+activityCompose = "1.13.1"
+
+[libraries]
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+androidx-core = { module = "androidx.core:core", version.ref = "androidxCore" }
+androidx-annotation = { module = "androidx.annotation:annotation", version.ref = "androidxAnnotation" }
+androidx-customview = { module = "androidx.customview:customview", version.ref = "androidxCustomview" }
+jsr305 = { module = "com.google.code.findbugs:jsr305", version.ref = "jsr305" }
+litert = { module = "com.google.ai.edge.litert:litert-ynnpack", version.ref = "litert" }
+litert-gpu = { module = "com.google.ai.edge.litert:litert-gpu", version.ref = "litert" }
+litert-npu-qualcomm = { module = "com.google.ai.edge.litert:litert-npu-runtime-qualcomm", version.ref = "litert" }
+litertlm-android = { module = "com.google.ai.edge.litertlm:litertlm-android", version.ref = "litertlm" }
+qnn-runtime = { module = "com.qualcomm.qti:qnn-runtime", version.ref = "qnnRuntime" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+org-json = { module = "org.json:json", version.ref = "orgJson" }
+junit = { module = "junit:junit", version.ref = "junit" }
+lint-api = { module = "com.android.tools.lint:lint-api", version.ref = "lint" }
+lint-checks = { module = "com.android.tools.lint:lint-checks", version.ref = "lint" }
+lint-tests = { module = "com.android.tools.lint:lint-tests", version.ref = "lint" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

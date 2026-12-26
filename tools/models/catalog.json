@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "minAppVersion": 1,
+  "files": {
+    "parakeet-v3-5s-int8": ["litert-community/parakeet-tdt-0.6b-v3", "parakeet_tdt_0.6b_v3_5s_i8_stateful.tflite"],
+    "parakeet-v3-tokenizer": ["nvidia/parakeet-tdt-0.6b-v3", "tokenizer.json"],
+    "gemma-4-e2b": ["litert-community/gemma-4-E2B-it-litert-lm", "gemma-4-E2B-it.litertlm"],
+    "phonon-encoder-int8": ["litert-community/Phonon-2.5-English", "phonon25en_encoder_i8.tflite"],
+    "phonon-decoder-int8": ["litert-community/Phonon-2.5-English", "phonon25en_decoder_i8.tflite"],
+    "phonon-mel-5s": ["litert-community/Phonon-2.5-English", "phonon25en_mel_5s.tflite"],
+    "phonon-mel-10s": ["litert-community/Phonon-2.5-English", "phonon25en_mel_10s.tflite"],
+    "phonon-mel-15s": ["litert-community/Phonon-2.5-English", "phonon25en_mel_15s.tflite"],
+    "fun-asr-nano": ["litert-community/Fun-ASR-Nano-2512", "Fun-ASR-Nano-2512.litertlm"]
+  },
+  "models": {
+    "parakeet-v3": {
+      "name": "Parakeet TDT 0.6B v3",
+      "role": "speech",
+      "engine": "parakeet",
+      "backends": ["cpu"],
+      "files": ["parakeet-v3-5s-int8", "parakeet-v3-tokenizer"],
+      "licence": "CC BY 4.0",
+      "attribution": "NVIDIA. Converted to LiteRT by litert-community."
+    },
+    "phonon-2.5-en": {
+      "name": "Phonon 2.5 English",
+      "role": "speech",
+      "engine": "phonon",
+      "backends": ["cpu"],
+      "files": ["phonon-encoder-int8", "phonon-decoder-int8", "phonon-mel-5s", "phonon-mel-10s", "phonon-mel-15s", "parakeet-v3-tokenizer"],
+      "licence": "CC BY 4.0",
+      "attribution": "FermionResearch, based on NVIDIA Parakeet TDT 0.6B v3. Converted to LiteRT by litert-community."
+    },
+    "gemma-4-e2b": {
+      "name": "Gemma 4 E2B",
+      "role": "cleanup",
+      "engine": "litert-lm",
+      "backends": ["gpu", "cpu"],
+      "files": ["gemma-4-e2b"],
+      "licence": "Apache 2.0",
+      "attribution": "Google. Converted to LiteRT-LM by litert-community."
+    },
+    "fun-asr-nano": {
+      "name": "Fun-ASR-Nano",
+      "role": "speech",
+      "engine": "fun-asr",
+      "backends": ["gpu", "cpu"],
+      "files": ["fun-asr-nano"],
+      "licence": "Apache 2.0",
+      "attribution": "FunAudioLLM, Tongyi Lab, based on Qwen3-0.6B. Converted to LiteRT-LM by litert-community."
+    }
+  },
+  "bundles": {
+    "default": {
+      "models": ["parakeet-v3", "gemma-4-e2b"],
+      "fallbacks": ["phonon-2.5-en"],
+      "minRamMb": 7000
+    },
+    "lite": {
+      "models": ["parakeet-v3"],
+      "fallbacks": ["phonon-2.5-en"],
+      "minRamMb": 5000
+    }
+  },
+  "languages": {
+    "zh": {"model": "fun-asr-nano", "minRamMb": 10000}
+  }
+}

@@ -1,0 +1,2766 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 9.5.3" type="baseline" client="gradle" dependencies="false" name="AGP (9.5.3)" variant="all" version="9.5.3">
+
+    <issue
+        id="OnClick"
+        message="Corresponding method handler &apos;`public void onClickDeny(android.view.View)`&apos; not found"
+        errorLine1="            android:onClick=&quot;onClickDeny&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/download_over_metered.xml"
+            line="64"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="OnClick"
+        message="Corresponding method handler &apos;`public void onClickAllow(android.view.View)`&apos; not found"
+        errorLine1="            android:onClick=&quot;onClickAllow&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/download_over_metered.xml"
+            line="73"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="MissingPermission"
+        message="Missing permissions required by ConnectivityManager.getActiveNetworkInfo: android.permission.ACCESS_NETWORK_STATE"
+        errorLine1="                manager.getActiveNetworkInfo().getType() == ConnectivityManager.TYPE_MOBILE,"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/ConnectivityManagerCompatUtils.java"
+            line="33"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="MissingSuperCall"
+        message="Overriding method should call `super.onFinishInflate`"
+        errorLine1="    protected void onFinishInflate() {"
+        errorLine2="                   ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="164"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="MissingSuperCall"
+        message="Overriding method should call `super.onFinishInflate`"
+        errorLine1="    protected void onFinishInflate() {"
+        errorLine2="                   ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/InputView.java"
+            line="43"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="MissingSuperCall"
+        message="Overriding method should call `super.onBindDialogView`"
+        errorLine1="    protected void onBindDialogView(final View view) {"
+        errorLine2="                   ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/SeekBarDialogPreference.java"
+            line="99"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="WrongCommentType"
+        message="This block comment looks like it was intended to be a javadoc comment"
+        errorLine1=" * A utility class for {@link InputMethodManager}. Unlike {@link RichInputMethodManager}, this"
+        errorLine2="                       ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/UncachedInputMethodManagerUtils.java"
+            line="25"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="MissingClass"
+        message="Class referenced in the layout file, `com.android.inputmethod.dictionarypack.DictionaryDownloadProgressBar`, was not found in the project or the libraries"
+        errorLine1="      &lt;com.android.inputmethod.dictionarypack.DictionaryDownloadProgressBar"
+        errorLine2="      ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="69"
+            column="7"/>
+    </issue>
+
+    <issue
+        id="MissingClass"
+        message="Class referenced in the layout file, `com.android.inputmethod.dictionarypack.ButtonSwitcher`, was not found in the project or the libraries"
+        errorLine1="  &lt;com.android.inputmethod.dictionarypack.ButtonSwitcher"
+        errorLine2="  ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="79"
+            column="3"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `emoji_nature` has an inconsistent number of items (178 in `values-v19/emoji-categories.xml`, 143 in `values-v18/emoji-categories.xml`)"
+        errorLine1="    &lt;array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/emoji-categories.xml"
+            line="35"
+            column="5"
+            message="Declaration with array size (1)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18/emoji-categories.xml"
+            line="20"
+            column="5"
+            message="Declaration with array size (143)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19/emoji-categories.xml"
+            line="20"
+            column="5"
+            message="Declaration with array size (178)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `emoji_symbols` has an inconsistent number of items (224 in `values-v19/emoji-categories.xml`, 185 in `values-v18/emoji-categories.xml`)"
+        errorLine1="    &lt;array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/emoji-categories.xml"
+            line="41"
+            column="5"
+            message="Declaration with array size (34)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18/emoji-categories.xml"
+            line="203"
+            column="5"
+            message="Declaration with array size (185)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19/emoji-categories.xml"
+            line="203"
+            column="5"
+            message="Declaration with array size (224)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `emoji_faces` has an inconsistent number of items (153 in `values-v19/emoji-categories.xml`, 127 in `values-v18/emoji-categories.xml`)"
+        errorLine1="    &lt;array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/emoji-categories.xml"
+            line="80"
+            column="5"
+            message="Declaration with array size (2)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18/emoji-categories.xml"
+            line="432"
+            column="5"
+            message="Declaration with array size (127)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19/emoji-categories.xml"
+            line="432"
+            column="5"
+            message="Declaration with array size (153)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `emoji_objects` has an inconsistent number of items (162 in `values-v19/emoji-categories.xml`, 153 in `values-v18/emoji-categories.xml`)"
+        errorLine1="    &lt;array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/emoji-categories.xml"
+            line="87"
+            column="5"
+            message="Declaration with array size (8)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18/emoji-categories.xml"
+            line="590"
+            column="5"
+            message="Declaration with array size (153)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19/emoji-categories.xml"
+            line="590"
+            column="5"
+            message="Declaration with array size (162)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `emoji_places` has an inconsistent number of items (127 in `values-v19/emoji-categories.xml`, 91 in `values-v18/emoji-categories.xml`)"
+        errorLine1="    &lt;array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/emoji-categories.xml"
+            line="100"
+            column="5"
+            message="Declaration with array size (2)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18/emoji-categories.xml"
+            line="757"
+            column="5"
+            message="Declaration with array size (91)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19/emoji-categories.xml"
+            line="757"
+            column="5"
+            message="Declaration with array size (127)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `keyboard_heights` has an inconsistent number of items (5 in `values/keyboard-heights.xml`, 6 in `values-land/keyboard-heights.xml`)"
+        errorLine1="    &lt;string-array name=&quot;keyboard_heights&quot; translatable=&quot;false&quot;>"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/keyboard-heights.xml"
+            line="23"
+            column="5"
+            message="Declaration with array size (5)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-land/keyboard-heights.xml"
+            line="23"
+            column="5"
+            message="Declaration with array size (6)"/>
+    </issue>
+
+    <issue
+        id="InconsistentArrays"
+        message="Array `touch_position_correction_data_holo` has an inconsistent number of items (9 in `values/touch-position-correction.xml`, 0 in `values-sw600dp/touch-position-correction.xml`)"
+        errorLine1="    &lt;string-array"
+        errorLine2="    ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/touch-position-correction.xml"
+            line="39"
+            column="5"
+            message="Declaration with array size (9)"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sw600dp/touch-position-correction.xml"
+            line="39"
+            column="5"
+            message="Declaration with array size (0)"/>
+    </issue>
+
+    <issue
+        id="ResourceType"
+        message="Expected resource of type drawable"
+        errorLine1="        mWelcomeImageView.setImageResource(R.raw.setup_welcome_image);"
+        errorLine2="                                           ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/setup/SetupWizardActivity.java"
+            line="381"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="AnnotateVersionCheck"
+        message="This field should be annotated with `ChecksSdkIntAtLeast(api=Build.VERSION_CODES.JELLY_BEAN)`"
+        errorLine1="    public static final boolean IS_SHORTCUT_API_SUPPORTED ="
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/userdictionary/UserDictionarySettings.java"
+            line="51"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="        prefEditor.commit();"
+        errorLine2="                   ~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/BackupAgent.java"
+            line="55"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ApplySharedPref"
+        message="Consider using `apply()` instead; `commit` writes its data to persistent storage immediately, whereas `apply` will handle it in the background"
+        errorLine1="            editor.commit();"
+        errorLine2="                   ~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/Settings.java"
+            line="455"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="CustomViewStyleable"
+        message="By convention, the custom view (`EmojiPalettesView`) and the declare-styleable (`KeyboardView`) should have the same name (various editor features rely on this convention)"
+        errorLine1="                R.styleable.KeyboardView, defStyle, R.style.KeyboardView);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="101"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="CustomViewStyleable"
+        message="By convention, the custom view (`KeyboardView`) and the declare-styleable (`Keyboard_Key`) should have the same name (various editor features rely on this convention)"
+        errorLine1="                R.styleable.Keyboard_Key, defStyle, R.style.KeyboardView);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/KeyboardView.java"
+            line="160"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="CustomViewStyleable"
+        message="By convention, the custom view (`SuggestionStripView`) and the declare-styleable (`Keyboard`) should have the same name (various editor features rely on this convention)"
+        errorLine1="                R.styleable.Keyboard, defStyle, R.style.SuggestionStripView);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/suggestions/SuggestionStripView.java"
+            line="176"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead"
+        errorLine1="        return String.format(&quot;%s (offset=%d, length=%d)&quot;, mFilename, mOffset, mLength);"
+        errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/AssetFileAddress.java"
+            line="68"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="        putWordIntoValidSpellingWordCache(&quot;unlearnFromUserHistory&quot;, word.toLowerCase());"
+        errorLine2="                                                                         ~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/DictionaryFacilitatorImpl.java"
+            line="609"
+            column="74"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                BinaryDictionaryGetter.ID_CATEGORY_SEPARATOR + locale.toString().toLowerCase();"
+        errorLine2="                                                                                 ~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/DictionaryInfoUtils.java"
+            line="406"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead"
+        errorLine1="                sb.append(String.format(&quot;%4f&quot;, a[i][j])).append(&apos; &apos;);"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/internal/MatrixUtils.java"
+            line="160"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="ValidFragment"
+        message="The default constructor must be public"
+        errorLine1="    private AboutPreferences() {"
+        errorLine2="            ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/about/AboutPreferences.java"
+            line="25"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="WrongConstant"
+        message="Must be one or more of: AccessibilityEvent.TYPE_VIEW_CLICKED, AccessibilityEvent.TYPE_VIEW_LONG_CLICKED, AccessibilityEvent.TYPE_VIEW_SELECTED, AccessibilityEvent.TYPE_VIEW_FOCUSED, AccessibilityEvent.TYPE_VIEW_TEXT_CHANGED, AccessibilityEvent.TYPE_WINDOW_STATE_CHANGED, AccessibilityEvent.TYPE_NOTIFICATION_STATE_CHANGED, AccessibilityEvent.TYPE_VIEW_HOVER_ENTER, AccessibilityEvent.TYPE_VIEW_HOVER_EXIT, AccessibilityEvent.TYPE_TOUCH_EXPLORATION_GESTURE_START, AccessibilityEvent.TYPE_TOUCH_EXPLORATION_GESTURE_END, AccessibilityEvent.TYPE_WINDOW_CONTENT_CHANGED, AccessibilityEvent.TYPE_VIEW_SCROLLED, AccessibilityEvent.TYPE_VIEW_TEXT_SELECTION_CHANGED, AccessibilityEvent.TYPE_ANNOUNCEMENT, AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUSED, AccessibilityEvent.TYPE_VIEW_ACCESSIBILITY_FOCUS_CLEARED, AccessibilityEvent.TYPE_VIEW_TEXT_TRAVERSED_AT_MOVEMENT_GRANULARITY, AccessibilityEvent.TYPE_GESTURE_DETECTION_START, AccessibilityEvent.TYPE_GESTURE_DETECTION_END, AccessibilityEvent.TYPE_TOUCH_INTERACTION_START, AccessibilityEvent.TYPE_TOUCH_INTERACTION_END, AccessibilityEvent.TYPE_WINDOWS_CHANGED, AccessibilityEvent.TYPE_VIEW_CONTEXT_CLICKED, AccessibilityEvent.TYPE_ASSIST_READING_CONTEXT, AccessibilityEvent.TYPE_SPEECH_STATE_CHANGE, AccessibilityEvent.TYPE_VIEW_TARGETED_BY_SCROLL"
+        errorLine1="            event.setEventType(AccessibilityEventCompat.TYPE_ANNOUNCEMENT);"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/accessibility/AccessibilityUtils.java"
+            line="225"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="AppBundleLocaleChanges"
+        message="Found dynamic locale changes, but did not find corresponding Play Core library calls for downloading languages and splitting by language is not disabled in the `bundle` configuration"
+        errorLine1="                conf.locale = newLocale;"
+        errorLine2="                     ~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/RunInLocale.java"
+            line="44"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="                R.layout.emoji_keyboard_tab_icon, null);"
+        errorLine2="                                                  ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="153"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="                R.layout.input_view, null);"
+        errorLine2="                                     ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/KeyboardSwitcher.java"
+            line="470"
+            column="38"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="            final View divider = inflater.inflate(R.layout.suggestion_divider, null);"
+        errorLine2="                                                                               ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/suggestions/SuggestionStripView.java"
+            line="153"
+            column="80"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        mMoreSuggestionsContainer = inflater.inflate(R.layout.more_suggestions, null);"
+        errorLine2="                                                                                ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/suggestions/SuggestionStripView.java"
+            line="164"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        mRootView = inflater.inflate(R.layout.user_dictionary_add_word_fullscreen, null);"
+        errorLine2="                                                                                   ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/userdictionary/UserDictionaryAddWordFragment.java"
+            line="71"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="UnspecifiedRegisterReceiverFlag"
+        message="`mDictionaryDumpBroadcastReceiver` is missing `RECEIVER_EXPORTED` or `RECEIVER_NOT_EXPORTED` flag for unprotected broadcasts registered for com.android.inputmethod.latin.DICT_DUMP"
+        errorLine1="            registerReceiver(mDictionaryDumpBroadcastReceiver, dictDumpFilter);"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/LatinIME.java"
+            line="627"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnspecifiedRegisterReceiverFlag"
+        message="`mHideSoftInputReceiver` is missing `RECEIVER_EXPORTED` or `RECEIVER_NOT_EXPORTED` flag for unprotected broadcasts registered for com.android.inputmethod.latin.HIDE_SOFT_INPUT"
+        errorLine1="            registerReceiver(mHideSoftInputReceiver, hideSoftInputFilter,"
+        errorLine2="            ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/LatinIME.java"
+            line="636"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of `compileSdk` than 36 is available: 37"
+        errorLine1="    compileSdk = libs.versions.compileSdk.get().toInt()"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="10"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ParcelClassLoader"
+        message="Passing null here (to use the default class loader) will not work if you are restoring your own classes. Consider using for example `getClass().getClassLoader()` instead."
+        errorLine1="            mSubtype = (InputMethodSubtype)source.readParcelable(null);"
+        errorLine2="                                                  ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/CustomInputStylePreference.java"
+            line="239"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            if ((resId = res.getIdentifier("
+        errorLine2="                             ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/DictionaryInfoUtils.java"
+            line="362"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        if ((resId = res.getIdentifier(dictLanguage, &quot;raw&quot;, resourcePackageName(res))) != 0) {"
+        errorLine2="                         ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/DictionaryInfoUtils.java"
+            line="370"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        return res.getIdentifier(DEFAULT_MAIN_DICT + DecoderSpecificConstants.DECODER_DICT_SUFFIX,"
+        errorLine2="                   ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/DictionaryInfoUtils.java"
+            line="389"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        final int resId = resources.getIdentifier(resourceName, &quot;string&quot;, resourcePackageName);"
+        errorLine2="                                    ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/accessibility/KeyCodeDescriptionMapper.java"
+            line="341"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        final int resId = resources.getIdentifier(resourceName, &quot;string&quot;, resourcePackageName);"
+        errorLine2="                                    ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/accessibility/KeyCodeDescriptionMapper.java"
+            line="362"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            return resources.getIdentifier(keyboardLayoutSetName, &quot;xml&quot;, packageName);"
+        errorLine2="                             ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/KeyboardLayoutSet.java"
+            line="396"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="                    final int resId = res.getIdentifier(name, &quot;string&quot;, resourcePackageName);"
+        errorLine2="                                          ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/internal/KeyboardTextsSet.java"
+            line="143"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            final int resId = res.getIdentifier(resourceName, null, DictionaryInfoUtils.resourcePackageName(res));"
+        errorLine2="                                  ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="109"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            final int noLanguageResId = res.getIdentifier("
+        errorLine2="                                            ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="113"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            final int resId = res.getIdentifier(resourceName, null, DictionaryInfoUtils.resourcePackageName(res));"
+        errorLine2="                                  ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="124"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            final int resId = res.getIdentifier(resourceName, null, DictionaryInfoUtils.resourcePackageName(res));"
+        errorLine2="                                  ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="133"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            final int resIdWithLayout = res.getIdentifier("
+        errorLine2="                                            ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="137"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.LOLLIPOP)` instead of `@TargetApi` to propagate the requirement to callers of `wrap`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/CursorAnchorInfoCompatWrapper.java"
+            line="53"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.LOLLIPOP)` instead of `@TargetApi` to propagate the requirement to users of `RealWrapper`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/CursorAnchorInfoCompatWrapper.java"
+            line="115"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.LOLLIPOP)` instead of `@TargetApi` to propagate the requirement to callers of `extractFromTextViewInternal`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/CursorAnchorInfoUtils.java"
+            line="111"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.JELLY_BEAN)` instead of `@TargetApi` to propagate the requirement to callers of `addWordWithShortcut`"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.JELLY_BEAN)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/UserDictionaryCompatUtils.java"
+            line="43"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UseRequiresApi"
+        message="Use `@RequiresApi(Build.VERSION_CODES.LOLLIPOP)` instead of `@TargetApi` to propagate the requirement to users of `ViewOutlineProviderCompatUtilsLXX`"
+        errorLine1="@TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/ViewOutlineProviderCompatUtilsLXX.java"
+            line="28"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ok&quot; is usually capitalized as &quot;OK&quot;"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F44C&quot; msgid=&quot;6018158317875730340&quot;>&quot;‎‏‎‎‎‎‎‏‎‏‏‏‎‎‎‎‎‎‏‏‎‏‎‏‏‏‏‏‏‏‏‏‏‏‎‏‎‎‏‏‏‎‎‎‎‏‎‎‏‏‎‎‏‎‏‏‎‎‎‏‏‎‏‎‏‏‎‎‎‎‏‏‎‎‎‎‏‎‏‏‏‎‎‏‎‏‏‏‏‎‏‎‎‏‎‎‎Ok hand sign‎‏‎‎‏‎&quot;&lt;/string>"
+        errorLine2="                                                                                                                                                                    ~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-en-rXC/strings-emoji-descriptions.xml"
+            line="546"
+            column="165"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F4B4&quot; msgid=&quot;2652803024069937514&quot;>&quot;Yen işaretli kağıt para&quot;&lt;/string>"
+        errorLine2="                                                                                ~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-tr/strings-emoji-descriptions.xml"
+            line="758"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F4B5&quot; msgid=&quot;4378410583257891813&quot;>&quot;Dolar işaretli kağıt para&quot;&lt;/string>"
+        errorLine2="                                                                                  ~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-tr/strings-emoji-descriptions.xml"
+            line="759"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F4B6&quot; msgid=&quot;5175774728594603305&quot;>&quot;Avro işaretli kağıt para&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-tr/strings-emoji-descriptions.xml"
+            line="760"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;kağıt&quot; is a common misspelling; did you mean &quot;kâğıt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F4B7&quot; msgid=&quot;1665790943033847714&quot;>&quot;Sterlin işaretli kağıt para&quot;&lt;/string>"
+        errorLine2="                                                                                    ~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-tr/strings-emoji-descriptions.xml"
+            line="761"
+            column="85"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F550&quot; msgid=&quot;6098013184710144117&quot;>&quot;Ziffernblatt mit der Anzeige ein Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="910"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F551&quot; msgid=&quot;1427285234083976194&quot;>&quot;Ziffernblatt mit der Anzeige zwei Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="911"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F552&quot; msgid=&quot;3750844961374899910&quot;>&quot;Ziffernblatt mit der Anzeige drei Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="912"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F553&quot; msgid=&quot;4518902667380290550&quot;>&quot;Ziffernblatt mit der Anzeige vier Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="913"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F554&quot; msgid=&quot;7954521308893019419&quot;>&quot;Ziffernblatt mit der Anzeige fünf Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="914"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F555&quot; msgid=&quot;7266065069476515223&quot;>&quot;Ziffernblatt mit der Anzeige sechs Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="915"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F556&quot; msgid=&quot;8358126030596055922&quot;>&quot;Ziffernblatt mit der Anzeige sieben Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="916"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F557&quot; msgid=&quot;1738780751884900157&quot;>&quot;Ziffernblatt mit der Anzeige acht Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="917"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F558&quot; msgid=&quot;822582310012532765&quot;>&quot;Ziffernblatt mit der Anzeige neun Uhr&quot;&lt;/string>"
+        errorLine2="                                                                  ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="918"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F559&quot; msgid=&quot;6717202971884415508&quot;>&quot;Ziffernblatt mit der Anzeige zehn Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="919"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55A&quot; msgid=&quot;3635905508626817456&quot;>&quot;Ziffernblatt mit der Anzeige elf Uhr&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="920"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55B&quot; msgid=&quot;859050622219774489&quot;>&quot;Ziffernblatt mit der Anzeige zwölf Uhr&quot;&lt;/string>"
+        errorLine2="                                                                  ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="921"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55C&quot; msgid=&quot;8876157153293231832&quot;>&quot;Ziffernblatt mit der Anzeige ein Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="922"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55D&quot; msgid=&quot;2041288832225085676&quot;>&quot;Ziffernblatt mit der Anzeige zwei Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="923"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55E&quot; msgid=&quot;2186224650628444012&quot;>&quot;Ziffernblatt mit der Anzeige drei Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="924"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F55F&quot; msgid=&quot;5830949157146064138&quot;>&quot;Ziffernblatt mit der Anzeige vier Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="925"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F560&quot; msgid=&quot;4060702734147930038&quot;>&quot;Ziffernblatt mit der Anzeige fünf Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="926"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F561&quot; msgid=&quot;1751757258307850897&quot;>&quot;Ziffernblatt mit der Anzeige sechs Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="927"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F562&quot; msgid=&quot;1774949151958528947&quot;>&quot;Ziffernblatt mit der Anzeige sieben Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="928"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;ok&quot; is usually capitalized as &quot;OK&quot;"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F646&quot; msgid=&quot;2455154490399418271&quot;>&quot;‎‏‎‎‎‎‎‏‎‏‏‏‎‎‎‎‎‎‏‏‎‏‎‏‏‏‏‏‏‏‏‏‎‏‎‎‎‏‎‎‎‎‏‎‎‏‎‎‏‏‏‎‏‏‎‎‎‎‎‎‎‎‎‎‏‎‎‎‏‎‎‏‏‏‏‎‏‏‎‎‏‏‎‎‏‏‏‏‎‎‏‏‏‏‏‎Face with ok gesture‎‏‎‎‏‎&quot;&lt;/string>"
+        errorLine2="                                                                                                                                                                             ~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-en-rXC/strings-emoji-descriptions.xml"
+            line="928"
+            column="174"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F563&quot; msgid=&quot;2288870491890950390&quot;>&quot;Ziffernblatt mit der Anzeige acht Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="929"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F564&quot; msgid=&quot;4715438063720291047&quot;>&quot;Ziffernblatt mit der Anzeige neun Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="930"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F565&quot; msgid=&quot;5198480427022583961&quot;>&quot;Ziffernblatt mit der Anzeige zehn Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="931"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F566&quot; msgid=&quot;12259668499809183&quot;>&quot;Ziffernblatt mit der Anzeige elf Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                 ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="932"
+            column="66"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ziffernblatt&quot; is a common misspelling; did you mean &quot;Zifferblatt&quot;?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F567&quot; msgid=&quot;4876209451832068677&quot;>&quot;Ziffernblatt mit der Anzeige zwölf Uhr dreißig&quot;&lt;/string>"
+        errorLine2="                                                                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings-emoji-descriptions.xml"
+            line="933"
+            column="68"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;Ok&quot; is usually capitalized as &quot;OK&quot;"
+        errorLine1="     &lt;string name=&quot;spoken_emoji_1F44C&quot;>Ok hand sign&lt;/string>"
+        errorLine2="                                       ~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/strings-emoji-descriptions.xml"
+            line="1062"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="Typos"
+        message="&quot;ok&quot; is usually capitalized as &quot;OK&quot;"
+        errorLine1="     &lt;string name=&quot;spoken_emoji_1F646&quot;>Face with ok gesture&lt;/string>"
+        errorLine2="                                                 ~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/strings-emoji-descriptions.xml"
+            line="1826"
+            column="50"/>
+    </issue>
+
+    <issue
+        id="ChromeOsAbiSupport"
+        message="Missing x86_64 ABI support for ChromeOS"
+        errorLine1="            abiFilters += listOf(&quot;arm64-v8a&quot;)"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="build.gradle.kts"
+            line="16"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="UnsafeImplicitIntentLaunch"
+        message="The intent action `com.android.inputmethod.latin.DICT_DUMP (used to send a broadcast)` matches the intent filter of a non-exported receiver, registered via a call to `Context.registerReceiver`, or similar. If you are trying to invoke this specific receiver via the action then you should use `Intent.setPackage(&lt;APPLICATION_ID>)`."
+        errorLine1="            final Intent intent = new Intent("
+        errorLine2="                                  ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/DebugSettingsFragment.java"
+            line="109"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/accessibility/AccessibilityUtils.java"
+            line="224"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN &amp;&amp;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/AdditionalSubtypeUtils.java"
+            line="184"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (isEmojiCapable &amp;&amp; Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {"
+        errorLine2="                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/AdditionalSubtypeUtils.java"
+            line="189"
+            column="31"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="            || Build.VERSION.SDK_INT &lt;= Build.VERSION_CODES.JELLY_BEAN_MR2;"
+        errorLine2="               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/CorrectionSettingsFragment.java"
+            line="60"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 21"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/CursorAnchorInfoCompatWrapper.java"
+            line="53"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 21"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/CursorAnchorInfoCompatWrapper.java"
+            line="115"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 21"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/CursorAnchorInfoUtils.java"
+            line="111"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN_MR1) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/InputMethodSubtypeCompatUtils.java"
+            line="44"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="                || Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.JELLY_BEAN_MR1) {"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/InputMethodSubtypeCompatUtils.java"
+            line="66"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/InputMethodSubtypeCompatUtils.java"
+            line="90"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.KITKAT) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/LatinIME.java"
+            line="812"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/NotificationCompatUtils.java"
+            line="76"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt;= Build.VERSION_CODES.LOLLIPOP_MR1) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/permissions/PermissionsUtil.java"
+            line="80"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="            Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/PreferencesSettingsFragment.java"
+            line="44"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.JELLY_BEAN) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/RichInputConnection.java"
+            line="1003"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt;= Build.VERSION_CODES.KITKAT) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/RichInputMethodManager.java"
+            line="502"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt; Build.VERSION_CODES.LOLLIPOP) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/SettingsFragment.java"
+            line="96"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="                &amp;&amp; Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN;"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/SettingsValues.java"
+            line="142"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="160"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/SubtypeLocaleUtils.java"
+            line="260"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is never &lt; 31"
+        errorLine1="        if (Build.VERSION.SDK_INT &lt;= Build.VERSION_CODES.KITKAT) {"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/settings/TwoStatePreferenceHelper.java"
+            line="36"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 16"
+        errorLine1="    @TargetApi(Build.VERSION_CODES.JELLY_BEAN)"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/UserDictionaryCompatUtils.java"
+            line="43"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 31"
+        errorLine1="            Build.VERSION.SDK_INT >= Build.VERSION_CODES.JELLY_BEAN;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/userdictionary/UserDictionarySettings.java"
+            line="52"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="Unnecessary; `SDK_INT` is always >= 21"
+        errorLine1="@TargetApi(Build.VERSION_CODES.LOLLIPOP)"
+        errorLine2="~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/compat/ViewOutlineProviderCompatUtilsLXX.java"
+            line="28"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v17`) is unnecessary; `minSdkVersion` is 31. Merge all the resources in this folder into `values`.">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v17"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v18`) is unnecessary; `minSdkVersion` is 31. Merge all the resources in this folder into `values`.">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v18"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v19`) is unnecessary; `minSdkVersion` is 31. Merge all the resources in this folder into `values`.">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v19"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v21`) is unnecessary; `minSdkVersion` is 31. Merge all the resources in this folder into `values`.">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-v21"/>
+    </issue>
+
+    <issue
+        id="ObsoleteSdkInt"
+        message="This folder configuration (`v16`) is unnecessary; `minSdkVersion` is 31. Merge all the resources in this folder into `xml`.">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/xml-v16"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `AccessibilityUtils` which has field `mContext` pointing to `Context`); this is a memory leak"
+        errorLine1="    private static final AccessibilityUtils sInstance = new AccessibilityUtils();"
+        errorLine2="            ~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/accessibility/AccessibilityUtils.java"
+            line="46"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `KeyboardSwitcher` which has field `mMainKeyboardFrame` pointing to `View`); this is a memory leak"
+        errorLine1="    private static final KeyboardSwitcher sInstance = new KeyboardSwitcher();"
+        errorLine2="            ~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/KeyboardSwitcher.java"
+            line="71"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `PermissionsManager` which has field `mContext` pointing to `Context`); this is a memory leak"
+        errorLine1="    private static PermissionsManager sInstance;"
+        errorLine2="            ~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/permissions/PermissionsManager.java"
+            line="43"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="Do not place Android context classes in static fields (static reference to `RichInputMethodManager` which has field `mContext` pointing to `Context`); this is a memory leak"
+        errorLine1="    private static final RichInputMethodManager sInstance = new RichInputMethodManager();"
+        errorLine2="            ~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/RichInputMethodManager.java"
+            line="64"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="This `AsyncTask` class should be static or leaks might occur (anonymous android.os.AsyncTask)"
+        errorLine1="        new AsyncTask&lt;Void, Void, Void>() {"
+        errorLine2="        ^">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/RichInputMethodManager.java"
+            line="594"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="StaticFieldLeak"
+        message="This field leaks a context object"
+        errorLine1="    private Context mContext;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/utils/TargetPackageInfoGetterTask.java"
+            line="41"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `?android:attr/selectableItemBackground` with a theme that also paints a background (inferred theme is `@android:style/Theme.Holo`)"
+        errorLine1="    android:background=&quot;?android:attr/selectableItemBackground&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="27"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/setup_background` with a theme that also paints a background (inferred theme is `@style/Theme_Translucent_NoTitleBar`)"
+        errorLine1="    android:background=&quot;@color/setup_background&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/setup_wizard.xml"
+            line="25"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F3FB&quot; msgid=&quot;2951799345051803841&quot;>&quot;‎‏‎‎‎‎‎‏‎‏‏‏‎‎‎‎‎‎‏‏‎‏‎‏‏‏‏‏‏‏‏‏‎‏‎‏‎‎‎‏‏‏‏‎‏‏‎‏‏‏‎‎‏‎‏‏‏‎‏‏‏‎‏‎‏‏‏‎‎‏‎‎‎‎‎‏‎‏‏‎‎‏‎‎‎‎‎‏‏‎‎‎‎‎‏‎Emoji modifier Fitzpatrick type-1-2‎‏‎‎‏‎&quot;&lt;/string>"
+        errorLine2="                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-en-rXC/strings-emoji-descriptions.xml"
+            line="465"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;spoken_emoji_1F3FB&quot; msgid=&quot;2951799345051803841&quot;>&quot;ਇਮੋਜੀ ਸੋਧਕ Fitzpatrick ਕਿਸਮ-1-2&quot;&lt;/string>"
+        errorLine2="                                                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-pa/strings-emoji-descriptions.xml"
+            line="549"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="     &lt;string name=&quot;spoken_emoji_1F3FB&quot;>Emoji modifier Fitzpatrick type-1-2&lt;/string>"
+        errorLine2="                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values/strings-emoji-descriptions.xml"
+            line="900"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;should_download_over_metered_prompt&quot; msgid=&quot;2055970799464394373&quot;>&quot;Det valgte sprog på din mobilenhed har en tilgængelig ordbog.&amp;lt;br/&amp;gt; Vi anbefaler, at du &amp;lt;b&amp;gt;downloader&amp;lt;/b&amp;gt; ordbogen &lt;xliff:g id=&quot;LANGUAGE_NAME&quot;>%1$s&lt;/xliff:g> for at forbedre din skriveoplevelse.&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; Downloaden kan tage 1-2 minutter via 3G. Der opkræves muligvis et gebyr, hvis du ikke har et &amp;lt;b&amp;gt;ubegrænset dataabonnement&amp;lt;/b&amp;gt;.&amp;lt;br/&amp;gt; Hvis du ikke er sikker på, hvilket dataabonnement du har, anbefaler vi, at du finder en Wi-Fi-forbindelse for at starte automatisk download.&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; Tip! Du kan downloade og fjerne ordbøger ved at gå til &amp;lt;b&amp;gt;Sprog og indtastning&amp;lt;/b&amp;gt; i menuen &amp;lt;b&amp;gt;Indstillinger&amp;lt;/b&amp;gt; på din mobilenhed.&quot;&lt;/string>"
+        errorLine2="                                                                                                                                                                                                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-da/strings.xml"
+            line="186"
+            column="246"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;should_download_over_metered_prompt&quot; msgid=&quot;2055970799464394373&quot;>&quot;Таны мобайл төхөөрөмждөө сонгосон хэлний толь бичиг боломжтой байна.&amp;lt;br/&amp;gt; Та бичих хэрэглээгээ сайжруулахын тулд &lt;xliff:g id=&quot;LANGUAGE_NAME&quot;>%1$s&lt;/xliff:g> толийг &amp;lt;b&amp;gt;татах&amp;lt;/b&amp;amp;gt-г зөвлөж байна.&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; 3G-р татахад 1-2 минут болно. Танд &amp;lt;b&amp;gt;хязгааргүй дата хэрэглээ&amp;lt;/b&amp;gt;.&amp;lt;br/&amp;gt; байхгүй бол төлбөр ногдож болзошгүй. Та датаны төрлөө мэдэхгүй байгаа бол  автоматаар татаж эхлэхийн тулд Wi-Fi холболттой газар олно уу.&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; Зөвлөмж: Та утасныхаа цэсний &lt;b>Тохиргоо&lt;/b> хэсгийн &amp;lt;b&amp;gt;Хэл, оролт&amp;lt;/b&amp;gt;хэсэгт толь бичиг нэмэх, устгах боломжтой.&quot;&lt;/string>"
+        errorLine2="                                                                                                                                                                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mn/strings.xml"
+            line="186"
+            column="233"/>
+    </issue>
+
+    <issue
+        id="TypographyDashes"
+        message="Replace &quot;-&quot; with an &quot;en dash&quot; character (–, &amp;#8211;) ?"
+        errorLine1="    &lt;string name=&quot;should_download_over_metered_prompt&quot; msgid=&quot;2055970799464394373&quot;>&quot;ภาษาที่คุณเลือกในอุปกรณ์เคลื่อนที่มีพจนานุกรมที่สามารถใช้ได้&amp;lt;br/&amp;gt; เราขอแนะนำให้คุณ&amp;lt;b&amp;gt;ดาวน์โหลดพจนานุกรม&amp;lt;/b&amp;gt; &lt;xliff:g id=&quot;LANGUAGE_NAME&quot;>%1$s&lt;/xliff:g> เพื่อรับประสบการณ์การพิมพ์ที่ดียิ่งขึ้น&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; การดาวน์โหลดอาจใช้เวลา 1-2 นาทีผ่านทาง 3G ซึ่งอาจมีการเรียกเก็บเงินหากคุณไม่ได้ใช้&amp;lt;b&amp;gt;แผนบริการข้อมูลแบบไม่จำกัด&amp;lt;/b&amp;gt;.&amp;lt;br/&amp;gt; หากไม่แน่ใจว่าใช้แผนบริการข้อมูลแบบใดอยู่ เราขอแนะนำให้เชื่อมต่อ Wi-Fi เพื่อเริ่มการดาวน์โหลดโดยอัตโนมัติ&amp;lt;br/&amp;gt; &amp;lt;br/&amp;gt; เคล็ดลับ: คุณสามารถดาวน์โหลดและนำพจนานุกรมออกได้โดยไปที่&amp;lt;b&amp;gt;ภาษาและการป้อนข้อมูล&amp;lt;/b&amp;gt;ในเมนู&amp;lt;b&amp;gt;การตั้งค่า&amp;lt;/b&amp;gt;บนอุปกรณ์เคลื่อนที่ของคุณ&quot;&lt;/string>"
+        errorLine2="                                                                                                                                                                                                                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-th/strings.xml"
+            line="186"
+            column="240"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;spoken_symbol_2105&quot; msgid=&quot;5668256285251569417&quot;>&quot;由...转交&quot;&lt;/string>"
+        errorLine2="                                                                  ~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-zh-rCN/strings-letter-descriptions.xml"
+            line="200"
+            column="67"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;setup_steps_title&quot; msgid=&quot;750835620571733090&quot;>&quot;Configurando &lt;xliff:g id=&quot;APPLICATION_NAME&quot;>%s&lt;/xliff:g>...&quot;&lt;/string>"
+        errorLine2="                                                                                                             ~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-es/strings.xml"
+            line="147"
+            column="110"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;dictionary_downloading&quot; msgid=&quot;196314208594985478&quot;>&quot;Wird heruntergeladen...&quot;&lt;/string>"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings.xml"
+            line="171"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;dictionary_downloading&quot; msgid=&quot;196314208594985478&quot;>&quot;Descargando...&quot;&lt;/string>"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-es/strings.xml"
+            line="171"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;dictionary_downloading&quot; msgid=&quot;196314208594985478&quot;>&quot;Fazendo download...&quot;&lt;/string>"
+        errorLine2="                                                                     ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-pt/strings.xml"
+            line="171"
+            column="70"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_updating&quot; msgid=&quot;7158989361989504143&quot;>&quot;Suche nach Updates...&quot;&lt;/string>"
+        errorLine2="                                                                ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings.xml"
+            line="178"
+            column="65"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_updating&quot; msgid=&quot;7158989361989504143&quot;>&quot;Buscando actualizaciones...&quot;&lt;/string>"
+        errorLine2="                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-es/strings.xml"
+            line="178"
+            column="65"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_updating&quot; msgid=&quot;7158989361989504143&quot;>&quot;Ser etter oppdateringer ...&quot;&lt;/string>"
+        errorLine2="                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-nb/strings.xml"
+            line="178"
+            column="65"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_updating&quot; msgid=&quot;7158989361989504143&quot;>&quot;Inatafuta sasisho...&quot;&lt;/string>"
+        errorLine2="                                                                ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sw/strings.xml"
+            line="178"
+            column="65"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Yüklənir...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-az/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;লোড হচ্ছে...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-bn/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Učitavanje...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-bs/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;S\&apos;està carregant...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ca/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Cargando...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-gl/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;લોડ કરી રહ્યું છે...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-gu/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Բեռնում...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-hy/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Caricamento...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-it/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;იტვირთება...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ka/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;កំពុង​ផ្ទុក...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-km/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-kn/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;로드 중...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ko/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;ກຳລັງໂຫຼດ...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-lo/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Се вчитува...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mk/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;ലോഡുചെയ്യുന്നു...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ml/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Ачаалж байна...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mn/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;लोड करत आहे...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mr/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;लोड हुँदै...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ne/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Se încarcă...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ro/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;පූරණය වෙමින්...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-si/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Po ngarkohet...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sq/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;ஏற்றுகிறது...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ta/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Đang tải...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-vi/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;message_loading&quot; msgid=&quot;9151934303930222809&quot;>&quot;Iyalayisha...&quot;&lt;/string>"
+        errorLine2="                                                               ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-zu/strings.xml"
+            line="179"
+            column="64"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;toast_downloading_suggestions&quot; msgid=&quot;8611681981781082223&quot;>&quot;Fazendo download...: as sugestões para &lt;xliff:g id=&quot;LANGUAGE_NAME&quot;>%1$s&lt;/xliff:g> estarão disponíveis em breve.&quot;&lt;/string>"
+        errorLine2="                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-pt/strings.xml"
+            line="191"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;toast_downloading_suggestions&quot; msgid=&quot;8611681981781082223&quot;>&quot;Po shkarkon... Sugjerimet për &lt;xliff:g id=&quot;LANGUAGE_NAME&quot;>%1$s&lt;/xliff:g> do të jenë gati së shpejti.&quot;&lt;/string>"
+        errorLine2="                                                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sq/strings.xml"
+            line="191"
+            column="78"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;مزيد من اللغات...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ar/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Digər dillər​​...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-az/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Još jezika...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-b+sr+Latn/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Іншыя мовы...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-be/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;আরও ভাষা...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-bn/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Més idiomes...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ca/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Flere sprog...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-da/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Weitere Sprachen...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-de/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Rohkem keeli ...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-et/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Máis idiomas...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-gl/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Ավելի շատ լեզուներով...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-hy/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Bahasa lainnya...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-in/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Altre lingue...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-it/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;ພາສາອື່ນໆ...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-lo/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Citas valodas...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-lv/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Повеќе јазици...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mk/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;अधिक भाषा...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-mr/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Lebih banyak bahasa...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ms/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;थप भाषाहरू...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ne/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Mais idiomas...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-pt-rPT/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Mais idiomas...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-pt/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Več jezikov ...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sl/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Још језика...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sr/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Fler språk ...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sv/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Lugha zingine...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-sw/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;மேலும் மொழிகள்...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-ta/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Higit pang mga wika...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-tl/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;更多語言...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-zh-rHK/strings.xml"
+            line="209"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="TypographyEllipsis"
+        message="Replace &quot;...&quot; with ellipsis character (…, &amp;#8230;) ?"
+        errorLine1="    &lt;string name=&quot;user_dict_settings_more_languages&quot; msgid=&quot;4436784162689712198&quot;>&quot;Daugiau kalbų...&quot;&lt;/string>"
+        errorLine2="                                                                                 ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/values-lt/strings.xml"
+            line="210"
+            column="82"/>
+    </issue>
+
+    <issue
+        id="IconDipSize"
+        message="The image `more_keys_divider.png` varies significantly in its density-independent (dip) size across the various density versions: drawable-hdpi/more_keys_divider.png: 1x37 dp (2x55 px), drawable-mdpi/more_keys_divider.png: 1x37 dp (1x37 px), drawable-xhdpi/more_keys_divider.png: 2x37 dp (3x73 px)">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/more_keys_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/more_keys_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/more_keys_divider.png"/>
+    </issue>
+
+    <issue
+        id="IconDipSize"
+        message="The image `more_suggestions_divider.png` varies significantly in its density-independent (dip) size across the various density versions: drawable-hdpi/more_suggestions_divider.png: 1x37 dp (2x55 px), drawable-mdpi/more_suggestions_divider.png: 1x37 dp (1x37 px), drawable-xhdpi/more_suggestions_divider.png: 2x37 dp (3x73 px)">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/more_suggestions_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/more_suggestions_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/more_suggestions_divider.png"/>
+    </issue>
+
+    <issue
+        id="IconDensities"
+        message="Missing the following drawables in `drawable-xxhdpi`: ic_menu_add.png, keyboard_key_feedback_background.9.png, keyboard_key_feedback_more_background.9.png, more_keys_divider.png, more_suggestions_divider.png... (9 more)">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_lxx_dark.9.png, btn_keyboard_key_active_pressed_lxx_light.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/btn_keyboard_key_active_pressed_lxx_light.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/btn_keyboard_key_active_lxx_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_lxx_dark.9.png, btn_keyboard_key_active_pressed_lxx_light.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/btn_keyboard_key_active_pressed_lxx_light.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/btn_keyboard_key_active_lxx_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_lxx_dark.9.png, btn_keyboard_key_active_pressed_lxx_light.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/btn_keyboard_key_active_pressed_lxx_light.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/btn_keyboard_key_active_lxx_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_lxx_dark.9.png, btn_keyboard_key_active_pressed_lxx_light.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/btn_keyboard_key_active_pressed_lxx_light.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/btn_keyboard_key_active_lxx_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_klp_dark.9.png, btn_keyboard_key_normal_holo_dark.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/btn_keyboard_key_normal_holo_dark.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/btn_keyboard_key_active_klp_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_klp_dark.9.png, btn_keyboard_key_normal_holo_dark.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/btn_keyboard_key_normal_holo_dark.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/btn_keyboard_key_active_klp_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_klp_dark.9.png, btn_keyboard_key_normal_holo_dark.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/btn_keyboard_key_normal_holo_dark.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/btn_keyboard_key_active_klp_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: btn_keyboard_key_active_klp_dark.9.png, btn_keyboard_key_normal_holo_dark.9.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/btn_keyboard_key_normal_holo_dark.9.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/btn_keyboard_key_active_klp_dark.9.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: more_keys_divider.png, more_suggestions_divider.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/more_suggestions_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/more_keys_divider.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: more_keys_divider.png, more_suggestions_divider.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/more_suggestions_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/more_keys_divider.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: more_keys_divider.png, more_suggestions_divider.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/more_suggestions_divider.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/more_keys_divider.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_holo_dark.png, sym_keyboard_smiley_holo_dark.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/sym_keyboard_smiley_holo_dark.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/ic_emoji_people_activated_holo_dark.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_holo_dark.png, sym_keyboard_smiley_holo_dark.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/sym_keyboard_smiley_holo_dark.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/ic_emoji_people_activated_holo_dark.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_holo_dark.png, sym_keyboard_smiley_holo_dark.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/sym_keyboard_smiley_holo_dark.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/ic_emoji_people_activated_holo_dark.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_holo_dark.png, sym_keyboard_smiley_holo_dark.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/sym_keyboard_smiley_holo_dark.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/ic_emoji_people_activated_holo_dark.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_lxx_light.png, sym_keyboard_smiley_lxx_light.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/sym_keyboard_smiley_lxx_light.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-hdpi/ic_emoji_people_activated_lxx_light.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_lxx_light.png, sym_keyboard_smiley_lxx_light.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/sym_keyboard_smiley_lxx_light.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-mdpi/ic_emoji_people_activated_lxx_light.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_lxx_light.png, sym_keyboard_smiley_lxx_light.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/sym_keyboard_smiley_lxx_light.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xhdpi/ic_emoji_people_activated_lxx_light.png"/>
+    </issue>
+
+    <issue
+        id="IconDuplicates"
+        message="The following unrelated icon files have identical contents: ic_emoji_people_activated_lxx_light.png, sym_keyboard_smiley_lxx_light.png">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/sym_keyboard_smiley_lxx_light.png"/>
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/drawable-xxhdpi/ic_emoji_people_activated_lxx_light.png"/>
+    </issue>
+
+    <issue
+        id="Autofill"
+        message="Missing `autofillHints` attribute"
+        errorLine1="    &lt;EditText"
+        errorLine2="     ~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/user_dictionary_add_word_fullscreen.xml"
+            line="22"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="Autofill"
+        message="Missing `autofillHints` attribute"
+        errorLine1="        &lt;EditText"
+        errorLine2="         ~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/user_dictionary_add_word_fullscreen.xml"
+            line="54"
+            column="10"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `EmojiPageKeyboardView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="    public boolean onTouchEvent(final MotionEvent e) {"
+        errorLine2="                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPageKeyboardView.java"
+            line="118"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``ImageButton`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        mDeleteKey.setOnTouchListener(mDeleteKeyOnTouchListener);"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="206"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``TextView`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        mAlphabetKeyLeft.setOnTouchListener(this);"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="218"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view ``TextView`` has `setOnTouchListener` called on it but does not override `performClick`"
+        errorLine1="        mAlphabetKeyRight.setOnTouchListener(this);"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="223"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="`DeleteKeyOnTouchListener#onTouch` should call `View#performClick` when a click is detected"
+        errorLine1="        public boolean onTouch(final View v, final MotionEvent event) {"
+        errorLine2="                       ~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/emoji/EmojiPalettesView.java"
+            line="448"
+            column="24"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `InputView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="    public boolean onTouchEvent(final MotionEvent me) {"
+        errorLine2="                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/InputView.java"
+            line="95"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `MainKeyboardView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="    public boolean onTouchEvent(final MotionEvent event) {"
+        errorLine2="                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/MainKeyboardView.java"
+            line="697"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `MoreKeysKeyboardView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="    public boolean onTouchEvent(final MotionEvent me) {"
+        errorLine2="                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/keyboard/MoreKeysKeyboardView.java"
+            line="261"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="ClickableViewAccessibility"
+        message="Custom view `SuggestionStripView` overrides `onTouchEvent` but not `performClick`"
+        errorLine1="    public boolean onTouchEvent(final MotionEvent me) {"
+        errorLine2="                   ~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*javaDir*1}/com/android/inputmethod/latin/suggestions/SuggestionStripView.java"
+            line="401"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingRight` you should probably also define `paddingLeft` for right-to-left symmetry"
+        errorLine1="    android:paddingRight=&quot;?android:attr/scrollbarSize&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="25"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingEnd` you should probably also define `paddingStart` for right-to-left symmetry"
+        errorLine1="    android:paddingEnd=&quot;?android:attr/scrollbarSize&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="26"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlSymmetry"
+        message="When you define `paddingEnd` you should probably also define `paddingStart` for right-to-left symmetry"
+        errorLine1="    android:paddingEnd=&quot;?android:attr/scrollbarSize&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/user_dictionary_item.xml"
+            line="22"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`start`&quot; instead of &quot;`left`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="            android:gravity=&quot;start|left&quot;"
+        errorLine2="                             ~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/additional_subtype_dialog.xml"
+            line="35"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Consider replacing `android:layout_marginLeft` with `android:layout_marginStart=&quot;8dip&quot;` to better support right-to-left layouts"
+        errorLine1="            android:layout_marginLeft=&quot;8dip&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/additional_subtype_dialog.xml"
+            line="44"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`start`&quot; instead of &quot;`left`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="            android:gravity=&quot;start|left&quot;"
+        errorLine2="                             ~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/additional_subtype_dialog.xml"
+            line="48"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Consider replacing `android:layout_marginLeft` with `android:layout_marginStart=&quot;8dip&quot;` to better support right-to-left layouts"
+        errorLine1="            android:layout_marginLeft=&quot;8dip&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/additional_subtype_dialog.xml"
+            line="69"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`start`&quot; instead of &quot;`left`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="            android:gravity=&quot;start|left&quot;"
+        errorLine2="                             ~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/additional_subtype_dialog.xml"
+            line="73"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `paddingRight`; already defining `paddingEnd` with `targetSdkVersion` 36"
+        errorLine1="    android:paddingRight=&quot;?android:attr/scrollbarSize&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="25"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginLeft`; already defining `layout_marginStart` with `targetSdkVersion` 36"
+        errorLine1="    android:layout_marginLeft=&quot;15dip&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="30"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginRight`; already defining `layout_marginEnd` with `targetSdkVersion` 36"
+        errorLine1="    android:layout_marginRight=&quot;6dip&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="32"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginLeft`; already defining `layout_marginStart` with `targetSdkVersion` 36"
+        errorLine1="        android:layout_marginLeft=&quot;5dip&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="46"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginLeft`; already defining `layout_marginStart` with `targetSdkVersion` 36"
+        errorLine1="        android:layout_marginLeft=&quot;5dip&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="59"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginLeft`; already defining `layout_marginStart` with `targetSdkVersion` 36"
+        errorLine1="      android:layout_marginLeft=&quot;13dip&quot;"
+        errorLine2="      ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="83"
+            column="7"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`end`&quot; instead of &quot;`right`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="        android:layout_gravity=&quot;right|center_vertical&quot;"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="90"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`end`&quot; instead of &quot;`right`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="        android:layout_gravity=&quot;right|center_vertical&quot;"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="98"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Use &quot;`end`&quot; instead of &quot;`right`&quot; to ensure correct behavior in right-to-left locales"
+        errorLine1="        android:layout_gravity=&quot;right|center_vertical&quot;"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/dictionary_line.xml"
+            line="106"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginRight`; already defining `layout_marginEnd` with `targetSdkVersion` 36"
+        errorLine1="        android:layout_marginRight=&quot;@dimen/setup_title_end_margin&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout-land/setup_steps_screen.xml"
+            line="32"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_marginRight`; already defining `layout_marginEnd` with `targetSdkVersion` 36"
+        errorLine1="        android:layout_marginRight=&quot;@dimen/setup_title_end_margin&quot;>"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout-land/setup_welcome_screen.xml"
+            line="32"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RtlHardcoded"
+        message="Redundant attribute `layout_alignParentRight`; already defining `layout_alignParentEnd` with `targetSdkVersion` 36"
+        errorLine1="        android:layout_alignParentRight=&quot;true&quot;"
+        errorLine2="        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="${:ime*debug*MAIN*sourceProvider*0*resDir*1}/layout/suggestions_strip.xml"
+            line="60"
+            column="9"/>
+    </issue>
+
+    <issue
+        id="RtlEnabled"
+        message="The project references RTL attributes, but does not explicitly enable or disable RTL support with `android:supportsRtl` in the manifest">
+        <location
+            file="src/main/AndroidManifest.xml"/>
+    </issue>
+
+</issues>

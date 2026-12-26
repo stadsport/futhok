@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow (see docs/STYLE.md). Overrides the LatinIME LXX themes. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="3dp" android:left="0dp" android:right="0dp">
+        <shape><corners android:radius="8dp"/><solid android:color="#26000000"/></shape>
+    </item>
+    <item android:top="2dp" android:left="1dp" android:right="1dp" android:bottom="1dp">
+        <shape><corners android:radius="8dp"/><solid android:color="#1F000000"/></shape>
+    </item>
+    <item android:bottom="3dp" android:left="1dp" android:right="1dp">
+        <shape><corners android:radius="8dp"/><solid android:color="?attr/flowKey"/>
+            <stroke android:width="2dp" android:color="?attr/flowKeyAccent"/></shape>
+    </item>
+</layer-list>

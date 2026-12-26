@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="swipe_practice_title">Futhok swipe practice</string>
+    <string name="swipe_practice_intro">Swipe each word with Futhok, as you normally would. Only these words\' finger paths are saved, on this phone, for tuning. Nothing you type anywhere else is saved.</string>
+    <string name="swipe_practice_progress">Word %1$d of %2$d · saved: %3$d</string>
+    <string name="swipe_practice_right">✓ %1$s</string>
+    <string name="swipe_practice_wrong">✗ came out as “%1$s” (saved)</string>
+    <string name="swipe_practice_tap">Swipe it rather than tapping</string>
+    <string name="swipe_practice_skip">Skip</string>
+    <string name="swipe_practice_back">Redo previous</string>
+    <string name="swipe_practice_done">All words done. Thank you!</string>
+    <string name="swipe_practice_again">Start again (another screen)</string>
+    <string name="swipe_practice_round">round %1$d</string>
+    <!-- Typing practice (TapPracticeActivity) -->
+    <string name="tap_practice_title">Futhok typing practice</string>
+    <string name="tap_practice_intro">Tap each sentence at your normal speed, then press Enter. Don\'t swipe, and don\'t fix mistakes: they are what this is for. Only this screen saves where your taps land.</string>
+    <string name="tap_practice_outer">Outer screen, %1$d of %2$d</string>
+    <string name="tap_practice_inner">Inner screen, %1$d of %2$d</string>
+    <string name="tap_practice_done_outer">Outer screen done. Unfold the phone for the inner screen.</string>
+    <string name="tap_practice_done_inner">Inner screen done. Thank you!</string>
+    <string name="tap_practice_again">Start again</string>
+</resources>

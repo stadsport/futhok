@@ -1,0 +1,41 @@
+# Build output
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+.DS_Store
+.claude/settings.local.json
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+keystore.properties
+*signing-key*.pem
+
+# Model files: downloaded, never committed
+*.tflite
+*.litertlm
+*.gguf
+*.onnx
+/models-local/
+
+# Personal recordings used for benchmarks: voice, and swipes from the practice screen
+/eval-local/
+
+# Python
+__pycache__/
+*.pyc
+
+# Dictionary source data: downloaded, never committed
+/dict-local/
+
+# Signed APKs for testers
+/releases-local/

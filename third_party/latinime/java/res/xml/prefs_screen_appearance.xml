@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2014 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="screen_appearance"
+    android:title="@string/settings_screen_appearance">
+    <!-- FlowType: the style settings (dev.flowtype.ime.KeyboardStyle) in place of upstream's
+         theme list. -->
+    <ListPreference
+        android:key="flow_theme_mode"
+        android:title="@string/flow_theme_mode"
+        android:summary="%s"
+        android:entries="@array/flow_theme_mode_names"
+        android:entryValues="@array/flow_theme_mode_values"
+        android:defaultValue="dark"
+        android:persistent="true" />
+    <ListPreference
+        android:key="flow_accent"
+        android:title="@string/flow_accent"
+        android:summary="%s"
+        android:entries="@array/flow_accent_names"
+        android:entryValues="@array/flow_accent_values"
+        android:defaultValue="red"
+        android:persistent="true" />
+    <ListPreference
+        android:key="flow_key_font"
+        android:title="@string/flow_key_font"
+        android:summary="%s"
+        android:entries="@array/flow_key_font_names"
+        android:entryValues="@array/flow_key_font_values"
+        android:defaultValue="default"
+        android:persistent="true" />
+    <ListPreference
+        android:key="flow_label_size"
+        android:title="@string/flow_label_size"
+        android:summary="%s"
+        android:entries="@array/flow_label_size_names"
+        android:entryValues="@array/flow_label_size_values"
+        android:defaultValue="100"
+        android:persistent="true" />
+    <PreferenceScreen
+        android:fragment="com.android.inputmethod.latin.settings.CustomInputStyleSettingsFragment"
+        android:key="custom_input_styles"
+        android:title="@string/custom_input_styles_title" />
+    <CheckBoxPreference
+        android:key="pref_split_keyboard"
+        android:title="@string/enable_split_keyboard"
+        android:summary="@string/flow_split_keyboard_summary"
+        android:persistent="true"
+        android:defaultValue="@bool/flow_default_split_keyboard" />
+    <!-- FlowType: summary and default above (split by default on the large screen). -->
+</PreferenceScreen>

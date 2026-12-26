@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FlowType: the optional number row (dev.flowtype.ime.NumberRow), put above any letters layout by
+     KeyboardBuilder. Its keys line up with the row of letters below. -->
+
+<!-- FlowType: a phone on its side, or a handheld console. The split layout is the one of the wide
+     screens (xml-sw600dp), so that the halves sit under the thumbs here too; the regular (default)
+     layout is the phone's. Wide screens never read this folder: their own comes first. -->
+<merge
+    xmlns:latin="http://schemas.android.com/apk/res-auto"
+>
+    <Row>
+        <switch>
+            <case
+                latin:isSplitLayout="true"
+            >
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_1"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_1"
+                    latin:moreKeys="!text/morekeys_symbols_1" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_2"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_2"
+                    latin:moreKeys="!text/morekeys_symbols_2" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_3"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_3"
+                    latin:moreKeys="!text/morekeys_symbols_3" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_4"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_4"
+                    latin:moreKeys="!text/morekeys_symbols_4" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_5"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_5"
+                    latin:moreKeys="!text/morekeys_symbols_5" />
+                <Spacer
+                    latin:keyWidth="28.0%p" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_6"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_6"
+                    latin:moreKeys="!text/morekeys_symbols_6" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_7"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_7"
+                    latin:moreKeys="!text/morekeys_symbols_7" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_8"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_8"
+                    latin:moreKeys="!text/morekeys_symbols_8" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_9"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_9"
+                    latin:moreKeys="!text/morekeys_symbols_9" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_0"
+                    latin:keyWidth="7.2%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_0"
+                    latin:moreKeys="!text/morekeys_symbols_0" />
+            </case>
+            <default>
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_1"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_1"
+                    latin:moreKeys="!text/morekeys_symbols_1" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_2"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_2"
+                    latin:moreKeys="!text/morekeys_symbols_2" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_3"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_3"
+                    latin:moreKeys="!text/morekeys_symbols_3" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_4"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_4"
+                    latin:moreKeys="!text/morekeys_symbols_4" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_5"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_5"
+                    latin:moreKeys="!text/morekeys_symbols_5" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_6"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_6"
+                    latin:moreKeys="!text/morekeys_symbols_6" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_7"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_7"
+                    latin:moreKeys="!text/morekeys_symbols_7" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_8"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_8"
+                    latin:moreKeys="!text/morekeys_symbols_8" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_9"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_9"
+                    latin:moreKeys="!text/morekeys_symbols_9" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_0"
+                    latin:keyWidth="10%p"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_0"
+                    latin:moreKeys="!text/morekeys_symbols_0" />
+            </default>
+        </switch>
+    </Row>
+</merge>

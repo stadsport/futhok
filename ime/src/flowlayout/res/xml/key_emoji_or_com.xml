@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FlowType: the cover screen's emoji key, or ".com" in email and URL fields. -->
+<merge
+    xmlns:latin="http://schemas.android.com/apk/res-auto"
+>
+    <switch>
+        <case
+            latin:mode="email|url"
+        >
+            <Key
+                latin:keyStyle="comKeyStyle" />
+        </case>
+        <case
+            latin:passwordInput="true"
+        >
+            <include
+                latin:keyboardLayout="@xml/key_password_symbol" />
+        </case>
+        <default>
+            <!-- Upstream's emoji key stands in for Enter, so it is styled as the action key;
+                 here it sits with the other function keys and looks like them. -->
+            <Key
+                latin:keyStyle="emojiKeyStyle"
+                latin:keySpec="!icon/emoji_normal_key|!code/key_emoji"
+                latin:backgroundType="functional" />
+        </default>
+    </switch>
+</merge>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow: the accent colours and the black surface, applied over the keyboard theme
+     by dev.flowtype.ime.KeyboardStyle. Each accent has a shade for the dark and the light theme;
+     the soft colour is the accent at 22% opacity. -->
+<resources>
+    <style name="FlowAccent.Red.Dark" parent="">
+        <item name="flowAccent">#E53935</item>
+        <item name="flowAccentBorder">#FF0000</item>
+        <item name="flowAccentSoft">#38E53935</item>
+    </style>
+    <style name="FlowAccent.Red.Light" parent="">
+        <item name="flowAccent">#D32F2F</item>
+        <item name="flowAccentBorder">#E10600</item>
+        <item name="flowAccentSoft">#38D32F2F</item>
+    </style>
+    <style name="FlowAccent.Blue.Dark" parent="">
+        <item name="flowAccent">#42A5F5</item>
+        <item name="flowAccentBorder">#64B5F6</item>
+        <item name="flowAccentSoft">#3842A5F5</item>
+    </style>
+    <style name="FlowAccent.Blue.Light" parent="">
+        <item name="flowAccent">#1E88E5</item>
+        <item name="flowAccentBorder">#1565C0</item>
+        <item name="flowAccentSoft">#381E88E5</item>
+    </style>
+    <style name="FlowAccent.Green.Dark" parent="">
+        <item name="flowAccent">#66BB6A</item>
+        <item name="flowAccentBorder">#81C784</item>
+        <item name="flowAccentSoft">#3866BB6A</item>
+    </style>
+    <style name="FlowAccent.Green.Light" parent="">
+        <item name="flowAccent">#2E7D32</item>
+        <item name="flowAccentBorder">#1B5E20</item>
+        <item name="flowAccentSoft">#382E7D32</item>
+    </style>
+    <style name="FlowAccent.Purple.Dark" parent="">
+        <item name="flowAccent">#BA68C8</item>
+        <item name="flowAccentBorder">#CE93D8</item>
+        <item name="flowAccentSoft">#38BA68C8</item>
+    </style>
+    <style name="FlowAccent.Purple.Light" parent="">
+        <item name="flowAccent">#8E24AA</item>
+        <item name="flowAccentBorder">#6A1B9A</item>
+        <item name="flowAccentSoft">#388E24AA</item>
+    </style>
+    <style name="FlowAccent.Orange.Dark" parent="">
+        <item name="flowAccent">#FFA726</item>
+        <item name="flowAccentBorder">#FFB74D</item>
+        <item name="flowAccentSoft">#38FFA726</item>
+    </style>
+    <style name="FlowAccent.Orange.Light" parent="">
+        <item name="flowAccent">#EF6C00</item>
+        <item name="flowAccentBorder">#E65100</item>
+        <item name="flowAccentSoft">#38EF6C00</item>
+    </style>
+    <style name="FlowAccent.Teal.Dark" parent="">
+        <item name="flowAccent">#26A69A</item>
+        <item name="flowAccentBorder">#4DB6AC</item>
+        <item name="flowAccentSoft">#3826A69A</item>
+    </style>
+    <style name="FlowAccent.Teal.Light" parent="">
+        <item name="flowAccent">#00897B</item>
+        <item name="flowAccentBorder">#00695C</item>
+        <item name="flowAccentSoft">#3800897B</item>
+    </style>
+    <!-- Any dark theme on pure black, for OLED screens. -->
+    <style name="FlowSurface.Black" parent="">
+        <item name="flowBackground">#000000</item>
+        <item name="flowKeyboard">#000000</item>
+    </style>
+</resources>

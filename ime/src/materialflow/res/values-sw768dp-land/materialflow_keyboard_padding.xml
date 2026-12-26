@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Flow: upstream has no padding under the keys in landscape on large screens.
+         A little, so the taller spacebar (flow_space_*) has room to reach into it. -->
+    <fraction name="config_keyboard_bottom_padding_holo">2.0%p</fraction>
+</resources>

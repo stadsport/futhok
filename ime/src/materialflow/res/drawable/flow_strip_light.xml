@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow (see docs/STYLE.md). Overrides the LatinIME LXX themes. A 1dp rule on top
+     separates the keyboard from the app above it; nothing divides the strip from the keys. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape><solid android:color="?attr/flowStripRule"/></shape></item>
+    <item android:top="1dp"><shape><solid android:color="?attr/flowBackground"/></shape></item>
+</layer-list>

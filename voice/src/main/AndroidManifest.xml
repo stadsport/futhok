@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every component here runs in the ":voice" process (VoiceTest). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dictation. Asked for from the settings, never by the keyboard. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application>
+        <!-- The keyboard binds to it with VoiceClient. -->
+        <service
+            android:name=".VoiceSessionService"
+            android:exported="false"
+            android:process=":voice" />
+        <service
+            android:name=".SelfTestService"
+            android:exported="false"
+            android:process=":voice" />
+    </application>
+</manifest>

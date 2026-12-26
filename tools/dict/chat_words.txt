@@ -1,0 +1,55 @@
+# Words the dictionary's rules would leave out but people type: those of chat and everyday speech
+# that the edited text it is counted from hardly has, and a few that look like a slip ("Don" for "on").
+# Written by hand for Futhok, spelled as they should be suggested. One word a line, in ABC order.
+# Left out on purpose: short ones that are likelier a slip ("ew" for "we", "ty" for "try").
+addon
+AFK
+al
+aww
+awww
+brb
+bruh
+chai
+chatbots
+deets
+Don
+eww
+FFS
+finna
+FOMO
+hbu
+idk
+IIRC
+ikr
+innit
+jk
+lmfao
+mhm
+nav
+NSFW
+nvm
+obvs
+omfg
+omw
+ppl
+pre
+probs
+Rd
+Sep
+sus
+TGIF
+thx
+TMI
+tryna
+ttyl
+TX
+uh-huh
+uhh
+umm
+vid
+vids
+whatcha
+woohoo
+WTF
+xoxo
+yeet

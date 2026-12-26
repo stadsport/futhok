@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow (see docs/STYLE.md). Overrides the LatinIME LXX themes. -->
+<resources>
+    <style name="InputView.Flow_Dark" parent="InputView.LXX">
+        <item name="android:background">@drawable/flow_keyboard_background_dark</item>
+    </style>
+    <style name="KeyboardTheme.LXX_Dark" parent="KeyboardIcons.LXX_Dark">
+        <item name="inputViewStyle">@style/InputView.Flow_Dark</item>
+        <item name="keyboardStyle">@style/Keyboard.LXX_Dark</item>
+        <item name="keyboardViewStyle">@style/KeyboardView.LXX_Dark</item>
+        <item name="mainKeyboardViewStyle">@style/MainKeyboardView.LXX_Dark</item>
+        <item name="emojiPalettesViewStyle">@style/EmojiPalettesView.LXX_Dark</item>
+        <item name="moreKeysKeyboardStyle">@style/MoreKeysKeyboard.LXX_Dark</item>
+        <item name="moreKeysKeyboardViewStyle">@style/MoreKeysKeyboardView.LXX_Dark</item>
+        <item name="moreKeysKeyboardViewForActionStyle">@style/MoreKeysKeyboardView.LXX_Dark.Action</item>
+        <item name="suggestionStripViewStyle">@style/SuggestionStripView.LXX_Dark</item>
+        <item name="suggestionWordStyle">@style/SuggestionWord.LXX_Dark</item>
+        <item name="flowAccent">#E53935</item>
+        <item name="flowAccentBorder">#FF0000</item>
+        <item name="flowAccentSoft">#38E53935</item>
+        <item name="flowBackground">#1A1A1B</item>
+        <item name="flowKeyboard">#1A1A1B</item>
+        <item name="flowCard">#212020</item>
+        <item name="flowStripRule">#5B5B5B</item>
+        <item name="flowPanelBorder">#6C6C6C</item>
+        <item name="flowText">#FFFFFF</item>
+        <item name="flowTextTyped">#D9D9D9</item>
+        <item name="flowTextDim">#A8A8A8</item>
+        <item name="flowStripIcon">#A8A8A8</item>
+        <item name="flowKey">#212020</item>
+        <item name="flowKeyFn">#2A2929</item>
+        <item name="flowKeyPressed">#3A3939</item>
+        <item name="flowKeyBorder">#3F3F3F</item>
+        <item name="flowKeyText">#FFFFFF</item>
+        <item name="flowKeyTextFn">#D9D9D9</item>
+        <item name="flowKeyTextDim">#A8A8A8</item>
+        <item name="flowKeyTextHint">#747474</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">?attr/flowAccent</item>
+        <item name="flowKeyAccentSoft">?attr/flowAccentSoft</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowTintIcons">false</item>
+    </style>
+    <style
+        name="KeyboardView.LXX_Dark"
+        parent="KeyboardView.LXX"
+    >
+        <item name="android:background">@drawable/flow_keyboard_background_dark</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key_lxx_dark</item>
+        <item name="functionalKeyBackground">@drawable/btn_keyboard_key_functional_lxx_dark</item>
+        <item name="spacebarBackground">@drawable/btn_keyboard_spacebar_lxx_dark</item>
+        <item name="keyTextColor">@color/key_text_color_lxx_dark</item>
+        <item name="keyTextInactivatedColor">@color/key_text_inactive_color_lxx_dark</item>
+        <item name="functionalTextColor">@color/key_functional_text_color_lxx_dark</item>
+        <item name="keyHintLetterColor">@color/key_hint_letter_color_lxx_dark</item>
+        <item name="keyHintLabelColor">@color/key_text_inactive_color_lxx_dark</item>
+        <item name="keyShiftedLetterHintInactivatedColor">@color/key_text_inactive_color_lxx_dark</item>
+        <item name="keyShiftedLetterHintActivatedColor">@color/key_text_color_lxx_dark</item>
+        <item name="keyPreviewTextColor">@color/key_text_color_lxx_dark</item>
+    </style>
+    <style
+        name="MoreKeysKeyboardView.LXX_Dark"
+        parent="KeyboardView.LXX_Dark"
+    >
+        <item name="android:background">@drawable/flow_panel_dark</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key_popup_lxx_dark</item>
+        <!-- On the panel, not on a key: the panel's text colours. -->
+        <item name="keyTextColor">@color/auto_correct_color_lxx_dark</item>
+        <item name="functionalTextColor">@color/typed_word_color_lxx_dark</item>
+        <item name="divider">@drawable/more_keys_divider</item>
+        <item name="keyTypeface">normal</item>
+        <item name="verticalCorrection">@dimen/config_more_keys_keyboard_vertical_correction_holo</item>
+    </style>
+    <style
+        name="SuggestionStripView.LXX_Dark"
+        parent="KeyboardView.LXX_Dark"
+    >
+        <item name="suggestionsCountInStrip">@integer/config_suggestions_count_in_strip</item>
+        <item name="centerSuggestionPercentile">@fraction/config_center_suggestion_percentile</item>
+        <item name="maxMoreSuggestionsRow">@integer/config_max_more_suggestions_row</item>
+        <item name="minMoreSuggestionsWidth">@fraction/config_min_more_suggestions_width</item>
+        <item name="android:background">@drawable/flow_strip_dark</item>
+        <item name="android:src">@drawable/suggestions_strip_divider_lxx_dark</item>
+        <item name="suggestionStripOptions">autoCorrectBold|validTypedWordBold</item>
+        <item name="colorValidTypedWord">@color/typed_word_color_lxx_dark</item>
+        <item name="colorTypedWord">@color/typed_word_color_lxx_dark</item>
+        <item name="colorAutoCorrect">@color/auto_correct_color_lxx_dark</item>
+        <item name="colorSuggested">@color/suggested_word_color_lxx_dark</item>
+        <item name="alphaObsoleted">70%</item>
+    </style>
+    <style name="InputView.Flow_Light" parent="InputView.LXX">
+        <item name="android:background">@drawable/flow_keyboard_background_light</item>
+    </style>
+    <style name="KeyboardTheme.LXX_Light" parent="KeyboardIcons.LXX_Light">
+        <item name="inputViewStyle">@style/InputView.Flow_Light</item>
+        <item name="keyboardStyle">@style/Keyboard.LXX_Light</item>
+        <item name="keyboardViewStyle">@style/KeyboardView.LXX_Light</item>
+        <item name="mainKeyboardViewStyle">@style/MainKeyboardView.LXX_Light</item>
+        <item name="emojiPalettesViewStyle">@style/EmojiPalettesView.LXX_Light</item>
+        <item name="moreKeysKeyboardStyle">@style/MoreKeysKeyboard.LXX_Light</item>
+        <item name="moreKeysKeyboardViewStyle">@style/MoreKeysKeyboardView.LXX_Light</item>
+        <item name="moreKeysKeyboardViewForActionStyle">@style/MoreKeysKeyboardView.LXX_Light.Action</item>
+        <item name="suggestionStripViewStyle">@style/SuggestionStripView.LXX_Light</item>
+        <item name="suggestionWordStyle">@style/SuggestionWord.LXX_Light</item>
+        <item name="flowAccent">#D32F2F</item>
+        <item name="flowAccentBorder">#E10600</item>
+        <item name="flowAccentSoft">#38D32F2F</item>
+        <item name="flowBackground">#FFFFFF</item>
+        <item name="flowKeyboard">#ECECED</item>
+        <item name="flowCard">#FFFFFF</item>
+        <item name="flowStripRule">#D6D6D6</item>
+        <item name="flowPanelBorder">#CFCFCF</item>
+        <item name="flowText">#1A1A1B</item>
+        <item name="flowTextTyped">#1F1F1F</item>
+        <item name="flowTextDim">#6B6B6B</item>
+        <item name="flowStripIcon">#A8A8A8</item>
+        <item name="flowKey">#FFFFFF</item>
+        <item name="flowKeyFn">#F7F7F7</item>
+        <item name="flowKeyPressed">#E4E4E5</item>
+        <item name="flowKeyBorder">#E2E2E2</item>
+        <item name="flowKeyText">#1A1A1B</item>
+        <item name="flowKeyTextFn">#3F3F3F</item>
+        <item name="flowKeyTextDim">#6B6B6B</item>
+        <item name="flowKeyTextHint">#9A9A9A</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">?attr/flowAccent</item>
+        <item name="flowKeyAccentSoft">?attr/flowAccentSoft</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowTintIcons">false</item>
+    </style>
+    <style
+        name="KeyboardView.LXX_Light"
+        parent="KeyboardView.LXX"
+    >
+        <item name="android:background">@drawable/flow_keyboard_background_light</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key_lxx_light</item>
+        <item name="functionalKeyBackground">@drawable/btn_keyboard_key_functional_lxx_light</item>
+        <item name="spacebarBackground">@drawable/btn_keyboard_spacebar_lxx_light</item>
+        <item name="keyTextColor">@color/key_text_color_lxx_light</item>
+        <item name="keyTextInactivatedColor">@color/key_text_inactive_color_lxx_light</item>
+        <item name="functionalTextColor">@color/key_functional_text_color_lxx_light</item>
+        <item name="keyHintLetterColor">@color/key_hint_letter_color_lxx_light</item>
+        <item name="keyHintLabelColor">@color/key_text_inactive_color_lxx_light</item>
+        <item name="keyShiftedLetterHintInactivatedColor">@color/key_text_inactive_color_lxx_light</item>
+        <item name="keyShiftedLetterHintActivatedColor">@color/key_text_color_lxx_light</item>
+        <item name="keyPreviewTextColor">@color/key_text_color_lxx_light</item>
+    </style>
+    <style
+        name="MoreKeysKeyboardView.LXX_Light"
+        parent="KeyboardView.LXX_Light"
+    >
+        <item name="android:background">@drawable/flow_panel_light</item>
+        <item name="keyBackground">@drawable/btn_keyboard_key_popup_lxx_light</item>
+        <!-- On the panel, not on a key: the panel's text colours. -->
+        <item name="keyTextColor">@color/auto_correct_color_lxx_light</item>
+        <item name="functionalTextColor">@color/typed_word_color_lxx_light</item>
+        <item name="divider">@drawable/more_keys_divider</item>
+        <item name="keyTypeface">normal</item>
+        <item name="verticalCorrection">@dimen/config_more_keys_keyboard_vertical_correction_holo</item>
+    </style>
+    <style
+        name="SuggestionStripView.LXX_Light"
+        parent="KeyboardView.LXX_Light"
+    >
+        <item name="suggestionsCountInStrip">@integer/config_suggestions_count_in_strip</item>
+        <item name="centerSuggestionPercentile">@fraction/config_center_suggestion_percentile</item>
+        <item name="maxMoreSuggestionsRow">@integer/config_max_more_suggestions_row</item>
+        <item name="minMoreSuggestionsWidth">@fraction/config_min_more_suggestions_width</item>
+        <item name="android:background">@drawable/flow_strip_light</item>
+        <item name="android:src">@drawable/suggestions_strip_divider_lxx_light</item>
+        <item name="suggestionStripOptions">autoCorrectBold|validTypedWordBold</item>
+        <item name="colorValidTypedWord">@color/typed_word_color_lxx_light</item>
+        <item name="colorTypedWord">@color/typed_word_color_lxx_light</item>
+        <item name="colorAutoCorrect">@color/auto_correct_color_lxx_light</item>
+        <item name="colorSuggested">@color/suggested_word_color_lxx_light</item>
+        <item name="alphaObsoleted">70%</item>
+    </style>
+</resources>

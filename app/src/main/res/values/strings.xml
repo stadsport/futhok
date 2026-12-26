@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Futhok</string>
+    <!-- Replaces the keyboard's upstream name, "Android Keyboard (AOSP)". -->
+    <string name="english_ime_name">Futhok</string>
+</resources>

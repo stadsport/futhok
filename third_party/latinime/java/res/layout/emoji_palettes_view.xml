@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2013, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+
+<com.android.inputmethod.keyboard.emoji.EmojiPalettesView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical"
+    style="?attr/emojiPalettesViewStyle"
+>
+    <!-- FlowType: the search box and the emoji used most; under them the categories on the left and one
+         long list of all emoji, with the way back to the letters and backspace floating over it. -->
+    <LinearLayout
+        android:id="@+id/emoji_search_row"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/config_suggestions_strip_height"
+        style="?attr/suggestionStripViewStyle"
+    >
+        <TextView
+            android:id="@+id/emoji_search_box"
+            android:layout_width="112dp"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="8dp"
+            android:layout_marginRight="4dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:hapticFeedbackEnabled="false"
+            android:soundEffectsEnabled="false" />
+        <LinearLayout
+            android:id="@+id/emoji_frequent"
+            android:orientation="horizontal"
+            android:layout_width="0dip"
+            android:layout_weight="1"
+            android:layout_marginRight="4dp"
+            android:layout_height="match_parent" />
+    </LinearLayout>
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dip"
+        android:layout_weight="1"
+        android:clipChildren="false"
+    >
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+        >
+            <!-- The gutter under the last category lets it scroll out from under the ABC key. -->
+            <ScrollView
+                android:id="@+id/emoji_tabs_scroller"
+                android:layout_width="@dimen/flow_emoji_tabs_width"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="@dimen/flow_emoji_gutter"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+            >
+                <LinearLayout
+                    android:id="@+id/emoji_tabs"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </ScrollView>
+            <FrameLayout
+                android:id="@+id/emoji_list_frame"
+                android:layout_width="0dip"
+                android:layout_weight="1"
+                android:layout_height="match_parent"
+            >
+                <ListView
+                    android:id="@+id/emoji_list"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:divider="@null"
+                    android:dividerHeight="0dp"
+                    android:listSelector="@android:color/transparent"
+                    android:overScrollMode="never"
+                    android:scrollbars="none" />
+            </FrameLayout>
+        </LinearLayout>
+        <!-- Provide audio and haptic feedback by ourselves based on the keyboard settings.
+             We just need to ignore the system's audio and haptic feedback settings. -->
+        <TextView
+            android:id="@+id/emoji_keyboard_alphabet_left"
+            android:layout_width="@dimen/flow_emoji_float_width"
+            android:layout_height="@dimen/flow_emoji_float_height"
+            android:layout_gravity="bottom|left"
+            android:layout_margin="@dimen/flow_emoji_float_margin"
+            android:gravity="center"
+            android:hapticFeedbackEnabled="false"
+            android:soundEffectsEnabled="false" />
+        <ImageButton
+            android:id="@+id/emoji_keyboard_delete"
+            android:layout_width="@dimen/flow_emoji_float_width"
+            android:layout_height="@dimen/flow_emoji_float_height"
+            android:layout_gravity="bottom|right"
+            android:layout_margin="@dimen/flow_emoji_float_margin"
+            android:stateListAnimator="@null"
+            android:hapticFeedbackEnabled="false"
+            android:soundEffectsEnabled="false"
+            android:contentDescription="@string/spoken_description_delete" />
+    </FrameLayout>
+</com.android.inputmethod.keyboard.emoji.EmojiPalettesView>

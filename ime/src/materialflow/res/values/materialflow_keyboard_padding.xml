@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Flow: on phone-sized portrait screens (the Fold's cover screen), upstream's
+         gap between rows (6.127%) left the keys short and the rows far apart next to the gap
+         between keys. A smaller gap gives the keys the height, and a little more padding on
+         top separates them from the suggestion strip. The keyboard's height is unchanged. -->
+    <fraction name="config_keyboard_top_padding_holo">4.5%p</fraction>
+    <fraction name="config_key_vertical_gap_holo">2.6%p</fraction>
+</resources>

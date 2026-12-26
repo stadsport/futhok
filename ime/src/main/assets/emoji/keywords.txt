@@ -1,0 +1,281 @@
+# Everyday words for emoji search, on top of the names Android gives each emoji. Most used first:
+# the order also breaks ties and is what an empty search shows. "emoji word word ...".
+😂 lol laugh laughing funny haha hilarious lmao joke
+❤️ love heart red like
+🤣 lol rofl laugh laughing funny haha hilarious lmao
+👍 yes ok okay good like agree approve great sure thumbsup
+😭 cry crying sad sob tears upset bawling
+🙏 please thanks thank pray prayer hope grateful highfive
+😘 kiss love blow
+🥰 love adore hearts affection crush
+😍 love heart eyes adore beautiful crush
+😊 smiley happy smile blush pleased glad
+🎉 party celebrate celebration congrats congratulations birthday yay tada hooray
+😁 happy grin smile excited
+💕 love hearts affection
+🥺 please beg pleading puppy sad cute
+😅 phew nervous sweat relief awkward laugh oops
+🔥 fire hot lit flame awesome burn
+😉 wink joke flirt
+🤔 think thinking hmm wonder consider question
+😆 laugh haha funny
+🙄 eyeroll annoyed whatever sigh
+😎 cool sunglasses awesome swag
+👏 clap applause bravo congrats welldone
+🤷 shrug dunno idk whatever maybe
+💪 strong muscle flex workout gym strength
+😢 sad cry tear upset
+😡 angry mad furious rage
+😱 scared shock scream omg fear horror
+😴 sleep sleepy tired zzz night
+🥳 party birthday celebrate celebration congrats
+👋 hi hello bye wave goodbye hey
+✨ sparkle shiny magic new clean stars
+💯 hundred perfect agree score
+👌 ok okay perfect fine good
+🤦 facepalm ugh doh frustrated
+😬 awkward cringe grimace yikes nervous
+😔 sad sorry disappointed
+😳 embarrassed blush shocked surprised
+🤗 hug hugs thanks
+😋 yum yummy tasty delicious hungry food
+😜 silly crazy joke tongue
+🤪 crazy silly goofy zany
+😏 smirk flirt sly
+😇 angel innocent halo good
+🤩 wow amazing excited starstruck
+😮 wow surprised omg shock
+😲 wow surprised omg shock
+🤯 mindblown shocked wow explode
+😐 meh neutral
+😑 meh annoyed
+😤 angry frustrated proud huff
+😠 angry mad
+🤬 swear curse angry mad
+😞 sad disappointed
+😕 confused unsure
+🙃 sarcasm silly irony
+😌 relieved calm peaceful
+😒 annoyed unamused bored
+🥱 yawn tired bored sleepy
+🤒 sick ill fever
+🤧 sick sneeze cold flu
+🤮 sick vomit gross puke
+🤢 sick gross nausea
+😷 sick mask ill covid
+🥵 hot heat sweat
+🥶 cold freezing
+🤫 quiet shh secret
+🤐 quiet secret zip
+🤡 clown joke fool
+💀 dead dying skull lol
+👻 ghost halloween boo
+💩 poop poo shit crap
+👀 look eyes see watching
+💔 heartbreak heartbroken breakup sad
+💙 love heart blue
+💚 love heart green
+💛 love heart yellow
+🧡 love heart orange
+💜 love heart purple
+🖤 love heart black
+🤍 love heart white
+💖 love heart sparkle
+💋 kiss lips love
+👎 no bad dislike disagree thumbsdown
+✌️ peace victory two
+🤞 luck lucky hope fingers crossed
+🤘 rock metal
+👊 fist bump punch
+🤝 deal agree handshake partner
+🙌 yay praise celebrate hooray hallelujah
+👉 point right this
+👈 point left
+👆 point up
+👇 point down below
+✋ stop hand highfive
+🤙 callme shaka hangloose
+✍️ write writing sign
+💅 nails sassy manicure
+🎂 birthday cake
+🎁 gift present birthday christmas
+🎈 balloon birthday party
+🥂 cheers toast celebrate champagne
+🍾 champagne celebrate party
+🍻 beer cheers drinks pub
+🍺 beer drink pub
+🍷 wine drink
+🍸 cocktail drink martini
+🍹 cocktail drink holiday
+☕ coffee tea hot drink cafe
+🍵 tea matcha
+🧋 bubble boba tea
+🍕 pizza food dinner
+🍔 burger food lunch
+🍟 fries chips food
+🌮 taco mexican food
+🌯 burrito wrap food
+🍣 sushi japanese food
+🍜 noodles ramen soup food
+🍝 pasta spaghetti food
+🥗 salad healthy food
+🍞 bread toast
+🧀 cheese
+🥚 egg
+🥓 bacon breakfast
+🍳 cooking breakfast egg
+🍦 icecream dessert
+🍩 donut doughnut
+🍪 cookie biscuit
+🍫 chocolate candy
+🍿 popcorn movie cinema
+🍎 apple fruit
+🍌 banana fruit
+🍓 strawberry fruit
+🍑 peach fruit butt
+🥑 avocado
+🌶️ spicy hot chili
+🍽️ dinner eat restaurant food
+🐶 dog puppy pet
+🐱 cat kitten pet
+🐭 mouse
+🐰 rabbit bunny easter
+🦊 fox
+🐻 bear
+🐼 panda
+🐷 pig
+🐸 frog
+🐵 monkey
+🙈 monkey shy embarrassed see
+🐔 chicken
+🦄 unicorn magic
+🐝 bee honey
+🦋 butterfly
+🐢 turtle slow
+🐍 snake
+🐟 fish
+🐙 octopus
+🐘 elephant
+🐎 horse
+🐄 cow
+🌹 rose flower love
+🌸 flower blossom spring
+🌻 sunflower flower
+💐 flowers bouquet
+🌱 plant grow seedling
+🌳 tree nature
+🎄 christmas tree xmas
+🎅 santa christmas xmas
+🎃 halloween pumpkin
+🌞 sun sunny morning
+☀️ sun sunny weather hot
+🌧️ rain rainy weather
+☔ rain umbrella weather
+⛈️ storm thunder weather
+❄️ snow cold winter
+⛄ snowman winter
+🌈 rainbow pride
+🌊 wave sea ocean beach
+🌍 world earth globe
+🌙 moon night goodnight
+⭐ star favourite favorite
+⚡ lightning electric fast power
+🏠 home house
+🏢 office work building
+🏥 hospital doctor
+🏫 school
+🏖️ beach holiday vacation
+⛰️ mountain hike
+🏕️ camping tent
+✈️ plane flight travel holiday fly airport
+🚗 car drive
+🚕 taxi cab
+🚌 bus
+🚆 train
+🚲 bike bicycle cycle
+🚑 ambulance emergency
+🚀 rocket launch fast ship
+⛽ gas petrol fuel
+🛒 shopping cart groceries
+🛍️ shopping bags
+💼 work briefcase business job
+💻 laptop computer work
+📱 phone mobile cell
+📞 phone call telephone
+📧 email mail
+📅 calendar date schedule
+📌 pin location
+📍 location place map here
+📎 attachment paperclip
+📝 note notes write memo
+📚 books study read
+📖 book read
+✅ done yes check tick complete
+✔️ done yes check tick
+❌ no wrong cross cancel
+❓ question what
+❗ important exclamation warning
+⚠️ warning careful caution danger
+🚫 no forbidden ban stop
+🆗 ok okay
+➡️ right next arrow
+⬅️ left back arrow
+⬆️ up arrow
+⬇️ down arrow
+⏰ alarm clock time wake
+⏳ wait waiting time
+🔒 lock secure private
+🔑 key
+🔔 bell notification reminder
+🔋 battery charge
+💡 idea lightbulb
+🔧 fix tool repair
+🔨 hammer build
+🗑️ trash bin delete rubbish
+💰 money cash rich
+💵 money cash dollar
+💸 money spend expensive
+💳 card credit pay
+📈 growth up chart increase
+📉 down chart decrease
+🏆 win winner trophy champion
+🥇 first gold win medal
+⚽ soccer football sport
+🏀 basketball sport
+🏈 football american sport
+⚾ baseball sport
+🎾 tennis sport
+🏃 run running
+🚶 walk walking
+🏋️ gym workout weights
+🧘 yoga meditate calm
+🏊 swim swimming
+💃 dance dancing party
+🕺 dance dancing party
+🎵 music song
+🎶 music song
+🎤 sing karaoke microphone
+🎧 music headphones
+🎸 guitar music
+🎮 game gaming videogame
+🎬 movie film
+📷 camera photo picture
+📸 camera photo picture
+🎨 art paint
+💍 ring engaged wedding marry
+👶 baby
+🤰 pregnant baby
+👑 king queen crown
+💊 medicine pill sick
+💉 vaccine shot injection
+🩹 bandaid plaster hurt
+🛏️ bed sleep
+🚿 shower wash
+🧹 clean broom
+👨‍💻 developer coder programmer work
+👩‍💻 developer coder programmer work
+👨‍👩‍👧‍👦 family kids parents
+🤷‍♂️ shrug dunno idk man
+🤷‍♀️ shrug dunno idk woman
+🤦‍♂️ facepalm man
+🤦‍♀️ facepalm woman

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow: landscape on the cover screen has no bottom padding, so the spacebar keeps the
+     keys' height. The large screen has its own (drawable-sw600dp-land). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true" android:drawable="@drawable/flow_key_pressed_light"/>
+    <item android:drawable="@drawable/flow_key_light"/>
+</selector>

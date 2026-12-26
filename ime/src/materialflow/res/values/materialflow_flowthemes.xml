@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow: the predefined themes, each in a dark and a light variant, applied over the
+     keyboard theme by dev.flowtype.ime.KeyboardStyle. What each colour is for is in
+     values/flowtype_attrs.xml; how they were chosen is in docs/STYLE.md. KeyboardStyleTest checks
+     that every variant has every colour and that text can be read. -->
+<resources>
+    <style name="FlowTheme.GoldenAge.Dark" parent="">
+        <item name="flowBackground">#221F2B</item>
+        <item name="flowKeyboard">#221F2B</item>
+        <item name="flowCard">#2D2938</item>
+        <item name="flowStripRule">#5C5468</item>
+        <item name="flowPanelBorder">#6A6176</item>
+        <item name="flowText">#F0E4D3</item>
+        <item name="flowTextTyped">#DACDBA</item>
+        <item name="flowTextDim">#B0A594</item>
+        <item name="flowKey">#3F3B4E</item>
+        <item name="flowKeyFn">#322E3A</item>
+        <item name="flowKeyPressed">#57516A</item>
+        <item name="flowKeyBorder">#574F69</item>
+        <item name="flowKeyText">#F0E4D3</item>
+        <item name="flowKeyTextFn">#D6C9B6</item>
+        <item name="flowKeyTextDim">#B3A99B</item>
+        <item name="flowKeyTextHint">#8F8696</item>
+        <item name="flowAccent">#DDBB7C</item>
+        <item name="flowAccentBorder">#E8C98C</item>
+        <item name="flowOnAccent">#2A2430</item>
+        <item name="flowKeyAccent">#DDBB7C</item>
+        <item name="flowOnKeyAccent">#2A2430</item>
+        <item name="flowAccentSoft">#38DDBB7C</item>
+        <item name="flowKeyAccentSoft">#625758</item>
+        <item name="flowStripIcon">#B0A594</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.GoldenAge.Light" parent="">
+        <item name="flowBackground">#D9CDBB</item>
+        <item name="flowKeyboard">#CCBEAA</item>
+        <item name="flowCard">#E2D8C8</item>
+        <item name="flowStripRule">#AE9F89</item>
+        <item name="flowPanelBorder">#AE9F89</item>
+        <item name="flowText">#2A2633</item>
+        <item name="flowTextTyped">#332E3F</item>
+        <item name="flowTextDim">#524A5A</item>
+        <item name="flowKey">#453F55</item>
+        <item name="flowKeyFn">#383342</item>
+        <item name="flowKeyPressed">#5D5672</item>
+        <item name="flowKeyBorder">#302C3A</item>
+        <item name="flowKeyText">#F2E7D7</item>
+        <item name="flowKeyTextFn">#DACDBA</item>
+        <item name="flowKeyTextDim">#B9AEA0</item>
+        <item name="flowKeyTextHint">#978DA0</item>
+        <item name="flowAccent">#5E4F86</item>
+        <item name="flowAccentBorder">#E2A93E</item>
+        <item name="flowOnAccent">#FFF6E8</item>
+        <item name="flowKeyAccent">#E5B75E</item>
+        <item name="flowOnKeyAccent">#2A2430</item>
+        <item name="flowAccentSoft">#385E4F86</item>
+        <item name="flowKeyAccentSoft">#685957</item>
+        <item name="flowStripIcon">#524A5A</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Winter.Dark" parent="">
+        <item name="flowBackground">#161C28</item>
+        <item name="flowKeyboard">#161C28</item>
+        <item name="flowCard">#1F2838</item>
+        <item name="flowStripRule">#42546F</item>
+        <item name="flowPanelBorder">#526886</item>
+        <item name="flowText">#EAF3FB</item>
+        <item name="flowTextTyped">#CBDBEA</item>
+        <item name="flowTextDim">#9DB2CA</item>
+        <item name="flowKey">#2B3A55</item>
+        <item name="flowKeyFn">#222E44</item>
+        <item name="flowKeyPressed">#40557A</item>
+        <item name="flowKeyBorder">#40536F</item>
+        <item name="flowKeyText">#EAF3FB</item>
+        <item name="flowKeyTextFn">#CBDBEA</item>
+        <item name="flowKeyTextDim">#9DB2CA</item>
+        <item name="flowKeyTextHint">#758AA8</item>
+        <item name="flowAccent">#9FD3F2</item>
+        <item name="flowAccentBorder">#B5E0F8</item>
+        <item name="flowOnAccent">#14202F</item>
+        <item name="flowKeyAccent">#9FD3F2</item>
+        <item name="flowOnKeyAccent">#14202F</item>
+        <item name="flowAccentSoft">#389FD3F2</item>
+        <item name="flowKeyAccentSoft">#455C78</item>
+        <item name="flowStripIcon">#9DB2CA</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Winter.Light" parent="">
+        <item name="flowBackground">#E3ECF4</item>
+        <item name="flowKeyboard">#D0DDE9</item>
+        <item name="flowCard">#EDF3F8</item>
+        <item name="flowStripRule">#A5BACE</item>
+        <item name="flowPanelBorder">#A5BACE</item>
+        <item name="flowText">#17233A</item>
+        <item name="flowTextTyped">#22304A</item>
+        <item name="flowTextDim">#475A76</item>
+        <item name="flowKey">#3B527B</item>
+        <item name="flowKeyFn">#334769</item>
+        <item name="flowKeyPressed">#587099</item>
+        <item name="flowKeyBorder">#2F4263</item>
+        <item name="flowKeyText">#F4F9FD</item>
+        <item name="flowKeyTextFn">#D8E6F3</item>
+        <item name="flowKeyTextDim">#BACDE2</item>
+        <item name="flowKeyTextHint">#92A8C6</item>
+        <item name="flowAccent">#2B6A99</item>
+        <item name="flowAccentBorder">#74C6F8</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">#92D3FA</item>
+        <item name="flowOnKeyAccent">#14202F</item>
+        <item name="flowAccentSoft">#382B6A99</item>
+        <item name="flowKeyAccentSoft">#4E6E97</item>
+        <item name="flowStripIcon">#475A76</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Harvest.Dark" parent="">
+        <item name="flowBackground">#2A241C</item>
+        <item name="flowKeyboard">#2A241C</item>
+        <item name="flowCard">#352E24</item>
+        <item name="flowStripRule">#6B5E4B</item>
+        <item name="flowPanelBorder">#7A6C57</item>
+        <item name="flowText">#F3E9D8</item>
+        <item name="flowTextTyped">#DDCFB8</item>
+        <item name="flowTextDim">#C2B49D</item>
+        <item name="flowKey">#4B4133</item>
+        <item name="flowKeyFn">#3D3529</item>
+        <item name="flowKeyPressed">#645845</item>
+        <item name="flowKeyBorder">#685C49</item>
+        <item name="flowKeyText">#F3E9D8</item>
+        <item name="flowKeyTextFn">#DDCFB8</item>
+        <item name="flowKeyTextDim">#C8BAA3</item>
+        <item name="flowKeyTextHint">#A0927C</item>
+        <item name="flowAccent">#AFC065</item>
+        <item name="flowAccentBorder">#BDCF72</item>
+        <item name="flowOnAccent">#1F2110</item>
+        <item name="flowKeyAccent">#AFC065</item>
+        <item name="flowOnKeyAccent">#1F2110</item>
+        <item name="flowAccentSoft">#38AFC065</item>
+        <item name="flowKeyAccentSoft">#615D3E</item>
+        <item name="flowStripIcon">#C2B49D</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Harvest.Light" parent="">
+        <item name="flowBackground">#EDE3D2</item>
+        <item name="flowKeyboard">#DFD1BA</item>
+        <item name="flowCard">#F4ECDE</item>
+        <item name="flowStripRule">#C2B193</item>
+        <item name="flowPanelBorder">#C2B193</item>
+        <item name="flowText">#33291C</item>
+        <item name="flowTextTyped">#4B3E2A</item>
+        <item name="flowTextDim">#67583F</item>
+        <item name="flowKey">#F8F1E4</item>
+        <item name="flowKeyFn">#EADDC8</item>
+        <item name="flowKeyPressed">#D8C8AB</item>
+        <item name="flowKeyBorder">#CFBFA3</item>
+        <item name="flowKeyText">#33291C</item>
+        <item name="flowKeyTextFn">#4B3E2A</item>
+        <item name="flowKeyTextDim">#67583F</item>
+        <item name="flowKeyTextHint">#988869</item>
+        <item name="flowAccent">#5B7024</item>
+        <item name="flowAccentBorder">#6B832C</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">#5B7024</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowAccentSoft">#385B7024</item>
+        <item name="flowKeyAccentSoft">#D5D5BA</item>
+        <item name="flowStripIcon">#67583F</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Spring.Dark" parent="">
+        <item name="flowBackground">#171E1A</item>
+        <item name="flowKeyboard">#171E1A</item>
+        <item name="flowCard">#1F2823</item>
+        <item name="flowStripRule">#475B4F</item>
+        <item name="flowPanelBorder">#586E61</item>
+        <item name="flowText">#EAF3EC</item>
+        <item name="flowTextTyped">#CADACE</item>
+        <item name="flowTextDim">#A0B5A6</item>
+        <item name="flowKey">#2C3A32</item>
+        <item name="flowKeyFn">#232F28</item>
+        <item name="flowKeyPressed">#3F5347</item>
+        <item name="flowKeyBorder">#42554A</item>
+        <item name="flowKeyText">#EAF3EC</item>
+        <item name="flowKeyTextFn">#CADACE</item>
+        <item name="flowKeyTextDim">#A0B5A6</item>
+        <item name="flowKeyTextHint">#788D7F</item>
+        <item name="flowAccent">#7FBAEA</item>
+        <item name="flowAccentBorder">#92C8F3</item>
+        <item name="flowOnAccent">#12202C</item>
+        <item name="flowKeyAccent">#7FBAEA</item>
+        <item name="flowOnKeyAccent">#12202C</item>
+        <item name="flowAccentSoft">#387FBAEA</item>
+        <item name="flowKeyAccentSoft">#3E565A</item>
+        <item name="flowStripIcon">#A0B5A6</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Spring.Light" parent="">
+        <item name="flowBackground">#DFE9DC</item>
+        <item name="flowKeyboard">#CBD9C9</item>
+        <item name="flowCard">#EAF1E7</item>
+        <item name="flowStripRule">#A9BCA6</item>
+        <item name="flowPanelBorder">#A9BCA6</item>
+        <item name="flowText">#1D2A20</item>
+        <item name="flowTextTyped">#304134</item>
+        <item name="flowTextDim">#4A5E4F</item>
+        <item name="flowKey">#EFF5EC</item>
+        <item name="flowKeyFn">#DAE6D6</item>
+        <item name="flowKeyPressed">#C2D3BF</item>
+        <item name="flowKeyBorder">#B4C7B1</item>
+        <item name="flowKeyText">#1D2A20</item>
+        <item name="flowKeyTextFn">#304134</item>
+        <item name="flowKeyTextDim">#4A5E4F</item>
+        <item name="flowKeyTextHint">#7E9281</item>
+        <item name="flowAccent">#2A6AA6</item>
+        <item name="flowAccentBorder">#2F7AC0</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">#2A6AA6</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowAccentSoft">#382A6AA6</item>
+        <item name="flowKeyAccentSoft">#C4D6DD</item>
+        <item name="flowStripIcon">#4A5E4F</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Ragnarok.Dark" parent="">
+        <item name="flowBackground">#1A1A1B</item>
+        <item name="flowKeyboard">#1A1A1B</item>
+        <item name="flowCard">#212020</item>
+        <item name="flowStripRule">#5B5B5B</item>
+        <item name="flowPanelBorder">#6C6C6C</item>
+        <item name="flowText">#FFFFFF</item>
+        <item name="flowTextTyped">#D9D9D9</item>
+        <item name="flowTextDim">#A8A8A8</item>
+        <item name="flowKey">#212020</item>
+        <item name="flowKeyFn">#2A2929</item>
+        <item name="flowKeyPressed">#3A3939</item>
+        <item name="flowKeyBorder">#3F3F3F</item>
+        <item name="flowKeyText">#FFFFFF</item>
+        <item name="flowKeyTextFn">#D9D9D9</item>
+        <item name="flowKeyTextDim">#A8A8A8</item>
+        <item name="flowKeyTextHint">#747474</item>
+        <item name="flowAccent">#E8452A</item>
+        <item name="flowAccentBorder">#F24B2C</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">#E8452A</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowAccentSoft">#38E8452A</item>
+        <item name="flowKeyAccentSoft">#4D2822</item>
+        <item name="flowStripIcon">#A8A8A8</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+    <style name="FlowTheme.Ragnarok.Light" parent="">
+        <item name="flowBackground">#FFFFFF</item>
+        <item name="flowKeyboard">#ECECED</item>
+        <item name="flowCard">#F7F7F7</item>
+        <item name="flowStripRule">#D6D6D6</item>
+        <item name="flowPanelBorder">#CFCFCF</item>
+        <item name="flowText">#1A1A1B</item>
+        <item name="flowTextTyped">#1F1F1F</item>
+        <item name="flowTextDim">#636363</item>
+        <item name="flowKey">#FFFFFF</item>
+        <item name="flowKeyFn">#F7F7F7</item>
+        <item name="flowKeyPressed">#E4E4E5</item>
+        <item name="flowKeyBorder">#E2E2E2</item>
+        <item name="flowKeyText">#1A1A1B</item>
+        <item name="flowKeyTextFn">#3F3F3F</item>
+        <item name="flowKeyTextDim">#6B6B6B</item>
+        <item name="flowKeyTextHint">#9A9A9A</item>
+        <item name="flowAccent">#D63A1A</item>
+        <item name="flowAccentBorder">#DB3C1A</item>
+        <item name="flowOnAccent">#FFFFFF</item>
+        <item name="flowKeyAccent">#D63A1A</item>
+        <item name="flowOnKeyAccent">#FFFFFF</item>
+        <item name="flowAccentSoft">#38D63A1A</item>
+        <item name="flowKeyAccentSoft">#F6D4CD</item>
+        <item name="flowStripIcon">#636363</item>
+        <item name="flowTintIcons">true</item>
+    </style>
+</resources>

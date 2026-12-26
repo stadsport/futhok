@@ -2,7 +2,7 @@
 
 Futhok is a fresh re-imagining of the smartphone keyboard for Android. Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, and ship an autocorrect that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
 
-Futhok is in testing. This repository is where its problems are reported and tracked.
+Futhok is in testing. This repository holds its source code, and is where its problems are reported and tracked.
 
 ## Offline First
 
@@ -51,6 +51,15 @@ Speech is told from silence by [Silero VAD](https://github.com/snakers4/silero-v
 In Futhok, open its settings and choose **Report a Problem** (it is also in the layout editor). That opens a new report here with your Futhok version, Android version and phone model filled in. Or [open a report yourself](../../issues/new).
 
 Reports are public, so please leave out anything private. Futhok never adds anything you typed or dictated.
+
+## The Source
+
+Futhok is open source under the [Apache License 2.0](LICENSE). It is built on the Android Open Source Project's keyboard (LatinIME). Everything it uses, with each licence, is in [THIRD_PARTY.md](THIRD_PARTY.md).
+
+- **Build it and find your way around:** [docs/DEVELOPERS.md](docs/DEVELOPERS.md)
+- **How it works:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+- **Send a change:** [CONTRIBUTING.md](CONTRIBUTING.md)
+- **Report a security problem, in private:** [SECURITY.md](SECURITY.md)
 
 ---
 

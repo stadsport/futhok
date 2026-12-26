@@ -1,0 +1,141 @@
+{
+ "format": 1,
+ "version": 3,
+ "minAppVersion": 1,
+ "files": {
+  "parakeet-v3-5s-int8": {
+   "url": "https://huggingface.co/litert-community/parakeet-tdt-0.6b-v3/resolve/d4eae169c98e8e74706426bf2f81c5402fdf2ae6/parakeet_tdt_0.6b_v3_5s_i8_stateful.tflite",
+   "size": 614261072,
+   "sha256": "334745b8bc7fd372b1c213516f0b6338bb827b1a2abb3e77ad35fe6fea5cd16b"
+  },
+  "parakeet-v3-tokenizer": {
+   "url": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/resolve/541d1f99c6b0c3cd0b11a95167540bb8edefd82b/tokenizer.json",
+   "size": 1159960,
+   "sha256": "bd321b096832a3f270bd3b2a88823957920f1a5c5ada71114a26ea729d0cbe91"
+  },
+  "gemma-4-e2b": {
+   "url": "https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm/resolve/c6a1202a829ddd234650c1adaebfa7215c935c8b/gemma-4-E2B-it.litertlm",
+   "size": 2481831936,
+   "sha256": "3bbd6af6e175fec302cf1a0ebbbf13a0dd15a446215e20abec980042d9f27415"
+  },
+  "phonon-encoder-int8": {
+   "url": "https://huggingface.co/litert-community/Phonon-2.5-English/resolve/8d547a2c6e53a8eed77673066074c7f809d2b313/phonon25en_encoder_i8.tflite",
+   "size": 902202176,
+   "sha256": "fa1a000081205f1a1fc96355919f4fcc5c7488468d5d75ce4055edc0b4c48069"
+  },
+  "phonon-decoder-int8": {
+   "url": "https://huggingface.co/litert-community/Phonon-2.5-English/resolve/8d547a2c6e53a8eed77673066074c7f809d2b313/phonon25en_decoder_i8.tflite",
+   "size": 17866768,
+   "sha256": "c0cce0ab754fb297628da78dd18ca6d385bed18a7dcb3d2d6a3446261cd0aa3f"
+  },
+  "phonon-mel-5s": {
+   "url": "https://huggingface.co/litert-community/Phonon-2.5-English/resolve/8d547a2c6e53a8eed77673066074c7f809d2b313/phonon25en_mel_5s.tflite",
+   "size": 1288644,
+   "sha256": "91dbe46288c5feefc064bf2e181edebd1b5503310b7a6f2e233ce7b80e181fd9"
+  },
+  "phonon-mel-10s": {
+   "url": "https://huggingface.co/litert-community/Phonon-2.5-English/resolve/8d547a2c6e53a8eed77673066074c7f809d2b313/phonon25en_mel_10s.tflite",
+   "size": 1608068,
+   "sha256": "89cdd51d80f1fb829584b6d8d24e188a8f0c880b1aefae070245b71dc8977ccd"
+  },
+  "phonon-mel-15s": {
+   "url": "https://huggingface.co/litert-community/Phonon-2.5-English/resolve/8d547a2c6e53a8eed77673066074c7f809d2b313/phonon25en_mel_15s.tflite",
+   "size": 1932644,
+   "sha256": "74d7c56cf44caae5b64e447a6334899321c55116af2a884b402d22a5d8a5ecb7"
+  },
+  "fun-asr-nano": {
+   "url": "https://huggingface.co/litert-community/Fun-ASR-Nano-2512/resolve/d0ec3398c2bff5769d79ddbfeadab5acf0998515/Fun-ASR-Nano-2512.litertlm",
+   "size": 1256292352,
+   "sha256": "21d63a68e5b7e71e5c79bfe106f7ddfb3e2cbfd074f0bc82661993e6591d30b1"
+  }
+ },
+ "models": {
+  "parakeet-v3": {
+   "name": "Parakeet TDT 0.6B v3",
+   "role": "speech",
+   "engine": "parakeet",
+   "backends": [
+    "cpu"
+   ],
+   "files": {
+    "parakeet_tdt_0.6b_v3_5s_i8_stateful.tflite": "parakeet-v3-5s-int8",
+    "tokenizer.json": "parakeet-v3-tokenizer"
+   },
+   "licence": "CC BY 4.0",
+   "attribution": "NVIDIA. Converted to LiteRT by litert-community."
+  },
+  "phonon-2.5-en": {
+   "name": "Phonon 2.5 English",
+   "role": "speech",
+   "engine": "phonon",
+   "backends": [
+    "cpu"
+   ],
+   "files": {
+    "phonon25en_encoder_i8.tflite": "phonon-encoder-int8",
+    "phonon25en_decoder_i8.tflite": "phonon-decoder-int8",
+    "phonon25en_mel_5s.tflite": "phonon-mel-5s",
+    "phonon25en_mel_10s.tflite": "phonon-mel-10s",
+    "phonon25en_mel_15s.tflite": "phonon-mel-15s",
+    "tokenizer.json": "parakeet-v3-tokenizer"
+   },
+   "licence": "CC BY 4.0",
+   "attribution": "FermionResearch, based on NVIDIA Parakeet TDT 0.6B v3. Converted to LiteRT by litert-community."
+  },
+  "gemma-4-e2b": {
+   "name": "Gemma 4 E2B",
+   "role": "cleanup",
+   "engine": "litert-lm",
+   "backends": [
+    "gpu",
+    "cpu"
+   ],
+   "files": {
+    "gemma-4-E2B-it.litertlm": "gemma-4-e2b"
+   },
+   "licence": "Apache 2.0",
+   "attribution": "Google. Converted to LiteRT-LM by litert-community."
+  },
+  "fun-asr-nano": {
+   "name": "Fun-ASR-Nano",
+   "role": "speech",
+   "engine": "fun-asr",
+   "backends": [
+    "gpu",
+    "cpu"
+   ],
+   "files": {
+    "Fun-ASR-Nano-2512.litertlm": "fun-asr-nano"
+   },
+   "licence": "Apache 2.0",
+   "attribution": "FunAudioLLM, Tongyi Lab, based on Qwen3-0.6B. Converted to LiteRT-LM by litert-community."
+  }
+ },
+ "bundles": {
+  "default": {
+   "models": [
+    "parakeet-v3",
+    "gemma-4-e2b"
+   ],
+   "fallbacks": [
+    "phonon-2.5-en"
+   ],
+   "minRamMb": 7000
+  },
+  "lite": {
+   "models": [
+    "parakeet-v3"
+   ],
+   "fallbacks": [
+    "phonon-2.5-en"
+   ],
+   "minRamMb": 5000
+  }
+ },
+ "languages": {
+  "zh": {
+   "model": "fun-asr-nano",
+   "minRamMb": 10000
+  }
+ }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Split layout on the large screen by default (docs/DECISIONS.md, 2026-12-20). -->
+    <bool name="flow_default_split_keyboard">true</bool>
+</resources>

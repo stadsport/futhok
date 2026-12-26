@@ -1,0 +1,109 @@
+{
+ "litert-community/parakeet-tdt-0.6b-v3": {
+  "revision": "d4eae169c98e8e74706426bf2f81c5402fdf2ae6",
+  "files": {
+   "parakeet_tdt_0.6b_v3_5s_f32_stateful_Qualcomm_SM8750.tflite": {
+    "size": 1274777312,
+    "sha256": "1dd2f826fb669b6de3910975573021531f65411a80b8dbdafc7a70b4d33f8233"
+   },
+   "parakeet_tdt_0.6b_v3_5s_i8_stateful.tflite": {
+    "size": 614261072,
+    "sha256": "334745b8bc7fd372b1c213516f0b6338bb827b1a2abb3e77ad35fe6fea5cd16b"
+   }
+  }
+ },
+ "nvidia/parakeet-tdt-0.6b-v3": {
+  "revision": "541d1f99c6b0c3cd0b11a95167540bb8edefd82b",
+  "files": {
+   "tokenizer.json": {
+    "size": 1159960,
+    "sha256": "bd321b096832a3f270bd3b2a88823957920f1a5c5ada71114a26ea729d0cbe91"
+   }
+  }
+ },
+ "litert-community/Phonon-2.5-English": {
+  "revision": "8d547a2c6e53a8eed77673066074c7f809d2b313",
+  "files": {
+   "phonon25en_decoder_i8.tflite": {
+    "size": 17866768,
+    "sha256": "c0cce0ab754fb297628da78dd18ca6d385bed18a7dcb3d2d6a3446261cd0aa3f"
+   },
+   "phonon25en_encoder_f16.tflite": {
+    "size": 1450788816,
+    "sha256": "8fae276630cc911c8d60645f8721dcfc92c06f90a34ebc469e83a8cb13db5b86"
+   },
+   "phonon25en_encoder_i8.tflite": {
+    "size": 902202176,
+    "sha256": "fa1a000081205f1a1fc96355919f4fcc5c7488468d5d75ce4055edc0b4c48069"
+   },
+   "phonon25en_mel_10s.tflite": {
+    "size": 1608068,
+    "sha256": "89cdd51d80f1fb829584b6d8d24e188a8f0c880b1aefae070245b71dc8977ccd"
+   },
+   "phonon25en_mel_15s.tflite": {
+    "size": 1932644,
+    "sha256": "74d7c56cf44caae5b64e447a6334899321c55116af2a884b402d22a5d8a5ecb7"
+   },
+   "phonon25en_mel_20s.tflite": {
+    "size": 2252068,
+    "sha256": "7684c1444fd4d1dfd6bf51c33d9548312fd2322ead7bcfd269ee3218f45ba28a"
+   },
+   "phonon25en_mel_25s.tflite": {
+    "size": 2576644,
+    "sha256": "6d1bf63343d94d64bcd94e6af9a586369f02b6b8846d3bc437cfdcdf775f119a"
+   },
+   "phonon25en_mel_30s.tflite": {
+    "size": 2896076,
+    "sha256": "7deaca292363096375bcf1a64904dd1891ca9409ddba2e067a88e121803f10cc"
+   },
+   "phonon25en_mel_5s.tflite": {
+    "size": 1288644,
+    "sha256": "91dbe46288c5feefc064bf2e181edebd1b5503310b7a6f2e233ce7b80e181fd9"
+   },
+   "phonon25en_mel_7.5s.tflite": {
+    "size": 1448356,
+    "sha256": "3c0192acc09a4f65022e2b5c13436bf51f54280e1e26e7dc388d513a150fa5c9"
+   },
+   "tokenizer.json": {
+    "size": 1159960,
+    "sha256": "bd321b096832a3f270bd3b2a88823957920f1a5c5ada71114a26ea729d0cbe91"
+   }
+  }
+ },
+ "litert-community/gemma-4-E2B-it-litert-lm": {
+  "revision": "c6a1202a829ddd234650c1adaebfa7215c935c8b",
+  "files": {
+   "gemma-4-E2B-it.litertlm": {
+    "size": 2481831936,
+    "sha256": "3bbd6af6e175fec302cf1a0ebbbf13a0dd15a446215e20abec980042d9f27415"
+   }
+  }
+ },
+ "litert-community/Qwen3.5-2B": {
+  "revision": "35ec147741659e16b156be7b46c35b2a624cb80a",
+  "files": {
+   "Qwen3.5-2B_int8_gpu_composite_v0200.litertlm": {
+    "size": 2042986496,
+    "sha256": "3310d2c2694c7a452e07100802d0e47bd19586be597ad2c3ff8af2cfcce17de7"
+   }
+  }
+ },
+ "litert-community/Qwen3.5-0.8B": {
+  "revision": "3ca2d017227a69de81f4c758b9f4abfd2910e1c6",
+  "files": {
+   "Qwen3.5-0.8B_mixed48_h1024.litertlm": {
+    "size": 486539264,
+    "sha256": "61c65dbcaa86461184df1b60a82941c5d3e65fb535411d1b2192ccf222e98b35"
+   }
+  }
+ },
+ "litert-community/Fun-ASR-Nano-2512": {
+  "revision": "d0ec3398c2bff5769d79ddbfeadab5acf0998515",
+  "files": {
+   "Fun-ASR-Nano-2512.litertlm": {
+    "size": 1256292352,
+    "sha256": "21d63a68e5b7e71e5c79bfe106f7ddfb3e2cbfd074f0bc82661993e6591d30b1"
+   }
+  }
+ }
+}

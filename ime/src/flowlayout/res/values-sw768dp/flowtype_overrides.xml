@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FlowType: upstream turns key popups off by default on tablet-size screens, which
+         includes the Fold's main screen. Keep them on everywhere. -->
+    <bool name="config_default_key_preview_popup">true</bool>
+</resources>

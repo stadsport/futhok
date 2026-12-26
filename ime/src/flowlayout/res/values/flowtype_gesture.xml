@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FlowType: swipe typing is on, with FlowType's own gesture decoder
+     (native/jni/src/suggest/policyimpl/gesture/gesture_policy.cpp). Upstream leaves it off
+     because its open-source code has no decoder. -->
+<resources>
+    <bool name="config_gesture_input_enabled_by_build_config">true</bool>
+</resources>

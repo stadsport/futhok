@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title" translatable="false">Futhok</string>
+    <string name="settings_back">Back</string>
+    <!-- Spoken for the - and + buttons; %1$s is what they change. -->
+    <string name="settings_decrease">Decrease %1$s</string>
+    <string name="settings_increase">Increase %1$s</string>
+
+    <!-- Setup, for someone new, and Home's card until Futhok is in use -->
+    <string name="setup_title">Set up Futhok</string>
+    <string name="setup_intro">A keyboard that types, swipes and takes dictation on your phone. What you type and say stays on it.</string>
+    <string name="setup_enable_step_1">Tap the button below to open your device\'s Keyboard settings.</string>
+    <string name="setup_enable_step_2">Enable Futhok.</string>
+    <string name="setup_enable_step_3">Return to this page if it doesn\'t happen automatically.</string>
+    <string name="setup_switch_steps">Tap the button below to select your active keyboard. Then select Futhok from the list.</string>
+    <string name="setup_voice_title">Download Voice Models</string>
+    <string name="setup_voice_skipped">You can type and swipe without them. They are under Voice Dictation in these settings whenever you want to dictate.</string>
+    <string name="setup_microphone_title">Allow the Microphone</string>
+    <string name="setup_microphone_skipped">Futhok asks again when you use the mic key.</string>
+    <!-- The _spoken texts are shown while a screen reader is on, where touching and holding work differently. -->
+    <string name="setup_try_typing_spoken">Move a finger over the keys to hear them, and lift it to type the one you are on.</string>
+    <string name="setup_try_voice">To dictate, hold the mic key at the right end of the bar above the keys. Talk once the bar has filled, and let go when you are done.</string>
+    <string name="setup_try_voice_spoken">To dictate, double-tap the Voice mode key at the right end of the bar above the keys, then talk after the tone. Double-tap again when you are done.</string>
+    <string name="setup_try_voice_later">The mic key appears above the keys once the voice models are downloaded and tested. You can start typing now.</string>
+    <string name="setup_try_voice_tap">To dictate, tap the mic key at the right end of the bar above the keys, then talk. Tap it to stop and start listening, and hold it to close.</string>
+    <string name="setup_try_voice_hold">To dictate, hold the mic key at the right end of the bar above the keys until the bar has filled, then talk. Tap it to stop and start listening, and hold it again to close.</string>
+    <string name="setup_theme_title">Pick Your Colors</string>
+    <string name="setup_theme_note">Everything here changes as you pick. You can change it any time under Appearance &amp; Layout.</string>
+    <string name="setup_mic_key_title">How Should the Mic Work?</string>
+    <string name="setup_mic_key_tap">Tap the mic to start. Tap it again to pause, and hold it to close.</string>
+    <string name="setup_mic_key_hold">Hold the mic for a moment to start. Then tap it to pause, and hold it again to close.</string>
+    <string name="setup_mic_key_talk">Like a walkie-talkie: hold the mic while you talk, and let go when you\'re done.</string>
+    <string name="setup_mic_key_note">You can change this any time under Voice Dictation.</string>
+    <string name="setup_tour_layout_title">Make It Fit Your Hands</string>
+    <string name="setup_tour_layout">Tap the keyboard and cog button above the keys to resize and move the keyboard. Tap Keys there to resize any key, or hold a key to move it. On a wide screen, the keyboard can split in two.</string>
+    <string name="setup_tour_cursor_title">Steer the Cursor from the Spacebar</string>
+    <string name="setup_tour_cursor">Slide your finger along the spacebar to move the cursor along a line. Hold the spacebar first, then move in any direction to go up and down between lines too.</string>
+    <string name="setup_tour_private_title">What You Type Stays Here</string>
+    <string name="setup_tour_private">Typing, dictation and translation all happen on your phone. Futhok goes online only to get its voice models, never with what you type or say.</string>
+    <string name="setup_tune_title">Improve Your Accuracy</string>
+    <string name="setup_tune_offer">Tap %1$d short sentences, and Futhok learns where your fingers land on the keys, so it can better tell which letter you meant. It takes about two minutes.</string>
+    <string name="setup_tune_start">Start tuning</string>
+    <string name="setup_tune_skipped">Futhok also learns from your taps as you type.</string>
+    <string name="setup_finish_title">You\'re All Set</string>
+    <!-- "Tune it now" is typing_adapt_tune -->
+    <string name="setup_tune_tip">If autocorrect ever starts to feel like it\'s marking more mistakes than usual, try a quick tune-up: in these settings, open Typing &amp; Swiping and tap Tune it now.</string>
+    <string name="setup_tune_screen">Tune this screen</string>
+    <string name="setup_progress">Step %1$d of %2$d</string>
+    <string name="setup_next">Next</string>
+    <string name="setup_skip">Skip with Defaults</string>
+    <string name="setup_finish">Finish</string>
+    <string name="setup_later">Set up later</string>
+    <string name="setup_continue">Continue setup</string>
+    <string name="setup_unskip">Do it now</string>
+    <string name="setup_state_done">Done</string>
+    <string name="setup_state_skipped">Skipped</string>
+    <string name="setup_state_unavailable">Not available</string>
+    <string name="setup_state_running">In progress</string>
+    <string name="setup_enable_title">Enable Futhok</string>
+    <string name="setup_enable_description">Futhok isn\'t turned on as a keyboard yet. Turn it on in your phone\'s keyboard list.</string>
+    <string name="setup_enable_button">Open keyboard list</string>
+    <string name="setup_switch_title">Switch to Futhok</string>
+    <string name="setup_switch_description">Futhok is turned on, but it isn\'t the keyboard you\'re using.</string>
+    <string name="setup_switch_button">Choose keyboard</string>
+
+    <!-- Home: pages -->
+    <string name="home_appearance">Appearance &amp; Layout</string>
+    <string name="home_appearance_description">Theme, light or dark, font, label size, split keyboard and number row.</string>
+    <string name="home_languages">Languages</string>
+    <string name="home_languages_description">Choose the languages you type in.</string>
+    <string name="home_version">Futhok %1$s (%2$s)</string>
+
+    <!-- Appearance -->
+    <string name="appearance_theme">Theme</string>
+    <string name="appearance_theme_system">System</string>
+    <string name="appearance_theme_light">Light</string>
+    <string name="appearance_theme_dark">Dark</string>
+    <string name="appearance_theme_black">Black</string>
+    <!-- In the order of flow_theme_values. -->
+    <string-array name="appearance_theme_descriptions">
+        <item>Neutral grays, with an accent color you pick below.</item>
+        <item>The app icon: dark purple keys, sand and gold.</item>
+        <item>Muted cobalt keys with icy blue accents.</item>
+        <item>Soft tans with warm green accents.</item>
+        <item>Muted green with blue accents.</item>
+        <item>Neutral grays with an orange red.</item>
+    </string-array>
+    <string name="appearance_mode">Light or Dark</string>
+    <string name="appearance_mode_description">System follows your phone\'s dark mode. Black is the dark version on pure black, for OLED screens. These settings use the same colors.</string>
+    <string name="appearance_accent">Accent Color</string>
+    <string name="appearance_accent_description">The Enter key, the swipe trail, switches and highlights.</string>
+    <string name="appearance_font">Key Font</string>
+    <string name="appearance_font_description">Used on the keys and in the suggestions.</string>
+    <string name="appearance_label_size">Label Size</string>
+    <string name="appearance_label_size_value">%d%%</string>
+    <string name="appearance_split">Split Keyboard</string>
+    <string name="appearance_number_row">Number Row</string>
+    <string name="appearance_number_row_description">1 to 0 above the letters. The keyboard gets taller; the other keys keep their size. Password fields always have it.</string>
+    <string name="appearance_number_row_foldable">1 to 0 above the letters. The keyboard gets taller; the other keys keep their size. Password fields always have it. Each screen has its own switch: this is the one for the screen you are on.</string>
+    <string name="appearance_placement">Keyboard Size &amp; Position</string>
+    <string name="appearance_placement_description">Tap the keyboard and cog button above the keys to move and resize the keyboard. Each screen and orientation keeps its own size and position.</string>
+    <string name="appearance_placement_reset">Reset on all screens</string>
+    <string name="appearance_placement_none">Every screen uses the standard size and position.</string>
+    <string name="appearance_custom_styles">Custom Input Styles</string>
+    <string name="appearance_custom_styles_description">Add a layout for another language, such as German on QWERTY.</string>
+    <!-- Home: rebuilt pages (step 3) -->
+    <string name="home_typing">Typing &amp; Swiping</string>
+    <string name="home_typing_description">Autocorrect, swiping, suggestions, clipboard history and your personal dictionary.</string>
+    <string name="home_sound">Sound &amp; Feel</string>
+    <string name="home_sound_description">Vibration, key sounds, key popups and the long-press delay.</string>
+
+    <!-- Typing and swiping -->
+    <string name="typing_section_correction">Text Correction</string>
+    <string name="typing_section_swiping">Swiping</string>
+    <string name="typing_section_suggestions">Suggestions</string>
+    <string name="typing_auto_cap">Auto-Capitalization</string>
+    <string name="typing_auto_cap_description">Capitalizes the first word of each sentence.</string>
+    <string name="typing_double_space">Double-Space Full Stop</string>
+    <string name="typing_double_space_description">Tapping space twice types a full stop and a space.</string>
+    <string name="typing_autocorrect">Autocorrect</string>
+    <string name="typing_autocorrect_description">Space and punctuation fix likely typos.</string>
+    <string name="typing_adapt">Adapt to Where You Tap</string>
+    <string name="typing_adapt_description">Notices where your fingers land on the letters and moves each key\'s target to match, separately for each screen. It keeps only averages, never what you type. Turning it off forgets them.</string>
+    <string name="typing_adapt_tune">Tune it now</string>
+    <!-- The tune-up -->
+    <string name="tune_title">Tune to Your Taps</string>
+    <string name="tune_about">Tap each sentence at your normal speed, then press Enter. Don\'t swipe, and don\'t fix mistakes: they show where your fingers land. Only averages are kept, not what you typed. Hold the phone as you usually do: upright and sideways are tuned separately.</string>
+    <string name="tune_about_foldable">Tap each sentence at your normal speed, then press Enter. Don\'t swipe, and don\'t fix mistakes: they show where your fingers land. Only averages are kept, not what you typed. Hold the phone as you usually do: each screen is tuned separately, and so are upright and sideways.</string>
+    <string name="tune_progress">Sentence %1$d of %2$d</string>
+    <string name="tune_field">Type the sentence here</string>
+    <string name="tune_no_match">That didn\'t match the sentence. Tap it once more, letter by letter.</string>
+    <string name="tune_screen_reader">There is nothing to tune while a screen reader is on: each key you choose is typed exactly, wherever your finger was on it.</string>
+    <string name="tune_not_ready">Tuning needs Futhok as your keyboard. Turn it on or switch to it first, from the first settings page.</string>
+    <string name="tune_done">Done. The letters now follow your fingers.</string>
+    <string name="tune_middle">Your taps land close to the middle of the letters.</string>
+    <string name="tune_off">On average, your taps land %1$s.</string>
+    <string name="tune_both">%1$s and %2$s</string>
+    <string name="tune_low">about %1$d%% of a key low</string>
+    <string name="tune_high">about %1$d%% of a key high</string>
+    <string name="tune_left">about %1$d%% of a key to the left</string>
+    <string name="tune_right">about %1$d%% of a key to the right</string>
+    <string name="tune_other_screen">Fold or unfold the phone to tune the other screen.</string>
+    <string name="tune_goes_on">It keeps learning as you type.</string>
+    <string name="tune_again">Go again</string>
+    <string name="tune_finish">Finish</string>
+    <string name="typing_emoji">Emoji</string>
+    <string name="typing_emoji_description">Suggests an emoji after a word that has a clear one, like pizza. Your word stays.</string>
+    <string name="typing_suggestions">Show Suggested Words</string>
+    <string name="typing_suggestions_description">Shows suggested words above the keys while you type.</string>
+    <string name="typing_next_word">Next-Word Suggestions</string>
+    <string name="typing_next_word_description">Suggests the next word after you finish one.</string>
+    <string name="typing_block_offensive">Block Offensive Words</string>
+    <string name="typing_block_offensive_description">Doesn\'t suggest words that may be offensive.</string>
+    <string name="typing_clipboard">Clipboard History</string>
+    <string name="typing_clipboard_description">Remembers the last 20 texts you copy, each for an hour, and adds a button to the suggestion bar to paste them. In web address, email, phone and number fields, a copied text that fits is offered right on the bar. Turning it off forgets them.</string>
+    <string name="typing_learn">Learn from Your Typing</string>
+    <string name="typing_learn_description">Remembers words you type, on this phone only, to improve suggestions.</string>
+    <string name="typing_translator">Translator</string>
+    <string name="typing_translator_description">Adds a button to the suggestion bar that translates what you type or dictate, on this phone, between English and Spanish, French or Chinese.</string>
+    <string name="typing_translator_careful">Translations can be wrong while sounding right. Don\'t rely on them for allergies, medicines or anything else that matters.</string>
+    <!-- Whether the model it needs is there -->
+    <string name="typing_translator_missing">It needs the Standard voice models, which aren\'t on this phone yet.</string>
+    <string name="typing_translator_memory">It needs the Standard voice models, and this phone doesn\'t have enough memory for them.</string>
+    <string name="typing_translator_testing">The model it needs is still being tested on this phone.</string>
+    <string name="typing_translator_broken">The model it needs doesn\'t work on this phone, so it can\'t translate.</string>
+    <string name="typing_translator_ready">Ready: the model it needs is on this phone and works.</string>
+    <!-- Shown while it is on -->
+    <string name="typing_translator_limit_fields">It isn\'t offered in fields for passwords, numbers, email or web addresses, or in private ones.</string>
+    <string name="typing_translator_limit_typing">Typing in another language than English has no autocorrect or suggestions.</string>
+    <string name="typing_translator_limit_chinese">Dictating Chinese needs one more model, under Voice Dictation.</string>
+    <string name="typing_translator_limit_speakers">To read a text aloud, it needs an offline voice for that language. Tap a dimmed speaker to add one.</string>
+    <string name="typing_personal_dictionary">Personal Dictionary</string>
+    <string name="typing_personal_dictionary_description">Words you\'ve added, with optional shortcuts.</string>
+
+    <!-- Swiping -->
+    <string name="swipe_enabled">Swipe Typing</string>
+    <string name="swipe_enabled_description">Type a word by sliding your finger across its letters.</string>
+    <string name="swipe_floating_word">Floating Word</string>
+    <string name="swipe_floating_word_description">Shows the word you\'re swiping as you go.</string>
+    <string name="swipe_trail">Swipe Trail</string>
+    <string name="swipe_trail_description">Draws a line where your finger moves.</string>
+
+    <!-- Sound and feel -->
+    <string name="sound_vibration">Vibration</string>
+    <string name="sound_vibration_description">A click under your finger on each key press.</string>
+    <string name="sound_click_strength">Click strength</string>
+    <string name="sound_delete_ticks">Ticks while deleting</string>
+    <string name="sound_delete_ticks_description">A gentle tick for each step while you hold Backspace.</string>
+    <string name="sound_sounds">Key Sounds</string>
+    <string name="sound_sounds_description">Plays a sound on each key press.</string>
+    <string name="sound_system_volume">Use the system volume</string>
+    <string name="sound_volume">Volume</string>
+    <string name="sound_popups">Key Popups</string>
+    <string name="sound_popups_description">Shows a larger letter above each key you press.</string>
+    <string name="percent_value">%d%%</string>
+
+    <string name="advanced_long_press">Long-Press Delay</string>
+    <string name="advanced_long_press_description">How long to hold a key before its extra characters show.</string>
+    <string name="advanced_long_press_label">Delay</string>
+    <string name="ms_value">%d ms</string>
+    <string name="advanced_popup_linger">Key Popup Linger</string>
+    <string name="advanced_popup_linger_description">How long a key\'s popup stays after you let go.</string>
+    <string name="advanced_popup_linger_none">None</string>
+    <string name="advanced_popup_linger_short">Short</string>
+    <string name="advanced_fixed_vibration">Fixed Vibration Length</string>
+    <string name="advanced_fixed_vibration_description">Replaces the click with a plain buzz of this length.</string>
+    <string name="advanced_vibration_length">Length</string>
+    <string name="advanced_emoji_key">Emoji on Physical Keyboards</string>
+    <string name="advanced_emoji_key_description">The Alt key on a physical keyboard opens the emoji list.</string>
+    <string name="advanced_debug">Debug Settings</string>
+    <string name="advanced_debug_description">Test builds only.</string>
+    <!-- Home: about -->
+    <string name="home_privacy">Data &amp; Privacy</string>
+    <string name="home_privacy_description">How Futhok works and what stays on your phone.</string>
+    <string name="privacy_policy_title">Privacy Policy &amp; Contact</string>
+    <string name="privacy_policy_1">Questions about your privacy in Futhok: %1$s</string>
+    <string name="privacy_policy_2">This page is Futhok\'s privacy policy. It is also on the web, where it opens in your browser.</string>
+    <string name="privacy_policy_open">Open on the Web</string>
+    <string name="privacy_contact" translatable="false">contact@mhallenir.com</string>
+    <string name="privacy_policy_url" translatable="false">https://github.com/stadsport/futhok/blob/main/PRIVACY.md</string>
+    <string name="home_report">Report a Problem</string>
+    <string name="home_report_description">Tell us what went wrong, on GitHub.</string>
+    <string name="report_intro">Something not working, or a cleanup or translation that came out wrong? Report it on GitHub, where Futhok\'s problems are tracked. You need a GitHub account.</string>
+    <string name="report_filled_title">What Gets Filled In</string>
+    <string name="report_filled">Futhok fills in only this line, so the problem can be traced to a version and a phone. You see it on GitHub before you send anything.</string>
+    <string name="report_private">Nothing you typed or dictated is included: Futhok keeps none of it. Describe the problem in your own words, and leave out anything private, since reports are public.</string>
+    <string name="report_open">Open GitHub</string>
+    <string name="report_no_browser">No app on this phone can open the page. The address is %1$s</string>
+    <string name="report_issues_url" translatable="false">https://github.com/stadsport/futhok/issues/new</string>
+    <string name="home_licences">Open Source Licenses</string>
+    <string name="home_licences_description">The open source work Futhok is built on.</string>
+
+    <!-- Voice models. Until Phase 3, dictation is not here yet: say so plainly. -->
+    <string name="voice_title">Voice Dictation</string>
+    <string name="home_voice_description">Dictation, your names and terms, and the voice models.</string>
+    <string name="voice_setup_title">Get ready for dictation</string>
+    <string name="voice_setup">Talk instead of typing. It runs on this phone, using models you download once (%1$s). Typing works fully without them.</string>
+    <string name="voice_setup_open">See voice models</string>
+    <string name="voice_setup_dismiss">Not now</string>
+    <string name="voice_offer_title">Download voice models</string>
+    <string name="voice_offer">For dictation, on this phone and without the internet once they are here. Typing doesn\'t need them.</string>
+    <string name="voice_offer_choice">(Optional) For voice dictation, select the voice model you\'d like to use. Futhok only connects to the internet to get these models. Once downloaded, voice dictation operates completely offline.</string>
+    <string name="voice_standard">Standard</string>
+    <string name="voice_standard_description">Turns speech into text, inserts punctuation, cleans up \"ums\" and \"ahs,\" and accepts verbal corrections like \"scratch that.\"</string>
+    <string name="voice_lite">Lite</string>
+    <string name="voice_lite_description">Turns speech into text and inserts punctuation, keeping your words as spoken. Ideal for devices with less memory or storage.</string>
+    <string name="voice_choice_recommended">%1$s. Recommended for this phone.</string>
+    <string name="voice_choice_memory">Needs more memory than this phone has.</string>
+    <string name="voice_change_title">Voice Transformation</string>
+    <string name="voice_to_lite_title">Change to Lite?</string>
+    <string name="voice_to_lite_body">The model that tidies up text is deleted, which frees its space. Dictation then goes in just as you said it. You can change back, but that downloads the model again.</string>
+    <string name="voice_to_lite_confirm">Change</string>
+    <string name="voice_to_lite_chinese">The Chinese model is deleted too, since only the translator uses it, and Lite has no translator.</string>
+    <string name="voice_to_standard_title">Change to Standard?</string>
+    <string name="voice_to_standard_body">This downloads the model that tidies up text (%1$s). Dictation keeps working as it is until it is here and tested.</string>
+    <string name="voice_sizes">Download: %1$s. Free space: %2$s.</string>
+    <string name="voice_no_room">There isn\'t enough free space. Free up some until about %1$s is available.</string>
+    <string name="voice_download">Download</string>
+    <string name="voice_unsupported_title">Not for this phone</string>
+    <string name="voice_unsupported">Voice models need more memory than this phone has. Typing works fully without them.</string>
+    <string name="voice_no_list_title">No voice models</string>
+    <string name="voice_no_list">This version of Futhok has no voice models to download. Typing works fully without them.</string>
+    <string name="voice_waiting_title">Waiting to download</string>
+    <string name="voice_waiting_wifi">The download starts or goes on by itself when Wi-Fi is available.</string>
+    <string name="voice_waiting_any">The download starts or goes on by itself when there is a connection.</string>
+    <string name="voice_downloading_title">Downloading voice models</string>
+    <string name="voice_downloading">You can leave this page. The download continues, even after a restart.</string>
+    <string name="voice_progress">%1$s of %2$s</string>
+    <string name="voice_paused_title">Download paused</string>
+    <string name="voice_paused">What has arrived is kept.</string>
+    <string name="voice_replace_speech">The speech model doesn\'t work on this phone, so dictation won\'t either. Futhok can download another one to take its place.</string>
+    <string name="voice_replace_cleanup">The model that tidies up text doesn\'t work on this phone. Turning speech into text does. Futhok can download another one to take its place.</string>
+    <string name="voice_replace_button">Download Another Model</string>
+    <string name="voice_replacement">This is a different speech model, because the first one doesn\'t work on this phone.</string>
+    <string name="voice_failed_title">Download stopped</string>
+    <string name="voice_problem_network">The connection was lost. Futhok tries again by itself.</string>
+    <string name="voice_problem_busy">The server is busy. Futhok tries again by itself.</string>
+    <string name="voice_problem_space">There isn\'t enough free space. Free some up, then try again.</string>
+    <string name="voice_problem_file">A file arrived damaged, so Futhok deleted it.</string>
+    <string name="voice_problem_server">The files aren\'t available right now.</string>
+    <string name="voice_pause">Pause</string>
+    <string name="voice_continue">Continue</string>
+    <string name="voice_retry">Try again</string>
+    <string name="voice_cancel">Cancel</string>
+    <string name="voice_update_title">Update available</string>
+    <string name="voice_update">Newer voice models are ready to download. The ones you have keep working until the new ones are installed.</string>
+    <string name="voice_update_button">Update</string>
+    <string name="voice_testing_title">Testing voice models</string>
+    <string name="voice_testing">Futhok is trying each model on this phone. This can take a few minutes.</string>
+    <string name="voice_ready_title">Voice models are ready</string>
+    <string name="voice_ready">They work on this phone. To dictate, hold the mic key above the letters.</string>
+    <string name="voice_ready_spoken">They work on this phone. To dictate, double-tap the Voice mode key above the letters.</string>
+    <string name="voice_broken_title">Voice models don\'t all work</string>
+    <string name="voice_broken_speech">No speech model works on this phone, so dictation won\'t either. You can test again, or delete the models to free their space.</string>
+    <string name="voice_broken_cleanup">The model that tidies up text doesn\'t work on this phone. Turning speech into text does.</string>
+    <string name="voice_chinese_title">Chinese Dictation</string>
+    <string name="voice_chinese">(Optional) An extra model for dictating Chinese into the translator. The other languages don\'t need it.</string>
+    <string name="voice_chinese_testing">Futhok is trying the model on this phone.</string>
+    <string name="voice_chinese_ready">To use it, open the translator with Chinese on the left, then dictate. The text appears once you stop, not while you speak.</string>
+    <string name="voice_chinese_broken">The model doesn\'t work on this phone. You can delete it to free its space.</string>
+    <string name="voice_chinese_remove_title">Delete the Chinese model?</string>
+    <string name="voice_chinese_remove_body">This frees its space. You can download it again later. Dictating in the other languages isn\'t affected.</string>
+    <string name="voice_installed_title">Installed</string>
+    <string name="voice_role_speech">Turns speech into text. %1$s.</string>
+    <string name="voice_role_chinese">Turns Chinese speech into text, for the translator. %1$s.</string>
+    <string name="voice_role_cleanup">Tidies up dictated text. %1$s.</string>
+    <string name="voice_model_testing">Being tested</string>
+    <string name="voice_model_failed">Doesn\'t work on this phone</string>
+    <string name="voice_model_cpu">Works, on the processor</string>
+    <string name="voice_model_gpu">Works, on the graphics chip</string>
+    <string name="voice_model_npu">Works, on the AI chip</string>
+    <string name="voice_space">Model files: %1$s. Prepared from them to start faster: %2$s. Free space: %3$s.</string>
+    <string name="voice_test">Test again</string>
+    <string name="voice_check">Check for updates</string>
+    <string name="voice_check_running">Checking…</string>
+    <string name="voice_check_none">You have the newest models.</string>
+    <string name="voice_check_app">There are newer models, but they need a newer Futhok.</string>
+    <string name="voice_check_failed">Couldn\'t check for updates. Try again later.</string>
+    <string name="voice_delete">Delete</string>
+    <string name="voice_mobile_data">Use Mobile Data</string>
+    <string name="voice_mobile_data_description">When off, downloads wait for Wi-Fi. When on, they can use several gigabytes of your data plan.</string>
+    <string name="dictation_title">Dictation</string>
+    <string name="dictation_description">A mic key at the right end of the suggestion strip turns your speech into text, on this phone. Hold it until the bar fills, then talk. In voice mode, tap it to stop and start listening, and hold it again to close. To take back your last dictation, dictate \"delete that\". Say \"heart emoji\" for an emoji.</string>
+    <string name="dictation_description_push">A mic key at the right end of the suggestion strip turns your speech into text, on this phone. Hold it, talk once the bar has filled, and let go when you are done. To take back your last dictation, dictate \"delete that\". Say \"heart emoji\" for an emoji.</string>
+    <string name="dictation_description_spoken">The Voice mode key at the right end of the suggestion strip turns your speech into text, on this phone. Double-tap it, then talk after the tone. Double-tap it to stop and to talk again, and double-tap and hold to close voice mode. To take back your last dictation, dictate \"delete that\". Say \"heart emoji\" for an emoji.</string>
+    <string name="dictation_description_tap">A mic key at the right end of the suggestion strip turns your speech into text, on this phone. Tap it, then talk. In voice mode, tap it to stop and start listening, and hold it to close. To take back your last dictation, dictate \"delete that\". Say \"heart emoji\" for an emoji.</string>
+    <string name="dictation_mic_title">Mic key</string>
+    <string name="dictation_mic_tap">Tap to Activate</string>
+    <string name="dictation_mic_hold">Hold to Activate</string>
+    <string name="dictation_mic_talk">Hold while Speaking</string>
+    <string name="dictation_mic_tap_description">A tap opens voice mode and listens. There, a tap stops and starts listening, and a hold closes it. The key does the same wherever you put it.</string>
+    <string name="dictation_mic_hold_description">A hold opens voice mode and listens. There, a tap stops and starts listening, and another hold closes it. The key does the same wherever you put it.</string>
+    <string name="dictation_mic_talk_description">Hold the key while you talk, and let go when you are done. The key does the same wherever you put it.</string>
+    <string name="dictation_allowed">Futhok may use the microphone. Only while you dictate, and the sound never leaves the phone or gets saved.</string>
+    <string name="dictation_needs_microphone">Dictation needs the microphone. Futhok listens only after you start it, and the sound never leaves the phone or gets saved.</string>
+    <string name="dictation_allow">Allow microphone</string>
+    <string name="dictation_refused">Android won\'t ask again. Allow the microphone in Futhok\'s app settings.</string>
+    <string name="dictation_open_app_settings">Open app settings</string>
+    <string name="dictation_no_models">The mic key appears once the voice models above are downloaded and tested.</string>
+    <string name="cleanup_title">Clean Up Dictation</string>
+    <string name="cleanup_description">When you stop talking, takes out words like \"um\", applies your corrections and tidies the punctuation. It happens on your phone. If you don\'t like the result, press backspace right away to get back what you said.</string>
+    <string name="voice_about_title">Where the Files Come From</string>
+    <string name="voice_about_1">Downloads start only when you ask. The files come from Hugging Face, a site that hosts open models. Its servers can see your internet address and which files you fetch, but Futhok sends nothing about you or your typing.</string>
+    <string name="voice_about_2">If a model doesn\'t work on this phone, Futhok offers another one to take its place, and downloads it only when you say so.</string>
+    <string name="voice_about_3">Futhok checks every file before using it. Once the models are here, they need no internet.</string>
+    <string name="voice_cancel_title">Cancel the download?</string>
+    <string name="voice_cancel_body">What has been downloaded so far is deleted. To keep it, use Pause instead. Installed models stay.</string>
+    <string name="voice_cancel_confirm">Cancel download</string>
+    <string name="voice_delete_title">Delete the voice models?</string>
+    <string name="voice_delete_body">This frees their space. You can download them again later. Typing isn\'t affected.</string>
+    <string name="voice_delete_confirm">Delete</string>
+    <string name="voice_keep">Keep</string>
+
+    <!-- Data & privacy. Only what is true of this build: keep it in step with the code. -->
+    <!-- Data & privacy: learned words (task 7) -->
+    <string name="vocabulary_title">Names &amp; Terms</string>
+    <string name="vocabulary_description">Words dictation should spell your way, such as names of people and products.</string>
+    <string name="vocabulary_about">Add names and terms that dictation gets wrong. When it hears something that sounds like one, it writes it the way you do. If ordinary words sound the same, the cleanup decides from the sentence. The list stays on this phone.</string>
+    <string name="vocabulary_add">Add a term</string>
+    <string name="vocabulary_change">Change this term</string>
+    <string name="vocabulary_term">Name or term</string>
+    <string name="vocabulary_sounds">Sounds like (optional)</string>
+    <string name="vocabulary_sounds_help">Only needed when the spelling doesn\'t show the sound. For Siobhan, write shivon. You can also write what dictation typed instead.</string>
+    <string name="vocabulary_sounds_like">Sounds like %1$s</string>
+    <string name="vocabulary_remove">Remove this term</string>
+    <string name="vocabulary_save">Save</string>
+    <string name="vocabulary_full">The list is full, at %1$d terms. Remove one to add another.</string>
+    <string name="learned_title">Learned Words</string>
+    <string name="learned_counting">Counting…</string>
+    <string name="learned_none">Futhok hasn\'t learned any words yet.</string>
+    <string name="learned_size">Futhok has learned %1$s of words and word pairs from your typing.</string>
+    <string name="learned_off">Learn from Your Typing is off, so nothing new is learned. Turn it on under Typing &amp; Swiping to import.</string>
+    <string name="learned_export">Export</string>
+    <string name="learned_import">Import</string>
+    <string name="learned_wipe">Delete all</string>
+    <string name="learned_cancel">Cancel</string>
+    <string name="learned_export_title">Export learned words?</string>
+    <string name="learned_export_warning">The file isn\'t encrypted. Anyone who gets it can read the words you type often, which can include names, addresses and other private details. Keep it somewhere only you can reach, and delete it once you\'ve imported it. It also holds your Names &amp; Terms for dictation.</string>
+    <string name="learned_export_confirm">Choose where</string>
+    <string name="learned_import_title">Import learned words?</string>
+    <string name="learned_import_warning">This replaces the words Futhok has learned on this phone with those in the file, and adds the file\'s Names &amp; Terms to yours. Only files exported from Futhok can be imported.</string>
+    <string name="learned_import_confirm">Choose file</string>
+    <string name="learned_wipe_title">Delete all learned words?</string>
+    <string name="learned_wipe_warning">Futhok forgets every word it has learned from your typing, in every language. This can\'t be undone. Your personal dictionary and your Names &amp; Terms aren\'t touched.</string>
+    <string name="learned_wipe_confirm">Delete</string>
+    <string name="learned_exported">Exported.</string>
+    <string name="learned_imported">Imported.</string>
+    <string name="learned_wiped">Deleted.</string>
+    <string name="learned_not_an_export">That file isn\'t a Futhok export, so nothing changed.</string>
+    <string name="learned_failed">That didn\'t work, so nothing changed.</string>
+    <string name="privacy_offline_title">Offline, Always</string>
+    <string name="privacy_offline_1">Your typing never leaves this phone. The keyboard runs in a process that Android blocks from the internet, and typing works the same in airplane mode.</string>
+    <string name="privacy_offline_3">Futhok does have the internet permission. Only one separate part of it can use that permission: the part that downloads voice models, and only after you ask for them. It sends nothing about you or your typing. The files come from Hugging Face, whose servers can see your internet address and which files you fetch.</string>
+    <string name="privacy_offline_2">It has no ads, analytics, crash reporting, accounts or cloud sync.</string>
+    <string name="privacy_typing_title">What You Type</string>
+    <string name="privacy_typing_1">What you type is never sent anywhere and never written to logs. The one time Futhok hands text to another app, besides the one you type in, is when you tap a speaker in the translator. If you use a screen reader such as TalkBack, it also gets what it reads out to you.</string>
+    <string name="privacy_typing_2">To improve suggestions, Futhok remembers words you type, in its own private storage on this phone. You can turn this off under Typing &amp; Swiping, Learn from Your Typing. It also keeps averages of where your taps land on the letters, which you can turn off under Typing &amp; Swiping, Adapt to Where You Tap.</string>
+    <string name="privacy_typing_3">In password fields, Futhok shows no suggestions and learns nothing. It learns nothing either in fields that ask keyboards not to, such as incognito tabs.</string>
+    <string name="privacy_typing_4">Learned words are kept in storage that Android encrypts and keeps locked until you first unlock the phone after it starts. Before then, Futhok still works, with its built-in dictionary and default settings.</string>
+    <string name="privacy_voice_title">Voice</string>
+    <string name="privacy_voice_1">Futhok listens only from when you start it with the mic key until you let go of that key or tap it again, move the cursor, type, or close the keyboard. If you are still speaking when you let go or tap, it hears out the word, a fifth of a second. While it listens, the bar above the keys says so and ripples; when nothing moves, the microphone is off. Android shows its microphone indicator while it does. It asks for the microphone only from its own settings.</string>
+    <string name="privacy_voice_2">Your speech is turned into text on this phone, in a separate part of Futhok that Android blocks from the internet.</string>
+    <string name="privacy_voice_3">The sound is kept only in memory while you dictate. It is never saved to a file, sent anywhere or written to logs, and neither is the text it becomes, apart from what goes into the field.</string>
+    <string name="privacy_voice_4">Futhok doesn\'t learn from dictation: dictated words aren\'t added to the words it learns. Words you type next to them are learned as usual.</string>
+    <string name="privacy_voice_5">If Clean Up Dictation is on, a second model tidies the text, also on this phone and blocked from the internet. It gets only what you dictated and any of your Names &amp; Terms that sound like part of it, never what else is in the field. It starts fresh each time and remembers nothing. You can turn it off under Voice Dictation.</string>
+    <string name="privacy_voice_6">So that you can undo a cleanup or correct yourself, the keyboard remembers your last dictation, in memory only. It forgets it when you type, move the cursor, go to another field or close the keyboard.</string>
+    <string name="privacy_voice_7">Your Names &amp; Terms are kept in Futhok\'s private storage on this phone until you remove them. They leave it only in a file you export yourself, together with your learned words.</string>
+    <string name="privacy_clipboard_title">Clipboard</string>
+    <string name="privacy_clipboard_1">Futhok looks at what you copy only if you turn on Typing &amp; Swiping, Clipboard History. It is off unless you do. It then remembers the last 20 texts, each for an hour, in memory only: never in a file or in logs. Turning it off, restarting the phone or switching to another keyboard forgets them all.</string>
+    <string name="privacy_clipboard_2">It leaves out what an app marks as sensitive, as password managers should, and anything you copy while in a password field or a field that asks keyboards not to learn. It can\'t tell that other text is private, for example text you copy from a page in an incognito tab. You can\'t open the history while the phone is locked. With it on, a copied link, email address, phone number or code shows on the suggestion bar in fields that ask for one, but never in password fields or while the phone is locked.</string>
+    <string name="privacy_translator_title">Translator</string>
+    <string name="privacy_translator_1">If you turn on Typing &amp; Swiping, Translator, the model that tidies dictation also translates, on this phone and blocked from the internet. It gets only the text in the translator\'s own box, never what else is in the field. Both texts are kept in memory only, never in a file or in logs, and are forgotten when the translator closes, or seconds after the keyboard does. Only the two languages are remembered, and, if Learn from Your Typing is on, words you type there in English, as anywhere else.</string>
+    <string name="privacy_translator_2">The translator\'s speakers read a text aloud only when you tap one. For that, Futhok gives the text to your phone\'s text-to-speech app, which is usually Google\'s, even on a Samsung phone. It only uses voices that are on the phone, and tells the app not to go online for the text. But that app has its own internet access, and Futhok can\'t control what it does with the text.</string>
+    <string name="privacy_backup_title">Backups</string>
+    <string name="privacy_backup_1">Futhok\'s data is left out of phone backups and transfers to a new phone, so what it has learned never leaves this phone that way.</string>
+    <string name="privacy_dictionary_title">Personal Dictionary</string>
+    <string name="privacy_dictionary_1">Words you add to your personal dictionary go into Android\'s own personal dictionary, which other keyboards on this phone can also read.</string>
+
+    <!-- Licences -->
+    <string name="licences_intro">Futhok is open source under the Apache License 2.0. It is built on the work below. Tap one to read its license.</string>
+</resources>

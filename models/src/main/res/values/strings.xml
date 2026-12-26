@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Where newer signed lists are published. Empty until there is a public address (docs/MODELS.md). -->
+    <string name="models_list_url" translatable="false"></string>
+    <string name="models_channel">Voice model downloads</string>
+    <string name="models_downloading">Downloading voice models</string>
+    <string name="models_progress">%1$s of %2$s</string>
+    <string name="models_pause">Pause</string>
+    <string name="models_cancel">Cancel</string>
+    <string name="models_done">Voice models downloaded</string>
+    <string name="models_failed">The voice models couldn\'t be downloaded</string>
+</resources>

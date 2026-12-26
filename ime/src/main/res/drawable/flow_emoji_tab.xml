@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A category in the emoji panel: a pill behind the one the list is at. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true"><inset android:insetLeft="4dp" android:insetRight="4dp" android:insetTop="2dp" android:insetBottom="2dp">
+        <shape><solid android:color="?attr/flowAccentSoft" /><corners android:radius="100dp" /></shape></inset></item>
+    <item android:state_pressed="true"><inset android:insetLeft="4dp" android:insetRight="4dp" android:insetTop="2dp" android:insetBottom="2dp">
+        <shape><solid android:color="#33808080" /><corners android:radius="100dp" /></shape></inset></item>
+    <item><shape><solid android:color="@android:color/transparent" /></shape></item>
+</selector>

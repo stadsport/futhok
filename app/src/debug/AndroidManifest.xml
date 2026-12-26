@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: the swipe practice screen (Phase 1 task 10d). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Phase 2 task 3: starts and watches model downloads until the settings page exists.
+             Opened with adb only. The permission keeps other apps from starting a download. -->
+        <activity
+            android:name=".ModelDownloadsActivity"
+            android:exported="true"
+            android:label="Model downloads"
+            android:permission="android.permission.DUMP" />
+        <!-- Phase 2 task 5: runs the installed voice models once. Opened with adb only. -->
+        <activity
+            android:name=".VoiceCheckActivity"
+            android:exported="true"
+            android:label="Voice check"
+            android:permission="android.permission.DUMP"
+            android:process=":voice" />
+        <!-- Phase 3 task 1: drives a voice session as the keyboard will. Opened with adb only. -->
+        <activity
+            android:name=".DictationCheckActivity"
+            android:exported="true"
+            android:label="Dictation check"
+            android:permission="android.permission.DUMP" />
+        <activity
+            android:name=".TapPracticeActivity"
+            android:exported="true"
+            android:label="@string/tap_practice_title"
+            android:windowSoftInputMode="stateAlwaysVisible|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SwipePracticeActivity"
+            android:exported="true"
+            android:label="@string/swipe_practice_title"
+            android:windowSoftInputMode="stateAlwaysVisible|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

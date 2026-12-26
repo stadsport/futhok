@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The search on the first settings page -->
+    <string name="search_hint">Search settings</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_none">Nothing found. Try another word, such as “theme” or “swipe”.</string>
+    <plurals name="search_found">
+        <item quantity="one">%1$d result</item>
+        <item quantity="other">%1$d results</item>
+    </plurals>
+    <!-- Above a result that is done on the keyboard, not in the settings. -->
+    <string name="search_on_keyboard">On the keyboard</string>
+
+    <!-- Things people may look for here that are done on the keyboard itself -->
+    <string name="nudge_layout">Move or Resize the Keyboard</string>
+    <string name="nudge_layout_how">Tap the keyboard and cog button at the left end of the bar above the keys, then drag the edges. Each screen and orientation keeps its own layout.</string>
+    <string name="nudge_keys">Resize, Move or Remove Keys</string>
+    <string name="nudge_keys_how">Tap the keyboard and cog button at the left end of the bar above the keys, then Keys.</string>
+    <string name="nudge_tilt">Tilt the Split Keyboard</string>
+    <string name="nudge_tilt_how">On the large screen with Split Keyboard on, tap the keyboard and cog button at the left end of the bar above the keys, then use the slider.</string>
+    <string name="nudge_number_pad">Move the Number Pad</string>
+    <string name="nudge_number_pad_how">In a number field on the large screen, tap « or » at the other edge to bring the pad to that side.</string>
+    <string name="nudge_cursor">Move the Cursor</string>
+    <string name="nudge_cursor_how">Swipe along the space bar, or hold it and move your finger as on a trackpad.</string>
+    <string name="nudge_accents">Accents &amp; Extra Characters</string>
+    <string name="nudge_accents_how">Hold a key to see its other characters, then slide to the one you want.</string>
+    <string name="nudge_skin">Emoji Skin Tones</string>
+    <string name="nudge_skin_how">In the emoji list, hold an emoji that has a small corner, then pick a tone.</string>
+    <string name="nudge_spoken_edit">Correct a Dictation by Voice</string>
+    <string name="nudge_spoken_edit_how">Right after dictating, dictate “scratch that” to take it back, or “change Tuesday to Wednesday” to swap words.</string>
+    <string name="nudge_speaker">Hear a Translation</string>
+    <string name="nudge_speaker_how">In the translator, tap the speaker beside a text. If it is dimmed, a tap opens the page where you can download a voice.</string>
+
+    <!-- Other words for each result, never shown. Not sentences: only what someone may type. -->
+    <string name="find_appearance">look style design customize customise</string>
+    <string name="find_mode">night mode black oled amoled system brightness white</string>
+    <string name="find_theme">themes colors colours skin style classic golden age winter harvest spring ragnarok</string>
+    <string name="find_accent">colour highlight red blue green purple orange teal enter</string>
+    <string name="find_font">typeface fonts letters text roboto condensed serif monospace grotesk inter atkinson hyperlegible nunito dyslexia</string>
+    <string name="find_label_size">text letters font bigger larger smaller big small accessibility</string>
+    <string name="find_split">thumbs halves fold unfolded inner large screen ergonomic</string>
+    <string name="find_number_row">numbers digits top row numeric 123</string>
+    <string name="find_placement">layout resize height width bigger smaller taller move one handed reset</string>
+    <string name="find_custom_styles">layout qwerty azerty qwertz dvorak colemak language</string>
+    <string name="find_typing">gesture glide text correction</string>
+    <string name="find_autocorrect">correction spelling spellcheck typos mistakes fix</string>
+    <string name="find_auto_cap">capitals capitalisation uppercase caps shift sentence</string>
+    <string name="find_double_space">period dot punctuation spacebar</string>
+    <string name="find_adapt">touch accuracy calibration calibrate learn typos targets</string>
+    <string name="find_tune">calibration calibrate touch accuracy practice adapt</string>
+    <string name="find_swipe">gesture glide slide swiping</string>
+    <string name="find_floating_word">swiping gesture preview</string>
+    <string name="find_trail">swiping gesture line path</string>
+    <string name="find_suggestions">suggestion predictions predictive bar strip</string>
+    <string name="find_next_word">prediction predictions predictive</string>
+    <string name="find_emoji">emojis smileys suggestions</string>
+    <string name="find_learn">personalized personalised history suggestions remember privacy</string>
+    <string name="find_offensive">swear words swearing profanity curse filter censor</string>
+    <string name="find_clipboard">copy paste copied</string>
+    <string name="find_translator">translate translation language spanish french chinese</string>
+    <string name="find_dictionary">words shortcuts abbreviations text expansion add word</string>
+    <string name="find_sound">haptics audio feedback</string>
+    <string name="find_vibration">haptics haptic feedback buzz vibrate click strength ticks backspace delete deleting hold</string>
+    <string name="find_sounds">volume audio click noise mute silent</string>
+    <string name="find_long_press">hold holding time duration accents</string>
+    <string name="find_popups">preview bubble letter enlarge pop up</string>
+    <string name="find_linger">popups preview bubble delay time</string>
+    <string name="find_fixed_vibration">haptics buzz vibrate duration</string>
+    <string name="find_emoji_key">hardware bluetooth alt external</string>
+    <string name="find_voice">speech microphone talk speak mic models download</string>
+    <string name="find_dictation">voice speech microphone mic talk speak permission</string>
+    <string name="find_push">ptt push to talk walkie talkie tap hold holding activate speaking release let go mic key voice dictation</string>
+    <string name="find_cleanup">um uh ums filler words punctuation tidy cleaning voice</string>
+    <string name="find_voice_change">standard lite model models size change smaller storage</string>
+    <string name="find_chinese">mandarin translator speech model voice</string>
+    <string name="find_installed">voice models storage space delete update test files</string>
+    <string name="find_mobile_data">cellular wifi wi-fi download data plan voice models</string>
+    <string name="find_files">voice models download hugging face internet network</string>
+    <string name="find_vocabulary">vocabulary custom dictionary spelling people products voice dictation</string>
+    <string name="find_languages">language english input keyboard</string>
+    <string name="find_privacy">security personal information tracking microphone clipboard translator</string>
+    <string name="find_learned">export import delete clear history reset forget backup dictionary</string>
+    <string name="find_offline">internet network permission ads analytics cloud</string>
+    <string name="find_backup">backup restore transfer new phone</string>
+    <string name="find_policy">privacy policy contact email address developer legal terms</string>
+    <string name="find_report">bug issue feedback github wrong mistake translation cleanup contact support help</string>
+    <string name="find_licences">licenses licence credits legal about version</string>
+    <string name="find_nudge_layout">layout edit height width size position bigger smaller taller shorter one handed left right adjust drag</string>
+    <string name="find_nudge_keys">layout edit key width wider narrower emoji comma customize customise button delete swap</string>
+    <string name="find_nudge_tilt">angle rotate ergonomic layout edit halves thumbs</string>
+    <string name="find_nudge_number_pad">numpad numeric layout left right side pin phone</string>
+    <string name="find_nudge_cursor">trackpad space bar spacebar swipe caret arrows</string>
+    <string name="find_nudge_accents">accent symbols long press hold umlaut special</string>
+    <string name="find_nudge_skin">color colour people hands emojis</string>
+    <string name="find_nudge_spoken_edit">scratch that undo delete edit change fix speech</string>
+    <string name="find_nudge_speaker">read aloud speaker text to speech tts voice offline listen translator</string>
+</resources>

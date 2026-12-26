@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shift while it is on, in the theme's accent instead of LatinIME's teal. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/sym_keyboard_shift_locked_lxx_dark"
+    android:tint="?attr/flowKeyAccent" />

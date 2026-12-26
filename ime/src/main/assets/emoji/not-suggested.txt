@@ -1,0 +1,33 @@
+# Words that find an emoji in the search but do not suggest one while typing.
+# Too common, or usually about something else.
+like yes no ok okay good great sure bad fine please hope blow see look this what here right left up down below
+back next first two new clean point stop hand sign write writing read check done complete wrong cross cancel
+important warning careful wait waiting time date place location call run running walk walking fast slow power
+work working job office building home house business build fix tool charge spend pay card credit first score
+deal partner agree approve disagree dislike consider wonder question think thinking maybe whatever sorry
+present drink drinks eat food hot cold heat cooking cook wrap chips spring grow plant nature world earth
+private secure launch ship drive cab cell mobile mail pin map schedule note notes study book books increase
+decrease growth chart delete bin card gas cycle wash paint art picture film shot king queen ring crown fool
+zip huff beg crush adore excited perfect hundred strong strength power flex muscle upset tears tear sweat
+relief calm neutral confused unsure ill hurt score rock metal bump punch fist fingers crossed praise peace
+shiny magic stars cute beautiful electric american mexican japanese healthy spicy fruit rich cash emergency
+ban forbidden danger caution exclamation arrow bags cart weights sport shopping attachment memo wake alarm
+lit flame burn swag sly shy proud innocent halo angel fear horror shock scream explode quiet secret mask
+curse swear irony sarcasm lips key goodnight night morning present holiday
+# Colours.
+red blue green yellow orange purple black white gold
+# People.
+man woman boy girl child person kids parents family baby student judge pilot artist singer cook farmer
+mechanic guard detective pregnant
+# Things that are usually something else.
+hole collision ear eye foot leg bone mouth wing bat bug ram ox worm seal swan cricket mate jar desert brick
+wood hut houses bank factory station metro wheel anchor seat watch cloud comet thread knot dress briefs radio
+pager keyboard scroll label link hook gear clamp pick shield window chair mirror basket bucket ice customs
+prohibited construction plus minus multiply divide infinity copyright registered information wireless
+keycap leo om rosette splatter automobile locked unlocked package label butter pickle troll mechanic lime
+olive pie salt drum satellite coin ticket cloud door bubble feather stadium compass collision seal scientist
+# Names with a second meaning.
+jordan chad georgia jersey guinea china
+# Where a picture could hurt.
+cancer dead dying die skull coffin headstone bomb dagger syringe cigarette shit crap poop butt sick covid
+vomit crutch

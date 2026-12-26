@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FlowType (Material Flow): key letters and labels about 15% smaller than upstream's
+         for this screen size (65% and 40% there). Ratios are of the key height. -->
+    <fraction name="config_key_letter_ratio_lxx">55%</fraction>
+    <fraction name="config_key_label_ratio_lxx">34%</fraction>
+</resources>

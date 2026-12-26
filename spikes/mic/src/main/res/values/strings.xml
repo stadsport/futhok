@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlowType Mic Test</string>
+    <string name="setup_intro">Tests whether a separate process can record while the keyboard is in use. Only sound levels are shown. Audio is never saved.</string>
+    <string name="grant_mic">1. Allow microphone</string>
+    <string name="enable_keyboard">2. Enable FlowType Mic Test</string>
+    <string name="choose_keyboard">3. Switch to FlowType Mic Test</string>
+    <string name="try_here">Tap here to try it</string>
+    <string name="mic_start">Start mic</string>
+    <string name="mic_stop">Stop mic</string>
+    <string name="kill_voice">Kill voice process</string>
+    <string name="switch_keyboard">Switch keyboard</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_recording">Recording %1$d s · %2$d dB · started in %3$d ms\nlongest silence %4$d ms · longest gap %5$d ms</string>
+    <string name="status_blocked">BLOCKED: Android is silencing the microphone</string>
+    <string name="status_no_permission">Microphone permission is missing. Open the FlowType Mic Test app.</string>
+    <string name="status_error">Microphone error: %1$s</string>
+    <string name="status_died">Voice process died. Tap Start mic to try again.</string>
+    <string name="status_not_counted">Doesn\'t count: close the FlowType Mic Test screen first</string>
+    <string name="status_locked">Stopped because the phone was locked</string>
+    <string name="status_password">Voice is off in password fields</string>
+</resources>

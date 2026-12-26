@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The keyboard theme's colours, which the style settings change (dev.flowtype.ime.KeyboardStyle).
+         Material Flow's drawables and colours refer to these instead of fixed colours. Text and accents
+         come twice, on the board (suggestion bar, panels) and on the keys, as a theme can have dark
+         keys on a light board. -->
+    <!-- The board: the suggestion bar and panels, and what is behind the keys. -->
+    <attr name="flowBackground" format="color" />
+    <attr name="flowKeyboard" format="color" />
+    <!-- Cards on the settings screens, and the word shown while swiping. -->
+    <attr name="flowCard" format="color" />
+    <attr name="flowStripRule" format="color" />
+    <attr name="flowPanelBorder" format="color" />
+    <attr name="flowText" format="color" />
+    <attr name="flowTextTyped" format="color" />
+    <attr name="flowTextDim" format="color" />
+    <attr name="flowStripIcon" format="color" />
+    <!-- The accent on the board: highlights, voice mode, switches. -->
+    <attr name="flowAccent" format="color" />
+    <!-- The accent at low opacity: selected suggestions and popup keys. -->
+    <attr name="flowAccentSoft" format="color" />
+    <!-- Text on the accent. -->
+    <attr name="flowOnAccent" format="color" />
+    <!-- The keys: letters, function keys (shift, delete, ?123), held down, and their outline. -->
+    <attr name="flowKey" format="color" />
+    <attr name="flowKeyFn" format="color" />
+    <attr name="flowKeyPressed" format="color" />
+    <attr name="flowKeyBorder" format="color" />
+    <attr name="flowKeyText" format="color" />
+    <attr name="flowKeyTextFn" format="color" />
+    <attr name="flowKeyTextDim" format="color" />
+    <attr name="flowKeyTextHint" format="color" />
+    <!-- The accent on the keys: shift while it is on, the swipe trail, the layout editor. -->
+    <attr name="flowKeyAccent" format="color" />
+    <attr name="flowKeyAccentSoft" format="color" />
+    <attr name="flowOnKeyAccent" format="color" />
+    <!-- The action key's outline (Enter, Send...): the brightest accent. -->
+    <attr name="flowAccentBorder" format="color" />
+    <!-- Whether LatinIME's grey icons take the text's colour. -->
+    <attr name="flowTintIcons" format="boolean" />
+</resources>

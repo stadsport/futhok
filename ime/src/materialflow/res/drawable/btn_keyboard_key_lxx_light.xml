@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Flow (see docs/STYLE.md). Overrides the LatinIME LXX themes. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_active="true" android:state_pressed="true" android:drawable="@drawable/flow_key_action_pressed_light"/>
+    <item android:state_active="true" android:drawable="@drawable/flow_key_action_light"/>
+    <item android:state_checkable="true" android:state_checked="true" android:state_pressed="true" android:drawable="@drawable/flow_key_on_pressed_light"/>
+    <item android:state_checkable="true" android:state_pressed="true" android:drawable="@drawable/flow_key_pressed_light"/>
+    <item android:state_checkable="true" android:state_checked="true" android:drawable="@drawable/flow_key_on_light"/>
+    <item android:state_checkable="true" android:drawable="@drawable/flow_key_fn_light"/>
+    <item android:state_empty="true" android:state_pressed="true" android:drawable="@drawable/flow_key_empty_pressed"/>
+    <item android:state_empty="true" android:drawable="@android:color/transparent"/>
+    <item android:state_pressed="true" android:drawable="@drawable/flow_key_pressed_light"/>
+    <item android:drawable="@drawable/flow_key_light"/>
+</selector>

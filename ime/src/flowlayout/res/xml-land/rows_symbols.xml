@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2011, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+
+<!-- FlowType: a phone on its side, or a handheld console. The split layout is the one of the wide
+     screens (xml-sw600dp), so that the halves sit under the thumbs here too; the regular (default)
+     layout is the phone's. Wide screens never read this folder: their own comes first. -->
+<merge
+    xmlns:latin="http://schemas.android.com/apk/res-auto"
+>
+    <include
+        latin:keyboardLayout="@xml/key_styles_common" />
+    <include
+        latin:keyboardLayout="@xml/key_styles_currency" />
+    <switch>
+        <case
+            latin:isSplitLayout="true"
+        >
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_1"
+                    latin:moreKeys="!text/morekeys_symbols_1"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_1" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_2"
+                    latin:moreKeys="!text/morekeys_symbols_2"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_2" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_3"
+                    latin:moreKeys="!text/morekeys_symbols_3"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_3" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_4"
+                    latin:moreKeys="!text/morekeys_symbols_4"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_4" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_5"
+                    latin:moreKeys="!text/morekeys_symbols_5"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_5" />
+                <Spacer
+                    latin:keyWidth="28.0%p" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_6"
+                    latin:moreKeys="!text/morekeys_symbols_6"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_6" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_7"
+                    latin:moreKeys="!text/morekeys_symbols_7"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_7" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_8"
+                    latin:moreKeys="!text/morekeys_symbols_8"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_8" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_9"
+                    latin:moreKeys="!text/morekeys_symbols_9"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_9" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_0"
+                    latin:moreKeys="!text/morekeys_symbols_0"
+                    latin:additionalMoreKeys="!text/additional_morekeys_symbols_0" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Spacer
+                    latin:keyWidth="3.6%p" />
+                <!-- @ and # (Arabic separators in Persian) -->
+                <switch>
+                    <case
+                        latin:languageCode="fa"
+                    >
+                        <!-- U+066C: "٬" ARABIC THOUSANDS SEPARATOR
+                             U+066B: "٫" ARABIC DECIMAL SEPARATOR -->
+                        <Key
+                            latin:keySpec="&#x066C;"
+                            latin:keyHintLabel="\@"
+                            latin:moreKeys="\@" />
+                        <Key
+                            latin:keySpec="&#x066B;"
+                            latin:keyHintLabel="\#"
+                            latin:moreKeys="\#" />
+                    </case>
+                    <default>
+                        <Key
+                            latin:keySpec="\@" />
+                        <Key
+                            latin:keySpec="\#" />
+                    </default>
+                </switch>
+                <Key
+                    latin:keyStyle="currencyKeyStyle"
+                    latin:keyLabelFlags="followKeyLetterRatio" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_percent"
+                    latin:moreKeys="!text/morekeys_symbols_percent" />
+                <Key
+                    latin:keySpec="&amp;" />
+                <!-- The right half starts half a key into the gap, where the letters have their second g,
+                     so no key moves between the pages. -->
+                <Spacer
+                    latin:keyWidth="20.8%p" />
+                <!-- U+2013: "–" EN DASH, U+2014: "—" EM DASH, U+00B7: "·" MIDDLE DOT -->
+                <Key
+                    latin:keySpec="-"
+                    latin:moreKeys="_,&#x2013;,&#x2014;,&#x00B7;" />
+                <Key
+                    latin:keySpec="+"
+                    latin:moreKeys="!text/morekeys_plus" />
+                <include
+                    latin:keyboardLayout="@xml/keys_parentheses" />
+                <Key
+                    latin:keySpec="*"
+                    latin:moreKeys="!text/morekeys_star" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Key
+                    latin:keyStyle="toMoreSymbolKeyStyle" />
+                <Key
+                    latin:keySpec="\\" />
+                <Key
+                    latin:keySpec="=" />
+                <switch>
+                    <case
+                        latin:languageCode="fa"
+                    >
+                        <Key
+                            latin:keySpec="!text/keyspec_left_double_angle_quote"
+                            latin:moreKeys="!text/morekeys_double_quote" />
+                        <Key
+                            latin:keySpec="!text/keyspec_right_double_angle_quote"
+                            latin:moreKeys="!text/morekeys_single_quote" />
+                    </case>
+                    <default>
+                        <Key
+                            latin:keySpec="&quot;"
+                            latin:moreKeys="!text/morekeys_double_quote" />
+                        <Key
+                            latin:keySpec="\'"
+                            latin:moreKeys="!text/morekeys_single_quote" />
+                    </default>
+                </switch>
+                <!-- A quarter key less gap, so Delete is 9% wide as on the letters. -->
+                <Spacer
+                    latin:keyWidth="26.2%p" />
+                <Key
+                    latin:keySpec=":" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_semicolon"
+                    latin:moreKeys="!text/morekeys_symbols_semicolon" />
+                <Key
+                    latin:keySpec="!"
+                    latin:moreKeys="!text/morekeys_exclamation" />
+                <Key
+                    latin:keySpec="!text/keyspec_symbols_question"
+                    latin:moreKeys="!text/morekeys_question" />
+                <Key
+                    latin:keyStyle="deleteKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+                latin:backgroundType="functional"
+            >
+                <!-- As wide as Delete. -->
+                <Key
+                    latin:keyStyle="toAlphaKeyStyle"
+                    latin:keyWidth="9.0%p" />
+                <Key
+                    latin:keySpec="!text/keyspec_comma" />
+                <Key
+                    latin:keySpec="_" />
+                <Key
+                    latin:keyStyle="spaceKeyStyle"
+                    latin:keyWidth="14.6%p" />
+                <!-- The spacebars reach 2% further toward the centre than the keys above. -->
+                <Spacer
+                    latin:keyWidth="24.0%p" />
+                <Key
+                    latin:keyStyle="spaceKeyStyle"
+                    latin:keyWidth="16.4%p" />
+                <Key
+                    latin:keySpec="/" />
+                <!-- U+2026: "…" HORIZONTAL ELLIPSIS -->
+                <Key
+                    latin:keySpec="."
+                    latin:moreKeys="&#x2026;" />
+                <Key
+                    latin:keyStyle="enterKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+        </case>
+        <default>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <include
+                    latin:keyboardLayout="@xml/rowkeys_symbols1" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <include
+                    latin:keyboardLayout="@xml/rowkeys_symbols2"
+                    latin:keyXPos="5%p" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <Key
+                    latin:keyStyle="toMoreSymbolKeyStyle"
+                    latin:keyWidth="15%p"
+                    latin:visualInsetsRight="1%p" />
+                <include
+                    latin:keyboardLayout="@xml/rowkeys_symbols3" />
+                <Key
+                    latin:keyStyle="deleteKeyStyle"
+                    latin:keyWidth="fillRight"
+                    latin:visualInsetsLeft="1%p" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+                latin:backgroundType="functional"
+            >
+                <Key
+                    latin:keyStyle="toAlphaKeyStyle"
+                    latin:keyWidth="15%p" />
+                <include
+                    latin:keyboardLayout="@xml/row_symbols4" />
+                <Key
+                    latin:keyStyle="enterKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+        </default>
+    </switch>
+</merge>

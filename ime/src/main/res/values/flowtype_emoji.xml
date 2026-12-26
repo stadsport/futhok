@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emoji panel (docs/STYLE.md). -->
+<resources>
+    <dimen name="flow_emoji_tabs_width">44dp</dimen>
+    <dimen name="flow_emoji_float_width">60dp</dimen>
+    <dimen name="flow_emoji_float_height">42dp</dimen>
+    <dimen name="flow_emoji_float_margin">8dp</dimen>
+    <!-- The room a floating key takes: its height and the margins above and below it. -->
+    <dimen name="flow_emoji_gutter">58dp</dimen>
+</resources>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2011, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+
+<!-- FlowType: a phone on its side, or a handheld console. The split layout is the one of the wide
+     screens (xml-sw600dp), so that the halves sit under the thumbs here too; the regular (default)
+     layout is the phone's. Wide screens never read this folder: their own comes first. -->
+<merge
+    xmlns:latin="http://schemas.android.com/apk/res-auto"
+>
+    <include
+        latin:keyboardLayout="@xml/key_styles_common" />
+    <include
+        latin:keyboardLayout="@xml/key_styles_currency" />
+    <include
+        latin:keyboardLayout="@xml/key_styles_less_greater" />
+    <switch>
+        <case
+            latin:isSplitLayout="true"
+        >
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Key
+                    latin:keySpec="~" />
+                <Key
+                    latin:keySpec="`" />
+                <Key
+                    latin:keySpec="|" />
+                <!-- U+2022: "•" BULLET -->
+                <Key
+                    latin:keySpec="&#x2022;"
+                    latin:moreKeys="!text/morekeys_bullet" />
+                <!-- U+221A: "√" SQUARE ROOT -->
+                <Key
+                    latin:keySpec="&#x221A;" />
+                <Spacer
+                    latin:keyWidth="28.0%p" />
+                <!-- U+03C0: "π", U+03A0: "Π" -->
+                <Key
+                    latin:keySpec="&#x03C0;"
+                    latin:moreKeys="&#x03A0;" />
+                <!-- U+00F7: "÷" -->
+                <Key
+                    latin:keySpec="&#x00F7;" />
+                <!-- U+00D7: "×" -->
+                <Key
+                    latin:keySpec="&#x00D7;" />
+                <!-- U+00B6: "¶", U+00A7: "§" -->
+                <Key
+                    latin:keySpec="&#x00B6;"
+                    latin:moreKeys="&#x00A7;" />
+                <!-- U+2206: "∆" INCREMENT -->
+                <Key
+                    latin:keySpec="&#x2206;" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Spacer
+                    latin:keyWidth="3.6%p" />
+                <Key
+                    latin:keyStyle="moreCurrency1KeyStyle" />
+                <Key
+                    latin:keyStyle="moreCurrency2KeyStyle" />
+                <Key
+                    latin:keyStyle="moreCurrency3KeyStyle" />
+                <Key
+                    latin:keyStyle="moreCurrency4KeyStyle" />
+                <!-- U+2191 ↑, U+2193 ↓, U+2190 ←, U+2192 → -->
+                <Key
+                    latin:keySpec="^"
+                    latin:moreKeys="&#x2191;,&#x2193;,&#x2190;,&#x2192;" />
+                <!-- The right half starts half a key into the gap, where the letters have their second g,
+                     so no key moves between the pages. -->
+                <Spacer
+                    latin:keyWidth="20.8%p" />
+                <!-- U+00B0: "°", U+2032: "′", U+2033: "″" -->
+                <Key
+                    latin:keySpec="&#x00B0;"
+                    latin:moreKeys="&#x2032;,&#x2033;" />
+                <!-- U+2260 ≠, U+2248 ≈, U+221E ∞ -->
+                <Key
+                    latin:keySpec="="
+                    latin:moreKeys="&#x2260;,&#x2248;,&#x221E;" />
+                <include
+                    latin:keyboardLayout="@xml/keys_curly_brackets" />
+                <Key
+                    latin:keySpec="&#x00BF;" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+            >
+                <Key
+                    latin:keyStyle="backFromMoreSymbolKeyStyle" />
+                <Key
+                    latin:keySpec="\\" />
+                <!-- U+00A9: "©" -->
+                <Key
+                    latin:keySpec="&#x00A9;" />
+                <!-- U+00AE: "®" -->
+                <Key
+                    latin:keySpec="&#x00AE;" />
+                <!-- U+2122: "™" -->
+                <Key
+                    latin:keySpec="&#x2122;" />
+                <!-- A quarter key less gap, so Delete is 9% wide as on the letters. -->
+                <Spacer
+                    latin:keyWidth="26.2%p" />
+                <!-- U+2105: "℅" CARE OF -->
+                <Key
+                    latin:keySpec="&#x2105;" />
+                <include
+                    latin:keyboardLayout="@xml/keys_square_brackets" />
+                <!-- U+00A1: "¡", U+00BF: "¿" -->
+                <Key
+                    latin:keySpec="&#x00A1;" />
+                <Key
+                    latin:keyStyle="deleteKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+            <Row
+                latin:keyWidth="7.2%p"
+                latin:backgroundType="functional"
+            >
+                <!-- As wide as Delete. -->
+                <Key
+                    latin:keyStyle="toAlphaKeyStyle"
+                    latin:keyWidth="9.0%p" />
+                <Key
+                    latin:keySpec="!text/keyspec_comma" />
+                <Key
+                    latin:keyStyle="lessKeyStyle" />
+                <Key
+                    latin:keyStyle="spaceKeyStyle"
+                    latin:keyWidth="14.6%p" />
+                <!-- The spacebars reach 2% further toward the centre than the keys above. -->
+                <Spacer
+                    latin:keyWidth="24.0%p" />
+                <Key
+                    latin:keyStyle="spaceKeyStyle"
+                    latin:keyWidth="16.4%p" />
+                <Key
+                    latin:keyStyle="greaterKeyStyle" />
+                <!-- U+2026: "…" HORIZONTAL ELLIPSIS -->
+                <Key
+                    latin:keySpec="."
+                    latin:moreKeys="&#x2026;" />
+                <Key
+                    latin:keyStyle="enterKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+        </case>
+        <default>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <include
+                    latin:keyboardLayout="@xml/rowkeys_symbols_shift1" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <include
+                    latin:keyXPos="5%p"
+                    latin:keyboardLayout="@xml/rowkeys_symbols_shift2" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+            >
+                <Key
+                    latin:keyStyle="backFromMoreSymbolKeyStyle"
+                    latin:keyWidth="15%p"
+                    latin:visualInsetsRight="1%p" />
+                <include
+                    latin:keyboardLayout="@xml/rowkeys_symbols_shift3" />
+                <Key
+                    latin:keyStyle="deleteKeyStyle"
+                    latin:keyWidth="fillRight"
+                    latin:visualInsetsLeft="1%p" />
+            </Row>
+            <Row
+                latin:keyWidth="10%p"
+                latin:backgroundType="functional"
+            >
+                <Key
+                    latin:keyStyle="toAlphaKeyStyle"
+                    latin:keyWidth="15%p" />
+                <include
+                    latin:keyboardLayout="@xml/row_symbols_shift4" />
+                <Key
+                    latin:keyStyle="enterKeyStyle"
+                    latin:keyWidth="fillRight" />
+            </Row>
+        </default>
+    </switch>
+</merge>

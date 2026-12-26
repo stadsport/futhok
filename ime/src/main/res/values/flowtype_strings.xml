@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Title of the settings screen; replaces upstream's "Android Keyboard Settings (AOSP)" in every language. -->
+    <string name="flow_settings_title" translatable="false">Futhok</string>
+    <string name="flow_dictation_busy">Turning speech into text</string>
+    <!-- Spoken for the chip that puts back what was said before the cleanup. -->
+    <string name="flow_dictation_undo">Undo cleanup. You said: %1$s</string>
+    <string name="flow_dictation_nothing_to_delete">No dictation to delete</string>
+    <string name="flow_dictation_nothing_to_undo">Nothing to undo</string>
+    <!-- A button after a dictation that may correct the one before it. -->
+    <string name="flow_edit_apply">Apply as edit</string>
+    <string name="flow_edit_failed">Couldn\'t work that in, so both stay</string>
+    <!-- Voice mode, on the bar in place of the suggestions. -->
+    <string name="flow_voice_hold">Hold to talk</string>
+    <string name="flow_voice_idle">Tap to talk, hold to close</string>
+    <string name="flow_voice_starting">Getting ready</string>
+    <string name="flow_voice_listening">Listening</string>
+    <string name="flow_voice_cleaning">Cleaning up</string>
+    <string name="flow_dictation_microphone_failed">The microphone isn\'t available right now</string>
+    <string name="flow_dictation_model_failed">Dictation stopped: the speech model failed</string>
+    <string name="flow_dictation_failed">Dictation stopped. Tap to try again</string>
+    <string name="flow_dictation_stopped">Dictation stopped unexpectedly</string>
+    <!-- Spoken by screen readers: what dictation just did. %1$s is the text now in the field. -->
+    <string name="flow_said_working_in">Working the correction in</string>
+    <string name="flow_said_nothing">Nothing heard</string>
+    <string name="flow_said_added">Added: %1$s</string>
+    <string name="flow_said_cleaned">Added and cleaned up: %1$s\nBackspace puts back what you said</string>
+    <string name="flow_said_changed">Changed to: %1$s\nBackspace puts it back</string>
+    <string name="flow_said_put_back">Put back: %1$s</string>
+    <string name="flow_said_deleted">Last dictation deleted</string>
+    <string name="flow_said_may_edit">To use this as a correction, there is an Apply as edit button above the keys</string>
+    <string name="flow_said_stopped">Dictation stopped</string>
+    <string name="flow_said_closed">Voice mode closed</string>
+    <!-- Spoken after "Double-tap to" and "Double-tap and hold to". -->
+    <string name="flow_do_voice_start">start voice mode and talk</string>
+    <string name="flow_do_voice_talk">talk</string>
+    <string name="flow_do_voice_stop">stop and add the text</string>
+    <string name="flow_do_voice_again">talk again after this</string>
+    <string name="flow_do_voice_close">close voice mode</string>
+    <string name="flow_do_tones">choose a skin tone</string>
+    <string name="flow_do_paste">paste</string>
+    <string name="flow_voice_mode">Voice mode</string>
+    <string name="flow_emoji_pane">Emoji</string>
+    <string name="flow_emoji_tones">Skin tones</string>
+    <string name="flow_emoji_letters">Letters</string>
+    <!-- Spoken a moment after typing in the emoji search. -->
+    <string name="flow_emoji_search_found">%1$d found. Enter adds %2$s</string>
+    <string name="flow_emoji_search_typed">Emoji search: %1$s</string>
+    <string name="flow_clipboard_deleted">Deleted</string>
+    <string name="flow_clipboard_hint_spoken">Each text is forgotten after an hour.</string>
+    <!-- The keyboard size and position editor. The first four are sliders for screen readers. -->
+    <string name="flow_placement_title">Keyboard size and position</string>
+    <string name="flow_placement_height">Height</string>
+    <string name="flow_placement_width">Width</string>
+    <string name="flow_placement_across">Position from left to right</string>
+    <string name="flow_placement_up">Position from bottom to top</string>
+    <string name="flow_placement_percent">%1$d percent</string>
+    <string name="flow_placement_centre">Center horizontally</string>
+    <string name="flow_placement_settings">Settings</string>
+    <string name="flow_placement_report">Report a Problem</string>
+    <string name="flow_placement_reset">Reset</string>
+    <string name="flow_placement_keys">Keys</string>
+    <string name="flow_placement_keyboard">Keyboard</string>
+    <string name="flow_placement_done">Done</string>
+    <string name="flow_keys_removed">%1$s, removed</string>
+    <string name="flow_keys_put_back">put it back</string>
+    <string name="flow_keys_select">select it for Reset key</string>
+    <string name="flow_keys_remove">Remove</string>
+    <string name="flow_keys_left">Move left</string>
+    <string name="flow_keys_right">Move right</string>
+    <string name="flow_keys_in_bar">%1$s, in the bar</string>
+    <string name="flow_keys_to_bar">Move to the bar</string>
+    <string name="flow_keys_to_keys">Move to the keys</string>
+    <string name="flow_keys_said_removed">Removed. It is above the keys, to put back</string>
+    <string name="flow_keys_said_back">Put back</string>
+    <string name="flow_keys_said_moved">Moved</string>
+    <string name="flow_keys_said_full">There is no room for that</string>
+    <string name="flow_emoji_smileys">Smileys</string>
+    <!-- Spoken for the six versions of a hand or person. -->
+    <string-array name="flow_skin_tones">
+        <item>no skin tone</item>
+        <item>light skin tone</item>
+        <item>medium-light skin tone</item>
+        <item>medium skin tone</item>
+        <item>medium-dark skin tone</item>
+        <item>dark skin tone</item>
+    </string-array>
+    <!-- Spoken for the emoji suggested for the word just typed. -->
+    <string name="flow_emoji_suggestion">Add %1$s</string>
+    <string name="flow_emoji_search">Search emoji</string>
+    <!-- On the small box beside the emoji used most. -->
+    <string name="flow_emoji_search_short">Search</string>
+    <string name="flow_emoji_none_recent">Emoji you use show up here</string>
+    <string name="flow_emoji_search_none">No emoji found</string>
+    <string name="flow_emoji_search_back">Back to all emoji</string>
+    <string name="flow_emoji_search_clear">Clear search</string>
+    <!-- The key that moves the number pad on a big screen. -->
+    <string name="flow_number_pad_side">Move the number pad to this side</string>
+    <!-- Clipboard history: its key on the suggestion bar, and the panel. -->
+    <string name="flow_clipboard_open">Open clipboard history</string>
+    <string name="flow_clipboard_paste">Paste %1$s</string>
+    <string name="flow_clipboard_title">Copied texts</string>
+    <string name="flow_clipboard_back">Back to the keyboard</string>
+    <string name="flow_clipboard_clear">Clear all</string>
+    <string name="flow_clipboard_delete">Delete</string>
+    <string name="flow_clipboard_hint">Tap to paste, swipe away to delete. Each text is forgotten after an hour.</string>
+    <string name="flow_clipboard_empty">Nothing here yet. Texts you copy show up here for an hour.</string>
+    <string name="flow_placement_key_description">Keyboard layout and settings</string>
+    <string name="flow_split_keyboard_summary">On wide screens, and on a phone held sideways. A phone held upright always uses the full keyboard.</string>
+    <string name="flow_key_click_strength">Key click strength</string>
+    <string name="flow_key_click_strength_value">%d%%</string>
+    <!-- Style settings (dev.flowtype.ime.KeyboardStyle) -->
+    <string name="flow_theme_mode">Theme</string>
+    <string name="flow_accent">Accent colour</string>
+    <string name="flow_key_font">Font</string>
+    <string name="flow_label_size">Label size</string>
+    <string-array name="flow_theme_names">
+        <item>Classic</item>
+        <item>Golden Age</item>
+        <item>Winter</item>
+        <item>Harvest</item>
+        <item>Spring</item>
+        <item>Ragnarok</item>
+    </string-array>
+    <string-array name="flow_theme_values" translatable="false">
+        <item>classic</item>
+        <item>golden_age</item>
+        <item>winter</item>
+        <item>harvest</item>
+        <item>spring</item>
+        <item>ragnarok</item>
+    </string-array>
+    <string-array name="flow_theme_mode_names">
+        <item>Follow the system</item>
+        <item>Light</item>
+        <item>Dark</item>
+        <item>Black</item>
+    </string-array>
+    <string-array name="flow_theme_mode_values" translatable="false">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+        <item>black</item>
+    </string-array>
+    <!-- The tune-up on the Typing page (TapTuning): every letter, lower case, no punctuation. In English,
+         as the letters are what counts. -->
+    <string-array name="flow_tuning_sentences" translatable="false">
+        <item>the quick jazz band played until six</item>
+        <item>can you pick up some milk on the way home</item>
+        <item>could you check the oven for me</item>
+        <item>they moved into a cozy house by the lake</item>
+        <item>my flight was delayed by over an hour</item>
+        <item>the queue for tickets was amazingly long</item>
+        <item>do not forget to water the plants</item>
+        <item>we took the wrong exit near the bridge</item>
+        <item>the zoo has five new baby penguins</item>
+        <item>the box is too heavy for one person</item>
+    </string-array>
+    <string-array name="flow_accent_names">
+        <item>Red</item>
+        <item>Blue</item>
+        <item>Green</item>
+        <item>Purple</item>
+        <item>Orange</item>
+        <item>Teal</item>
+    </string-array>
+    <string-array name="flow_accent_values" translatable="false">
+        <item>red</item>
+        <item>blue</item>
+        <item>green</item>
+        <item>purple</item>
+        <item>orange</item>
+        <item>teal</item>
+    </string-array>
+    <string-array name="flow_key_font_names">
+        <item>Phone default</item>
+        <item>Roboto</item>
+        <item>Roboto Condensed</item>
+        <item>Serif</item>
+        <item>Monospace</item>
+        <item>Space Grotesk</item>
+        <item>Space Mono</item>
+        <item>Inter</item>
+        <item>Atkinson Hyperlegible</item>
+        <item>Nunito</item>
+    </string-array>
+    <string-array name="flow_key_font_values" translatable="false">
+        <item>default</item>
+        <item>roboto</item>
+        <item>roboto_condensed</item>
+        <item>serif</item>
+        <item>mono</item>
+        <item>space_grotesk</item>
+        <item>space_mono</item>
+        <item>inter</item>
+        <item>atkinson</item>
+        <item>nunito</item>
+    </string-array>
+    <string-array name="flow_label_size_names">
+        <item>Smaller (85%)</item>
+        <item>Small (92%)</item>
+        <item>Default (100%)</item>
+        <item>Large (110%)</item>
+        <item>Larger (120%)</item>
+        <item>Largest (130%)</item>
+    </string-array>
+    <string-array name="flow_label_size_values" translatable="false">
+        <item>85</item>
+        <item>92</item>
+        <item>100</item>
+        <item>110</item>
+        <item>120</item>
+        <item>130</item>
+    </string-array>
+
+    <!-- The translator (docs/phases/phase-8.md) -->
+    <string name="flow_translator">Translator</string>
+    <string name="flow_translator_insert">Insert</string>
+    <string name="flow_translator_open">Open the translator</string>
+    <string name="flow_translator_close">Close the translator</string>
+    <string name="flow_translator_clear">Clear the text</string>
+    <string name="flow_translator_swap">Swap languages</string>
+    <string name="flow_translator_from">Translate from %1$s</string>
+    <string name="flow_translator_to">Translate into %1$s</string>
+    <string name="flow_translator_from_menu">Translate from</string>
+    <string name="flow_translator_to_menu">Translate into</string>
+    <string name="flow_translator_type">Type or paste a text</string>
+    <string name="flow_translator_result">Translation</string>
+    <string name="flow_translator_speak">Read aloud in %1$s</string>
+    <string name="flow_translator_speak_stop">Stop reading</string>
+    <string name="flow_translator_get_voice">To hear %1$s offline, download its voice here.</string>
+    <string name="flow_translator_no_voice">No offline %1$s voice. Add one in Android\'s text-to-speech settings.</string>
+    <string name="flow_translator_no_voice_name">No offline %1$s voice</string>
+    <string name="flow_translator_speak_failed">This text couldn\'t be read aloud.</string>
+    <!-- Spoken by a screen reader -->
+    <string name="flow_translator_said_languages">From %1$s into %2$s</string>
+    <string name="flow_translator_said_inserted">Inserted</string>
+    <string name="flow_translator_said_closed">Translator closed</string>
+    <string name="flow_translator_said_typing">Typing in the translator</string>
+    <string name="flow_translator_said_typing_app">Typing in the app</string>
+    <!-- After "double-tap to" -->
+    <string name="flow_translator_do_type">type here</string>
+    <string name="flow_translator_do_read">read it</string>
+    <string name="flow_translator_do_stop">stop</string>
+    <string name="flow_translator_do_voice">add a voice</string>
+    <string name="flow_translator_waiting">Translating…</string>
+    <string name="flow_dictation_needs_language">To dictate Chinese, first download the Chinese Dictation model on this page.</string>
+    <string name="flow_language_en">English</string>
+    <string name="flow_language_es">Spanish</string>
+    <string name="flow_language_fr">French</string>
+    <string name="flow_language_zh">Chinese</string>
+    <string name="flow_translator_check">Check the numbers and links.</string>
+    <string name="flow_translator_too_long">This text is too long to translate at once.</string>
+    <string name="flow_translator_no_model">The translator needs the Standard voice models.</string>
+    <string name="flow_translator_failed">This text couldn\'t be translated.</string>
+</resources>
