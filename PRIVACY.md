@@ -1,6 +1,6 @@
 # Futhok Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 25 December 2026
 
 Futhok is a keyboard for Android with offline voice dictation and translation. It is made by the developer of this repository (GitHub: stadsport).
 
