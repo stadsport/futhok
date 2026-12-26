@@ -83,6 +83,8 @@ public final class SuggestionStripView extends RelativeLayout implements OnClick
         public default void toggleTranslator() {}
         // FlowType: a tap on the paste button.
         public default void pasteOffered() {}
+        // Futhok: turns autocorrect on or off in this kind of field of this app.
+        public default void toggleFieldCorrection() {}
         // FlowType: a key of the keyboard that the user put in the bar went down, types (its
         // text if it has one, else its code), and came up.
         public default void onBarKeyDown(int code, int repeat) {}
@@ -940,6 +942,63 @@ public final class SuggestionStripView extends RelativeLayout implements OnClick
      * the field asks for, until the suggestions change.
      */
     public void offerPaste(final String text) {
+        final TextView button = stripButton(R.drawable.flow_ic_clipboard, mUndoIconColor);
+        button.setText(text);
+        button.setContentDescription(getContext().getString(R.string.flow_clipboard_paste, text));
+        button.setOnClickListener(v -> {
+            AudioAndHapticFeedbackManager.getInstance().performHapticAndAudioFeedback(
+                    Constants.CODE_UNSPECIFIED, this);
+            mListener.pasteOffered();
+        });
+        mSuggestionsStrip.removeAllViews();
+        mPasteShown = text;
+        ((android.widget.LinearLayout) mSuggestionsStrip)
+                .setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        mSuggestionsStrip.addView(button, stripButtonPlace());
+    }
+
+    /**
+     * Futhok: a button in the middle of the empty strip that turns autocorrect on or off in a field whose
+     * app asks for none (dev.flowtype.ime.FieldCorrection). [small]: only its icon, before the paste button.
+     */
+    public void offerCorrection(final boolean on, final boolean small) {
+        if (!small) mSuggestionsStrip.removeAllViews(); // the dividers between words
+        final TextView button = stripButton(R.drawable.flow_ic_autocorrect,
+                on ? mUndoIconColor : mUndoOutline);
+        final String state = getContext().getString(
+                on ? R.string.flow_correction_on : R.string.flow_correction_off);
+        if (small) {
+            button.setCompoundDrawablePadding(0);
+            button.setPadding(button.getPaddingLeft(), 0, button.getPaddingLeft(), 0);
+        } else {
+            button.setText(state);
+        }
+        button.setContentDescription(state);
+        dev.flowtype.ime.ScreenReader.actAs(button, android.widget.Button.class);
+        dev.flowtype.ime.ScreenReader.nameActions(button, on ? R.string.flow_do_correction_off
+                : R.string.flow_do_correction_on, 0);
+        button.setOnClickListener(v -> {
+            AudioAndHapticFeedbackManager.getInstance().performHapticAndAudioFeedback(
+                    Constants.CODE_UNSPECIFIED, this);
+            mListener.toggleFieldCorrection();
+        });
+        ((android.widget.LinearLayout) mSuggestionsStrip)
+                .setGravity(android.view.Gravity.CENTER_HORIZONTAL);
+        mSuggestionsStrip.addView(button, 0, stripButtonPlace());
+    }
+
+    private android.widget.LinearLayout.LayoutParams stripButtonPlace() {
+        final float dp = getResources().getDisplayMetrics().density;
+        final android.widget.LinearLayout.LayoutParams place =
+                new android.widget.LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT,
+                        LayoutParams.MATCH_PARENT);
+        place.setMargins(Math.round(4 * dp), Math.round(5 * dp), Math.round(4 * dp),
+                Math.round(5 * dp));
+        return place;
+    }
+
+    /** An outlined button of the strip, with an icon before its text. */
+    private TextView stripButton(final int iconId, final int iconColor) {
         final float dp = getResources().getDisplayMetrics().density;
         final TextView button = new TextView(getContext());
         final android.graphics.drawable.GradientDrawable outline =
@@ -954,28 +1013,12 @@ public final class SuggestionStripView extends RelativeLayout implements OnClick
         button.setEllipsize(TextUtils.TruncateAt.END);
         button.setGravity(android.view.Gravity.CENTER_VERTICAL);
         button.setPadding(Math.round(10 * dp), 0, Math.round(12 * dp), 0);
-        final Drawable icon = getContext().getDrawable(R.drawable.flow_ic_clipboard).mutate();
-        icon.setTint(mUndoIconColor);
+        final Drawable icon = getContext().getDrawable(iconId).mutate();
+        icon.setTint(iconColor);
         icon.setBounds(0, 0, Math.round(18 * dp), Math.round(18 * dp));
         button.setCompoundDrawablesRelative(icon, null, null, null);
         button.setCompoundDrawablePadding(Math.round(8 * dp));
-        button.setText(text);
-        button.setContentDescription(getContext().getString(R.string.flow_clipboard_paste, text));
-        button.setOnClickListener(v -> {
-            AudioAndHapticFeedbackManager.getInstance().performHapticAndAudioFeedback(
-                    Constants.CODE_UNSPECIFIED, this);
-            mListener.pasteOffered();
-        });
-        final android.widget.LinearLayout.LayoutParams place =
-                new android.widget.LinearLayout.LayoutParams(LayoutParams.WRAP_CONTENT,
-                        LayoutParams.MATCH_PARENT);
-        place.setMargins(Math.round(4 * dp), Math.round(5 * dp), Math.round(4 * dp),
-                Math.round(5 * dp));
-        mSuggestionsStrip.removeAllViews();
-        mPasteShown = text;
-        ((android.widget.LinearLayout) mSuggestionsStrip)
-                .setGravity(android.view.Gravity.CENTER_HORIZONTAL);
-        mSuggestionsStrip.addView(button, place);
+        return button;
     }
 
     /**

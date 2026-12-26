@@ -839,7 +839,10 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         final Locale locale = mRichImm.getCurrentSubtypeLocale();
         final EditorInfo editorInfo = getCurrentInputEditorInfo();
         final InputAttributes inputAttributes = new InputAttributes(
-                editorInfo, isFullscreenMode(), getPackageName());
+                editorInfo, isFullscreenMode(), getPackageName(),
+                // Futhok: autocorrect the user turned on where the app asks for none.
+                dev.flowtype.ime.FieldCorrection.isOn(dev.flowtype.ime.FlowPrefs.get(this),
+                        editorInfo, getPackageName()));
         mSettings.loadSettings(this, locale, inputAttributes);
         final SettingsValues currentSettingsValues = mSettings.getCurrent();
         AudioAndHapticFeedbackManager.getInstance().onSettingsChanged(currentSettingsValues);
@@ -1849,6 +1852,39 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         setNeutralSuggestionStrip();
         mKeyboardSwitcher.requestUpdatingShiftState(getCurrentAutoCapsState(),
                 getCurrentRecapitalizeState());
+    }
+
+    /** Futhok: whether the bar's autocorrect button belongs in this field (FieldCorrection). */
+    private boolean isCorrectionOffered() {
+        return mSettings.getCurrent().mAutoCorrectEnabled && getCurrentInputStarted()
+                && !isTranslatorOpen() && !isSearchingEmoji()
+                && dev.flowtype.ime.FieldCorrection.isOffered(getCurrentInputEditorInfo(),
+                        getPackageName());
+    }
+
+    private boolean isCorrectionOn() {
+        return dev.flowtype.ime.FieldCorrection.isOn(dev.flowtype.ime.FlowPrefs.get(this),
+                getCurrentInputEditorInfo(), getPackageName());
+    }
+
+    // Futhok: a tap on the bar's autocorrect button.
+    @Override
+    public void toggleFieldCorrection() {
+        if (!isCorrectionOffered()) return;
+        final boolean on = !isCorrectionOn();
+        // The word being typed stays as it is.
+        mInputLogic.commitTyped(mSettings.getCurrent(), LastComposedWord.NOT_A_SEPARATOR);
+        dev.flowtype.ime.FieldCorrection.set(dev.flowtype.ime.FlowPrefs.get(this),
+                getCurrentInputEditorInfo(), getPackageName(), on);
+        loadSettings();
+        final SettingsValues settings = mSettings.getCurrent();
+        if (settings.mAutoCorrectionEnabledPerUserSettings) {
+            mInputLogic.mSuggest.setAutoCorrectionThreshold(settings.mAutoCorrectionThreshold);
+        }
+        setNeutralSuggestionStrip();
+        if (on) mHandler.postResumeSuggestions(false /* shouldDelay */);
+        dev.flowtype.ime.ScreenReader.say(mInputView, getString(on
+                ? R.string.flow_correction_on : R.string.flow_correction_off));
     }
 
     private boolean isInPrivateField() {
@@ -3060,12 +3096,14 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
         final boolean shouldShowSuggestionCandidates =
                 currentSettingsValues.mInputAttributes.mShouldShowSuggestions
                 && currentSettingsValues.isSuggestionsEnabledPerUserSettings();
+        final boolean offersCorrection = isCorrectionOffered(); // Futhok
         final boolean shouldShowSuggestionsStripUnlessPassword = shouldShowImportantNotice
                 || currentSettingsValues.mShowsVoiceInputKey
                 || shouldShowSuggestionCandidates
                 || currentSettingsValues.isApplicationSpecifiedCompletionsOn()
                 // FlowType: with suggestions turned off, the clipboard key still needs its place.
                 || mClipboardOpensBar
+                || offersCorrection
                 || isTranslatorOpen()
                 || ((mClipboardOffered || mTranslatorOffered)
                         && currentSettingsValues.mInputAttributes.mShouldShowSuggestions);
@@ -3087,6 +3125,17 @@ public class LatinIME extends InputMethodService implements KeyboardActionListen
                 || isEmptyApplicationSpecifiedCompletions;
         final boolean isBeginningOfSentencePrediction = (suggestedWords.mInputStyle
                 == SuggestedWords.INPUT_STYLE_BEGINNING_OF_SENTENCE_PREDICTION);
+        // Futhok: the autocorrect button is there whenever the field has no suggestions at all, and
+        // otherwise while it is empty, so that it never gets in the way of the words.
+        if (offersCorrection && (noSuggestionsFromDictionaries || isBeginningOfSentencePrediction)
+                && (!shouldShowSuggestionCandidates || android.text.TextUtils.isEmpty(
+                        mInputLogic.mConnection.getTextBeforeCursor(1, 0)))) {
+            mSuggestionStripView.setSuggestions(SuggestedWords.getEmptyInstance(),
+                    mRichImm.getCurrentSubtype().isRtlSubtype());
+            if (mPasteOffer != null) mSuggestionStripView.offerPaste(mPasteOffer);
+            mSuggestionStripView.offerCorrection(isCorrectionOn(), mPasteOffer != null);
+            return;
+        }
         final boolean noSuggestionsToOverrideImportantNotice = noSuggestionsFromDictionaries
                 || isBeginningOfSentencePrediction;
         if (shouldShowImportantNotice && noSuggestionsToOverrideImportantNotice) {

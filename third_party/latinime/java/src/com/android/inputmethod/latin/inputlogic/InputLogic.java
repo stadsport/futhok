@@ -267,7 +267,12 @@ public final class InputLogic {
                 getActualCapsMode(settingsValues, keyboardShiftMode));
         mConnection.beginBatchEdit();
         if (mWordComposer.isComposingWord()) {
-            commitCurrentAutoCorrection(settingsValues, rawText, handler);
+            // Futhok: ".com" after a word makes it an address.
+            if (mayCorrectBefore(rawText.codePointAt(0), settingsValues)) {
+                commitCurrentAutoCorrection(settingsValues, rawText, handler);
+            } else {
+                commitTyped(settingsValues, rawText);
+            }
         } else {
             resetComposingState(true /* alsoResetLastComposedWord */);
         }
@@ -954,7 +959,8 @@ public final class InputLogic {
         }
         // isComposingWord() may have changed since we stored wasComposing
         if (mWordComposer.isComposingWord()) {
-            if (settingsValues.mAutoCorrectionEnabledPerUserSettings) {
+            if (settingsValues.mAutoCorrectionEnabledPerUserSettings
+                    && mayCorrectBefore(codePoint, settingsValues)) {
                 final String separator = shouldAvoidSendingCode ? LastComposedWord.NOT_A_SEPARATOR
                         : StringUtils.newSingleCodePointString(codePoint);
                 commitCurrentAutoCorrection(settingsValues, separator, handler);
@@ -1037,6 +1043,16 @@ public final class InputLogic {
         }
 
         inputTransaction.requireShiftUpdate(InputTransaction.SHIFT_UPDATE_NOW);
+    }
+
+    /** Futhok: not a part of a web address, where the user turned autocorrect on for searches. */
+    private boolean mayCorrectBefore(final int separator, final SettingsValues settingsValues) {
+        if (!settingsValues.mInputAttributes.mCorrectsAroundAddresses) return true;
+        final int typed = mWordComposer.getTypedWord().length();
+        final CharSequence text = mConnection.getTextBeforeCursor(typed + 1, 0);
+        return dev.flowtype.ime.FieldCorrection.mayCorrectInAddress(
+                text == null || text.length() <= typed ? ""
+                        : text.subSequence(0, text.length() - typed), separator);
     }
 
     /**

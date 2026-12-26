@@ -105,6 +105,12 @@
     <string name="flow_clipboard_delete">Delete</string>
     <string name="flow_clipboard_hint">Tap to paste, swipe away to delete. Each text is forgotten after an hour.</string>
     <string name="flow_clipboard_empty">Nothing here yet. Texts you copy show up here for an hour.</string>
+    <!-- In fields whose app asks for no autocorrect, like a browser's address bar: the bar's button that
+         turns it on or off there. -->
+    <string name="flow_correction_off">Autocorrect off</string>
+    <string name="flow_correction_on">Autocorrect on</string>
+    <string name="flow_do_correction_on">turn on for this app\'s field</string>
+    <string name="flow_do_correction_off">turn off for this app\'s field</string>
     <string name="flow_placement_key_description">Keyboard layout and settings</string>
     <string name="flow_split_keyboard_summary">On wide screens, and on a phone held sideways. A phone held upright always uses the full keyboard.</string>
     <string name="flow_key_click_strength">Key click strength</string>

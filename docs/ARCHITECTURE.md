@@ -59,6 +59,8 @@ Typing has no model in it, and never touches another process.
    - `KeptWords`: a word the user took back from autocorrect is not changed again. Kept by language: a word kept in English is still corrected in Spanish.
 4. **Learning.** Words that were kept go into the typing-history dictionary, in the app's private storage. Nothing is learned in password fields or fields that set `IME_FLAG_NO_PERSONALIZED_LEARNING`.
 
+Which fields get suggestions and autocorrect is decided in `InputAttributes`, from what the app asks for. Where it asks for none, `FieldCorrection` lets the user turn them on, and keeps web addresses from being corrected.
+
 Swipe typing uses the same engine's gesture decoder with a retuned policy. The emoji suggestions, the clipboard history, the number row and pads, and the layout editor (`KeyboardPlacement`, `KeyWidths`, `SplitTilt`) are all in `dev.flowtype.ime`. The bar above the keys is a row of key-sized places: `KeyWidths` also says which key is in which place and which of the bar's buttons sit among the keys, `BarKeys` which of those buttons there are now, and `BarWords` puts the suggestions in the places left over.
 
 **The dictionary** is built by `tools/dict/` from public corpora, not taken from AOSP, and is committed as `ime/src/dictionary/res/raw/main_en.dict` so the app builds without the source data ([DICTIONARY.md](DICTIONARY.md)). Any change to it, or to the three cases above, must report the typing measurements ([TYPING_EVAL.md](TYPING_EVAL.md)).

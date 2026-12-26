@@ -46,6 +46,11 @@ public final class InputAttributes {
      */
     final public boolean mNoLearning;
     final public boolean mShouldShowSuggestions;
+    /**
+     * Futhok: the user turned autocorrect on in a field for web addresses, where it must leave the
+     * addresses alone (dev.flowtype.ime.FieldCorrection).
+     */
+    final public boolean mCorrectsAroundAddresses;
     final public boolean mApplicationSpecifiedCompletionOn;
     final public boolean mShouldInsertSpacesAutomatically;
     final public boolean mShouldShowVoiceInputKey;
@@ -62,6 +67,12 @@ public final class InputAttributes {
 
     public InputAttributes(final EditorInfo editorInfo, final boolean isFullscreenMode,
             final String packageNameForPrivateImeOptions) {
+        this(editorInfo, isFullscreenMode, packageNameForPrivateImeOptions, false);
+    }
+
+    /** Futhok: [correctAnyway]: the user turned autocorrect on here, though the app asks for none. */
+    public InputAttributes(final EditorInfo editorInfo, final boolean isFullscreenMode,
+            final String packageNameForPrivateImeOptions, final boolean correctAnyway) {
         mEditorInfo = editorInfo;
         mPackageNameForPrivateImeOptions = packageNameForPrivateImeOptions;
         mTargetApplicationPackageName = null != editorInfo ? editorInfo.packageName : null;
@@ -70,7 +81,7 @@ public final class InputAttributes {
         mInputType = inputType;
         mIsPasswordField = InputTypeUtils.isPasswordInputType(inputType)
                 || InputTypeUtils.isVisiblePasswordInputType(inputType);
-        mNoLearning = mIsPasswordField || (null != editorInfo
+        mNoLearning = mIsPasswordField || correctAnyway || (null != editorInfo
                 && 0 != (editorInfo.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING));
         if (inputClass != InputType.TYPE_CLASS_TEXT) {
             // If we are not looking at a TYPE_CLASS_TEXT field, the following strange
@@ -88,6 +99,7 @@ public final class InputAttributes {
                         + " imeOptions=0x%08x", inputType, editorInfo.imeOptions));
             }
             mShouldShowSuggestions = false;
+            mCorrectsAroundAddresses = false;
             mInputTypeNoAutoCorrect = false;
             mApplicationSpecifiedCompletionOn = false;
             mShouldInsertSpacesAutomatically = false;
@@ -115,9 +127,11 @@ public final class InputAttributes {
                 || InputType.TYPE_TEXT_VARIATION_FILTER == variation
                 || flagNoSuggestions
                 || flagAutoComplete;
-        mShouldShowSuggestions = !shouldSuppressSuggestions;
+        final boolean corrects = correctAnyway && !mIsPasswordField;
+        mShouldShowSuggestions = corrects || !shouldSuppressSuggestions;
+        mCorrectsAroundAddresses = corrects && InputType.TYPE_TEXT_VARIATION_URI == variation;
 
-        mShouldInsertSpacesAutomatically = InputTypeUtils.isAutoSpaceFriendlyType(inputType);
+        mShouldInsertSpacesAutomatically = corrects || InputTypeUtils.isAutoSpaceFriendlyType(inputType);
 
         final boolean noMicrophone = mIsPasswordField
                 || InputTypeUtils.isEmailVariation(variation)
@@ -132,12 +146,12 @@ public final class InputAttributes {
         // disable auto correction, but keep suggestions on.
         // If NO_SUGGESTIONS is set, don't do prediction.
         // If it's not multiline and the autoCorrect flag is not set, then don't correct
-        mInputTypeNoAutoCorrect =
+        mInputTypeNoAutoCorrect = !corrects && (
                 (variation == InputType.TYPE_TEXT_VARIATION_WEB_EDIT_TEXT && !flagAutoCorrect)
                 || flagNoSuggestions
-                || (!flagAutoCorrect && !flagMultiLine);
+                || (!flagAutoCorrect && !flagMultiLine));
 
-        mApplicationSpecifiedCompletionOn = flagAutoComplete && isFullscreenMode;
+        mApplicationSpecifiedCompletionOn = !corrects && flagAutoComplete && isFullscreenMode;
 
         // If we come here, inputClass is always TYPE_CLASS_TEXT
         mIsGeneralTextInput = InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS != variation

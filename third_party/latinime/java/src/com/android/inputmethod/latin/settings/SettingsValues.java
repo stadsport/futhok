@@ -104,7 +104,7 @@ public class SettingsValues {
     public final boolean mDeleteTicks;
     public final float mKeypressSoundVolume;
     public final int mKeyPreviewPopupDismissDelay;
-    private final boolean mAutoCorrectEnabled;
+    public final boolean mAutoCorrectEnabled; // Futhok: public, for the autocorrect button
     public final float mAutoCorrectionThreshold;
     public final float mPlausibilityThreshold;
     public final boolean mAutoCorrectionEnabledPerUserSettings;

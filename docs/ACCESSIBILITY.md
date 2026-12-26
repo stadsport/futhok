@@ -10,6 +10,7 @@ How Futhok works with a screen reader. LatinIME already read the keys: move a fi
 - **Copied texts:** "Delete" is one of a text's actions, in place of swiping it away.
 - **Layout adjuster:** height, width and position are sliders (swipe up or down). Under "Keys", each key is a slider for its width, with Remove, Move left and Move right as actions; a double tap on a removed key puts it back. The bar's keys come first and are buttons, not sliders, as each is one place wide. "Move to the bar" and "Move to the keys" take a key up or down; the layout button has no Remove.
 - **Keys of the keyboard in the bar** are buttons named as the key is; a double tap types.
+- **The autocorrect button** is named for its state, "Autocorrect off" or "Autocorrect on", which is said again when it changes. What a double tap does: turn it on or off for this app's field.
 - **The translator:** its box is reported as an edit field, with every change, so TalkBack repeats letters, words and deletions as it does elsewhere. The translation is read once the text hasn't changed for 2 seconds, marked with its language. Moving between the box and the app, a new pair of languages, Insert and closing are announced. The X is "Clear the text" while there is one, otherwise "Close the translator". A dimmed speaker is "No offline … voice", and a double tap adds one.
 - **Shift, symbols and long presses** are announcements. LatinIME sent them as window changes, which today's TalkBack takes for the keyboard's new name.
 

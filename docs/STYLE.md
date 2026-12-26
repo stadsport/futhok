@@ -22,6 +22,9 @@ Change a value there and here together.
 - The suggestion strip has no line below it, so its contents sit halfway between its top line and the first
   row of keys, a little below the strip's own middle. Voice mode's bar is as high as the strip and is
   centred on itself.
+- The autocorrect button, in fields whose app asks for none: like the paste button, an outlined button in the
+  middle of the strip. Its icon is dim while autocorrect is off and in the accent while it is on. Beside the paste
+  button only the icon is left.
 - Voice mode (`VoiceBar`): holding the mic key for 0.3 s grows an accent circle out of it until it fills
   the suggestion bar, with a click down at the start and a click up at the end; holding again takes it
   back in 0.42 s, of which the first 0.12 s is still for a tap. Both speed up all the way and stop at once. With Hold while Speaking (Push to Talk) the bar stays while the key is held and until the text is in, then goes by itself. With Tap to Activate there is no hold to show: the circle grows by itself once the finger is up. A mic key among the keys of the keyboard drives the same bar. The words on it and the undo chip are white. While listening, a smooth white ripple leaves the
