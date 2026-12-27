@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.png" alt="Futhok Logo"><img 
+<img src="banner.png" alt="Futhok Logo"><img 
 
 </div>
 
