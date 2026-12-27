@@ -96,12 +96,13 @@ Futhok is open source under the [Apache License 2.0](LICENSE). It is built on th
 
 ---
 
-**"Futhok?"**
+## AI-Assisted Development
+
+I developed this project with the help of Claude Code (AI). I direct its development, perform real-world testing, and take responsibility for the published releases.
+
+
+## "Futhok"?
 
 Futhark is the runic alphabet. The glyph is the rune Ansuz, associated with communication, inspiration, wisdom, messages and listening, and a symbol for the voice of Odin.
 
 "Thock" is the satisfying sound and feel of a good, weighty mechanical keyboard.
-
-## AI-Assisted Development
-
-I developed this project with the help of Claude Code (AI). I direct its development, perform real-world testing, and take responsibility for the published releases.
