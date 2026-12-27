@@ -2,9 +2,14 @@
 
 <div align="center">
 
-<img src="banner.png" alt="Futhok Logo"></img>
+<img src="banner.png" alt="Futhok Logo" width="450px"></img>
+
+[Overview](#overview) ·
+[Features](#features) ·
 
 </div>
+
+## Overview
 
 Futhok is a predictive software keyboard for Android which features adaptive autocorrect, swipe/glide/gesture typing, split wide layouts with an optional, adjustable ergonomic tilt, a layout editor, completely offline voice dictation with smart formatting and cleanup support, a built-in, in-line translator with both voice dictation and text-to-speech, and full TalkBack accessibility support. Aside from downloading its voice models during setup, Futhok operates completely offline, it does not store or track any of your data (including voice data), does not require a login, it contains no ads, it is open source, and it is free forever.
 
@@ -12,31 +17,45 @@ Today's keyboards rewrite your text with AI in the cloud, collect metrics on how
 
 Futhok is in testing. This repository holds its source code, and is where its problems are reported and tracked.
 
-## Offline First
+### Offline First
 
 The only time Futhok connects to the internet is to download its voice models, and only when you ask for them. After that, the two main models, Parakeet and Gemma, run right on your device. Parakeet turns your speech into text. Gemma then tidies it up: it takes out the "ums" and "ahs," and understands quick edits when you say things like "scratch that" and "no, wait" while dictating.
 
 Typing never needs the models or the internet at all.
 
-## Ready for the World
+### Ready for the World
 
 The same on-device models translate without leaving the keyboard or your app: type or dictate in one language and insert it in another, or have either side read aloud by your phone's own speech engine. Translation works between English and Spanish, French and Chinese today, with more languages to come. An optional third model handles spoken Chinese, for those who need it.
 
 If you can speak more than one of the supported languages, natively or not, your feedback would be greatly appreciated.
 
-## Actually Smart
+### Actually Smart
 
 Futhok's autocorrect learns where your fingers naturally land on your screen and adjusts to you, and you can tune this calibration by hand. Its predictions look at the words around the one you are typing, weigh them against the likely picks, and learn from your corrections. None of this uses a cloud service or a language model: your typing stays in the keyboard.
 
-## Flexibility
+### Flexibility
 
 Layout features like an ergonomic tilted split on large displays, a keyboard you can resize and move, and keys you can widen, move or remove make Futhok truly *your* keyboard. The system keys, like the Voice Input (Microphone) and Translate keys, can be re-positioned, including into the keyboard itself. Adjust troublesome function keys you hit by accident, put the mic key where it's easier to reach, or remove the emoji kit completely. 
 
-## No Catch
+### No Catch
 
 Futhok is free. There is no subscription and no account, and there are no servers storing your data, because none is collected. Futhok was designed with one goal above all: to be the best keyboard on Android.
 
 How it treats your data, in full: [Privacy Policy](PRIVACY.md).
+
+## Features List
+
+- ** Adaptive auto-correct (with manual tuning)
+- ** Intelligent auto-correct weighs likely words and learns from your corrrections
+- ** On-device voice dictation with automatic cleanup, adding punctuation, removing "ums" and "ahs," and more
+- ** Dictate corrections and formatting like "scratch that," "new line," or "bullet," to have them performed automatically
+- ** Offline translator: instantly translate between English, Spanish, French, and Chinese (Mandarin) with more languages to come. One tap puts an translator above your keyboard. One more tap inserts your translated text into your app.
+- ** Freely adjust keyboard position, width, and height
+- ** Re-arrange and re-size key layout, or hide those you don't need
+- ** Multiple color themes, light, dark, and black modes, and multiple font options.
+- ** Split layout for landscape mode and large format displays, with optional and adjustable ergonomic tilt for better comfort & accuracy.
+- ** Rich Emoji panel with frequently used, recently used, skin tone options, and description search.
+- ** True haptic keypress feedback on supported devices
 
 ## The Models
 
