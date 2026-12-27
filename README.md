@@ -6,6 +6,7 @@
 
 [Overview](#overview) ·
 [Features](#features) ·
+[Requirements](#requirements) ·
 
 </div>
 
@@ -15,7 +16,8 @@ Futhok is a predictive software keyboard for Android which features adaptive aut
 
 Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, do who-knows-what with your voice, and ship an autocorrect system that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
 
-Futhok is in testing. This repository holds its source code, and is where its problems are reported and tracked.
+> [!WARNING]
+> ##Futhok is in development and testing.## This repository holds its source code, and is where its problems are reported and tracked.
 
 ### Offline First
 
@@ -43,7 +45,7 @@ Futhok is free. There is no subscription and no account, and there are no server
 
 How it treats your data, in full: [Privacy Policy](PRIVACY.md).
 
-## Features List
+## Features
 
 - ** Adaptive auto-correct (with manual tuning)
 - ** Intelligent auto-correct weighs likely words and learns from your corrrections
@@ -57,7 +59,7 @@ How it treats your data, in full: [Privacy Policy](PRIVACY.md).
 - ** Rich Emoji panel with frequently used, recently used, skin tone options, and description search.
 - ** True haptic keypress feedback on supported devices
 
-## The Models
+## Voice Models
 
 Futhok downloads these only when you ask, from Hugging Face, and checks every file against a signed list before using it. Nothing else is downloaded, and none of them is needed for typing.
 
@@ -68,6 +70,7 @@ Futhok downloads these only when you ask, from Hugging Face, and checks every fi
 | [Fun-ASR-Nano](https://huggingface.co/litert-community/Fun-ASR-Nano-2512) | Optional: spoken Chinese | FunAudioLLM, Tongyi Lab | 1.3 GB | Apache 2.0 |
 | [Phonon 2.5 English](https://huggingface.co/litert-community/Phonon-2.5-English) | Speech to text, offered only if Parakeet doesn't work on your phone | FermionResearch | 926 MB | CC BY 4.0 |
 
+### Requirements
 All four are the LiteRT builds published by litert-community. There are two bundles to pick from:
 
 - **Standard:** Parakeet and Gemma, 3.1 GB, for phones with about 8 GB of memory. Dictation with cleanup, and the translator.
@@ -81,7 +84,7 @@ In Futhok, open its settings and choose **Report a Problem** (it is also in the 
 
 Reports are public, so please leave out anything private. Futhok never adds anything you typed or dictated.
 
-## The Source
+## Source Code
 
 Futhok is open source under the [Apache License 2.0](LICENSE). It is built on the Android Open Source Project's keyboard (LatinIME). Everything it uses, with each licence, is in [THIRD_PARTY.md](THIRD_PARTY.md).
 
