@@ -48,17 +48,17 @@ How it treats your data, in full: [Privacy Policy](PRIVACY.md).
 
 ## Features
 
-- ** Adaptive auto-correct (with manual tuning)
-- ** Intelligent auto-correct weighs likely words and learns from your corrrections
-- ** On-device voice dictation with automatic cleanup, adding punctuation, removing "ums" and "ahs," and more
-- ** Dictate corrections and formatting like "scratch that," "new line," or "bullet," to have them performed automatically
-- ** Offline translator: instantly translate between English, Spanish, French, and Chinese (Mandarin) with more languages to come. One tap puts an translator above your keyboard. One more tap inserts your translated text into your app.
-- ** Freely adjust keyboard position, width, and height
-- ** Re-arrange and re-size key layout, or hide those you don't need
-- ** Multiple color themes, light, dark, and black modes, and multiple font options.
-- ** Split layout for landscape mode and large format displays, with optional and adjustable ergonomic tilt for better comfort & accuracy.
-- ** Rich Emoji panel with frequently used, recently used, skin tone options, and description search.
-- ** True haptic keypress feedback on supported devices
+- Adaptive auto-correct (with manual tuning)
+- Intelligent auto-correct weighs likely words and learns from your corrrections
+- On-device voice dictation with automatic cleanup, adding punctuation, removing "ums" and "ahs," and more
+- Dictate corrections and formatting like "scratch that," "new line," or "bullet," to have them performed automatically
+- Offline translator: instantly translate between English, Spanish, French, and Chinese (Mandarin) with more languages to come. One tap puts an translator above your keyboard. One more tap inserts your translated text into your app.
+- Freely adjust keyboard position, width, and height
+- Re-arrange and re-size key layout, or hide those you don't need
+- Multiple color themes, light, dark, and black modes, and multiple font options.
+- Split layout for landscape mode and large format displays, with optional and adjustable ergonomic tilt for better comfort & accuracy.
+- Rich Emoji panel with frequently used, recently used, skin tone options, and description search.
+- True haptic keypress feedback on supported devices
 
 ## Voice Models
 
