@@ -17,7 +17,7 @@ Futhok is a predictive software keyboard for Android which features adaptive aut
 Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, do who-knows-what with your voice, and ship an autocorrect system that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
 
 > [!WARNING]
-> ##Futhok is in development and testing.## This repository holds its source code, and is where its problems are reported and tracked.
+> #**Futhok** is in development and testing.## This repository holds its source code, and is where its problems are reported and tracked.
 
 ### Offline First
 
