@@ -100,6 +100,8 @@ Futhok is open source under the [Apache License 2.0](LICENSE). It is built on th
 
 I developed this project with the help of Claude Code (AI). I direct its development, perform real-world testing, and take responsibility for the published releases.
 
+The Futhok app icon and logo was drawn by me, without AI assistance. Futhok's app design language and visual style was also hand-drawn & designed, although Futhok's actual visual style and interface was implemented by Claude Code.
+
 
 ## "Futhok"?
 
