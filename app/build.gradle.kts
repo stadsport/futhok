@@ -12,8 +12,8 @@ android {
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
         // Raise the code for every release that goes out (docs/RELEASES.md).
-        versionCode = 8
-        versionName = "0.2.4"
+        versionCode = 9
+        versionName = "0.2.5"
         // arm64 only, like the keyboard's native engine. Without this, a library's other ABIs
         // (Compose's graphics-path) make x86_64 devices install the app as x86_64, where the
         // keyboard's arm64 engine can't load.

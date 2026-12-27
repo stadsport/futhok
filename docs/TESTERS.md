@@ -17,6 +17,9 @@ Thank you for trying Futhok, a keyboard for Android that types, swipes and takes
 - On a Samsung phone, Auto Blocker may be on: Settings, Security and privacy, Auto Blocker. Turn it back on afterwards.
 - Google is starting to block apps from developers it hasn't verified, first in some countries. If your phone says so, stop there and tell us which country you are in.
 
+## New in 0.2.5
+- Autocorrect in address bars and other fields where an app turns it off. In such a field the bar above the keys shows **Autocorrect off**: tap it to turn on suggestions and autocorrect there. Futhok remembers it for that kind of field in that app, so Chrome's address bar is one choice and the boxes on web pages another. Tap it again, while the field is empty, to turn it back off. In an address bar, web addresses such as "example.com" are left as you typed them.
+
 ## New in 0.2.4
 - Dictation makes lists: "First, call the bank. Second, email Sam." becomes a numbered list, and items that each start with "bullet" a bulleted one. Pause after each number.
 - Say punctuation aloud: "comma", "question mark", "exclamation point", "open parenthesis" and "close parenthesis". "All caps" puts the next word in capitals. "A period of two weeks" stays as you said it.

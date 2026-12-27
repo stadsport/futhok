@@ -44,3 +44,4 @@ Looked up on 2026-12-23, from [Google's announcement](https://developer.android.
 | 0.2.2 (6) | 2026-12-24 | `8bffe37` | No APK: an App Bundle for Google Play only, `c47908cccba892ee79e2ca980568c8af122d1dbf71ed7e9b4598f7bab5ba5a2f` |
 | 0.2.3 (7) | 2026-12-25 | `301de34` | No APK: an App Bundle for Google Play only, `2cd1b7525ff8745879f8cd55f19a06427a5cfd047bf9c72b3873de0e010194cd` |
 | 0.2.4 (8) | 2026-12-25 | `4c604a5` | No APK: an App Bundle for Google Play only, `ef7bd6cc956df4daac387eb9e92bf67a2ab42d467e15b9cc45c5a55378934868` |
+| 0.2.5 (9) | 2026-12-26 | `34a6adc` | `85a66ba8146abafd28284b7d28b7c0e0405d0a6f2f80fce6bc590ec0b7f8593f`; App Bundle for Google Play `b4212ece97d76ecfbf5e8ea4a3537fbacb60bc5577c3f87b548131d696831de8` |
