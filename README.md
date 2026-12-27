@@ -103,6 +103,10 @@ I developed this project with the help of Claude Code (AI). I direct its develop
 
 The Futhok app icon and logo was drawn by me, without AI assistance. Futhok's app design language and visual style was also hand-drawn & designed, although Futhok's actual visual style and interface was implemented by Claude Code.
 
+### Why make this?
+
+Simply put, I made Futhok for myself, first. I wasn't satisfied with existing options, and I'm too opinionated about what I want. Futhok is also created using agentic coding (AI), and I am reluctant to point generated code I can't personally explain at someone else's existing project. I am a software designer and product manager by day, meaning I understand the stack, the process, deployment, and maintenance, and I make every effort to test Futhok thoroughly; it is my daily driver. That said, on this project am an individual developer, Futhok is free, and it is offered with no warranty or protections of any kind.
+
 
 ## "Futhok"?
 
