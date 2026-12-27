@@ -48,7 +48,7 @@ How it treats your data, in full: [Privacy Policy](PRIVACY.md).
 
 ## Features
 
-- Adaptive auto-correct (with manual tuning)
+- Adaptive self-learning auto-correct with optional manual tuning
 - Intelligent auto-correct weighs likely words and learns from your corrrections
 - On-device voice dictation with automatic cleanup, adding punctuation, removing "ums" and "ahs," and more
 - Dictate corrections and formatting like "scratch that," "new line," or "bullet," to have them performed automatically
