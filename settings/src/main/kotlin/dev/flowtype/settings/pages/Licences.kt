@@ -2,7 +2,7 @@ package dev.flowtype.settings.pages
 
 /**
  * The open source work that ships in the app, for the licences page. THIRD_PARTY.md has the
- * versions; `LicencesTest` checks each text exists and that every bundled font is listed.
+ * versions; `AboutPagesTest` (`everyLicenceHasItsText`, `everyBundledFontIsListed`) checks each text exists and that every bundled font is listed.
  */
 data class Licence(
     /** What it is. */

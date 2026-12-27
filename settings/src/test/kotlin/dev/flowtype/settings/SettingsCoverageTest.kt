@@ -37,7 +37,7 @@ class SettingsCoverageTest {
         "pref_key_use_contacts_dict" to "Google Play allows contacts access only for core functionality (docs/PLAY.md)",
         "screen_gesture" to "the screen itself",
         "screen_advanced" to "the screen itself",
-        "pref_voice_input_key" to "hidden until FlowType has its own voice key",
+        "pref_voice_input_key" to "upstream's voice key; the mic key has its own settings on the Voice Dictation page",
         "configure_dictionaries_key" to "add-on dictionaries are downloads; FlowType ships its own",
         "pref_show_setup_wizard_icon" to "the app icon opens the settings",
         "edit_personal_dictionary" to "a page link on Typing & Swiping",

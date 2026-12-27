@@ -80,7 +80,7 @@ public class DictionaryFacilitatorImpl implements DictionaryFacilitator {
     static {
         DICT_TYPE_TO_CLASS.put(Dictionary.TYPE_USER_HISTORY, UserHistoryDictionary.class);
         DICT_TYPE_TO_CLASS.put(Dictionary.TYPE_USER, UserBinaryDictionary.class);
-        // FlowType: contacts are opt-in (Typing, Suggest contact names), off by default.
+        // Futhok: contact names are off for good (SettingsValues.mUseContactsDict; docs/DECISIONS.md, 2026-12-24).
         DICT_TYPE_TO_CLASS.put(Dictionary.TYPE_CONTACTS, ContactsBinaryDictionary.class);
     }
 

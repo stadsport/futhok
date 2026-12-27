@@ -11,7 +11,7 @@ Wispr Flow-style dictation. Called FlowType until 2026-12-23: the app ID, packag
 - Respect password fields and IME_FLAG_NO_PERSONALIZED_LEARNING.
 
 ## Architecture
-In full: docs/ARCHITECTURE.md. For contributors: docs/DEVELOPERS.md, CONTRIBUTING.md, AGENTS.md (keep them true when the code changes).
+In full: docs/ARCHITECTURE.md. For contributors: developers/ (a guide to each part, start at developers/README.md), CONTRIBUTING.md, AGENTS.md (keep them true when the code changes).
 - :ime  - InputMethodService, keyboard views, LatinIME native dictionary (JNI)
 - :voice - separate process, not isolated (needs GPU/NPU). Owns the mic: Silero VAD, speech-to-text, cleanup LLM (LiteRT/LiteRT-LM)
 - :models - manifest, downloads, SHA-256 checks, bundles, backend self-test and fallback

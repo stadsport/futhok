@@ -43,9 +43,9 @@ import java.util.function.Predicate;
  * written as text with a button, {@link #applyEdit}, to have the cleanup model work them in.
  */
 public final class Dictation {
-    /** The Voice models page's Dictation switch. On by default. */
+    /** The Voice Dictation page's Dictation switch. On by default. */
     public static final String PREF_DICTATION = "flow_dictation";
-    /** The Voice models page's Clean up switch. On by default. */
+    /** The Voice Dictation page's Clean up switch. On by default. */
     public static final String PREF_CLEANUP = "flow_dictation_cleanup";
     /**
      * The Voice Dictation page's Push to Talk switch. On by default. With it, the key is held while

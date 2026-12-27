@@ -83,7 +83,7 @@ Agents are welcome, and much of Futhok was built with one. [AGENTS.md](AGENTS.md
 
 ## Making a release
 
-Only the project's owner signs releases and model lists; the private keys are not in the repository. The steps are in [docs/RELEASES.md](docs/RELEASES.md) and [docs/MODELS.md](docs/MODELS.md), and a fork makes its own keys (see [docs/DEVELOPERS.md](docs/DEVELOPERS.md)).
+Only the project's owner signs releases and model lists; the private keys are not in the repository. The steps are in [docs/RELEASES.md](docs/RELEASES.md) and [docs/MODELS.md](docs/MODELS.md), and a fork makes its own keys (see [developers/README.md](developers/README.md#forking)).
 
 ## Licence
 

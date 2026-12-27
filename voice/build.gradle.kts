@@ -40,7 +40,7 @@ configurations.configureEach {
 // The tests read these files directly, so changes to them must rerun the tests.
 tasks.withType<Test>().configureEach {
     inputs.dir("src/main/assets").withPropertyName("prompt")
-    inputs.file("../eval/cleanup/system_prompt_v2.txt").withPropertyName("evaluatedPrompt")
+    inputs.file("../eval/cleanup/system_prompt_v4.txt").withPropertyName("evaluatedPrompt")
     inputs.file("../app/src/main/AndroidManifest.xml").withPropertyName("appManifest")
     inputs.file("src/main/AndroidManifest.xml").withPropertyName("voiceManifest")
 }

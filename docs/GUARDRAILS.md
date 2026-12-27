@@ -43,7 +43,7 @@ On a device, `tools/privacy/check-network.sh` lists Futhok's running processes a
 
 Numbers and booleans are not looked into, so `word.length()` and counts can be logged. The rule's severity is fatal, so it also runs in release builds.
 
-Upstream LatinIME's other lint findings are recorded in `ime/lint-baseline.xml`, so only new findings fail. Its translation checks are off, since Futhok is English-only for now. Refresh the baseline only after an upstream update, with `./gradlew :ime:updateLintBaseline`, and check that no `LogsTypedText` entry ends up in it.
+Upstream LatinIME's other lint findings are recorded in `ime/lint-baseline.xml`, so only new findings fail. Its translation checks are off: the keyboard's own text is in English only so far. Refresh the baseline only after an upstream update, with `./gradlew :ime:updateLintBaseline`, and check that no `LogsTypedText` entry ends up in it.
 
 Native code: LatinIME's native word dumps (`AKLOGI`, `DUMP_WORD`) only exist when it is compiled with `FLAG_DBG` or `FLAG_DO_PROFILE`, which `ime/src/main/cpp/CMakeLists.txt` never sets.
 
@@ -58,7 +58,7 @@ Native code: LatinIME's native word dumps (`AKLOGI`, `DUMP_WORD`) only exist whe
 
 ## Not covered
 - What a library does inside its own code: the deny-list and manifest checks stop the known offenders and network access, not every library's behaviour.
-- Typed text written to files or sent to other apps: Phase 1 task 7 (privacy behaviour) covers storage.
+- Typed text written to files or sent to other apps: no build check. `PrivacyStorageTest` and `AboutPagesTest` pin where the keyboard stores things ([developers/08-privacy.md](../developers/08-privacy.md)).
 - Log calls that hide typed text behind names the rule doesn't know. Reviews still matter.
 
 ## Tests

@@ -7,7 +7,8 @@
 [Overview](#overview) ·
 [Features](#features) ·
 [Requirements](#requirements) ·
-[Source Code](#source-code)
+[Source Code](#source-code) ·
+[Developers](developers/)
 
 </div>
 
@@ -89,7 +90,7 @@ Reports are public, so please leave out anything private. Futhok never adds anyt
 
 Futhok is open source under the [Apache License 2.0](LICENSE). It is built on the Android Open Source Project's keyboard (LatinIME). Everything it uses, with each licence, is in [THIRD_PARTY.md](THIRD_PARTY.md).
 
-- **Build it and find your way around:** [docs/DEVELOPERS.md](docs/DEVELOPERS.md)
+- **Build it and find your way around:** [developers/](developers/), guides that explain every part of Futhok, for people and for AI coding agents
 - **How it works:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - **Send a change:** [CONTRIBUTING.md](CONTRIBUTING.md)
 - **Report a security problem, in private:** [SECURITY.md](SECURITY.md)

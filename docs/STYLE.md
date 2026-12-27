@@ -99,7 +99,7 @@ Settings, Appearance & Layout (`dev.flowtype.ime.KeyboardStyle`) change the keyb
   phone), or Space Grotesk, Space Mono, Inter, Atkinson Hyperlegible, Nunito (bundled in
   `ime/src/main/assets/fonts`, SIL Open Font License 1.1, from github.com/google/fonts). Keys and
   suggestions use it.
-- **Label size:** 85% to 130% of the theme's key label sizes.
+- **Label size:** 70% to 150% of the theme's key label sizes.
   Those are a share of the key's height, made smaller on keys narrower than 3:4 so that labels follow the
   key's area (`KeyboardStyle.labelShapeScale`): the Fold's outer screen has taller but narrower keys than
   the inner one, and got bigger labels.

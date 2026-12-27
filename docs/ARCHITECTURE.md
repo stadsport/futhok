@@ -52,7 +52,7 @@ Typing has no model in it, and never touches another process.
 
 1. **Touch to key.** The keyboard view finds the key under the finger. Before it does, `TapTargets` shifts the tap by what it has learned about where this user's taps land relative to key centres (`TapModel`: an average for the keyboard and one for each of sixteen regions). Only letters shift.
 2. **Word so far to candidates.** LatinIME's `Suggest` asks the native engine for words that fit the taps, using the touch positions and the key layout (`ProximityInfo`), across three dictionaries: the shipped English one, the user's learned words (typing history), and Android's personal dictionary.
-3. **Autocorrect decision.** Upstream's rule decides whether the best candidate replaces what was typed. Futhok adds three cases upstream doesn't handle:
+3. **Autocorrect decision.** Upstream's rule decides whether the best candidate replaces what was typed. Futhok adds cases upstream doesn't handle (the full order, with `Apostrophes` and the `TapFit` threshold, is in [developers/03-typing.md](../developers/03-typing.md)):
    - `RealWords`: a real word typed for another ("cab" for "can"), changed only when the taps fit the other word nearly as well and the word before makes it far more likely.
    - `SpaceSlips`: a space that landed on the letter above the spacebar, so two words came out as one.
    - `AccentTwins`: a word typed without its accent where both spellings are words ("esta" for "está"), told apart by the word before. Any language; English has next to no such pairs.
@@ -63,7 +63,7 @@ Which fields get suggestions and autocorrect is decided in `InputAttributes`, fr
 
 Swipe typing uses the same engine's gesture decoder with a retuned policy. The emoji suggestions, the clipboard history, the number row and pads, and the layout editor (`KeyboardPlacement`, `KeyWidths`, `SplitTilt`) are all in `dev.flowtype.ime`. The bar above the keys is a row of key-sized places: `KeyWidths` also says which key is in which place and which of the bar's buttons sit among the keys, `BarKeys` which of those buttons there are now, and `BarWords` puts the suggestions in the places left over.
 
-**The dictionary** is built by `tools/dict/` from public corpora, not taken from AOSP, and is committed as `ime/src/dictionary/res/raw/main_en.dict` so the app builds without the source data ([DICTIONARY.md](DICTIONARY.md)). Any change to it, or to the three cases above, must report the typing measurements ([TYPING_EVAL.md](TYPING_EVAL.md)).
+**The dictionary** is built by `tools/dict/` from public corpora, not taken from AOSP, and is committed as `ime/src/dictionary/res/raw/main_en.dict` so the app builds without the source data ([DICTIONARY.md](DICTIONARY.md)). Any change to it, or to the cases above, must report the typing measurements ([TYPING_EVAL.md](TYPING_EVAL.md)).
 
 ## A dictation
 
@@ -96,9 +96,9 @@ Described fully in [MODELS.md](MODELS.md). In short:
 
 | What | Where | Notes |
 | --- | --- | --- |
-| Learned words, kept words, tap averages | App-private files, credential-encrypted | Locked until the first unlock after a restart; the keyboard is Direct Boot aware and works before then with the built-in dictionary |
-| Settings, layout changes | App-private preferences | |
-| Names & Terms (dictation vocabulary) | App-private files | Leave only in an export the user makes |
+| Learned words, kept words | App-private files, credential-encrypted | Locked until the first unlock after a restart; the keyboard is Direct Boot aware and works before then with the built-in dictionary |
+| Settings, tap averages, Names & Terms (dictation vocabulary) | App-private preferences, credential-encrypted (`FlowPrefs`) | Names & Terms leave only in an export the user makes |
+| Keyboard size, position and key widths | Device-protected preferences | On purpose, so the keyboard has its layout before the first unlock (`KeyboardPlacement`, `KeyWidths`) |
 | Voice models | `files/models` | Deleted from the Voice Dictation page or with the app |
 | Dictated audio, transcripts, translator texts, clipboard history | Memory only | Never written to a file or a log |
 
@@ -120,4 +120,4 @@ All of it is excluded from backups and device transfers (`allowBackup="false"` a
 
 ## The vendored keyboard
 
-`third_party/latinime` is AOSP LatinIME at the version in [THIRD_PARTY.md](../THIRD_PARTY.md), changed in place. Every change is marked with a comment starting `FlowType:` or `Futhok:`, so the difference from upstream can be found with a search. New behaviour goes into `dev.flowtype.ime` and is called from a marked hook, which keeps the changes to upstream small. Upstream features that conflict with the rules were removed: dictionary downloads, account sync, contacts, the spell checker, and their permissions.
+`third_party/latinime` is AOSP LatinIME at the version in [THIRD_PARTY.md](../THIRD_PARTY.md), changed in place. Every change is marked with a comment starting `FlowType:` or `Futhok:`, so the difference from upstream can be found with a search. New behaviour goes into `dev.flowtype.ime` and is called from a marked hook, which keeps the changes to upstream small. Upstream features that conflict with the rules were removed: dictionary downloads, account sync, the spell checker, and their permissions. Contact names are turned off for good (`SettingsValues.mUseContactsDict`) and the contacts permission is gone; upstream's contacts dictionary class is still in the tree, unused.

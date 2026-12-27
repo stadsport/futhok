@@ -34,6 +34,8 @@ Also never:
 | Build checks and lint rules | `build-logic/`, `lint-checks/` | [docs/GUARDRAILS.md](docs/GUARDRAILS.md) |
 | Why something is the way it is | | [docs/DECISIONS.md](docs/DECISIONS.md), `docs/phases/` |
 
+[developers/](developers/README.md) has a guide to each of these areas: read the one for your task before you change it, and update it in the same commit when what it says changes.
+
 `third_party/latinime` is about 2,700 files of upstream code. Search it; don't read it through. Futhok's changes there are marked with comments starting `FlowType:` or `Futhok:`.
 
 ## Commands
