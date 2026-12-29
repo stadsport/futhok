@@ -10,7 +10,7 @@ Futhok is a keyboard for Android with offline voice dictation and translation. I
 
 **What you type.** It is never sent anywhere and never written to logs. To improve suggestions, Futhok remembers words you type and averages of where your taps land, in its own private storage on your phone. Both can be turned off in its settings (Learn from Your Typing, Adapt to Where You Tap). In password fields, and in fields that ask keyboards not to learn, such as incognito tabs, it shows no suggestions and learns nothing.
 
-**The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. If you are still speaking when you let go or tap, it hears out the word, a fifth of a second. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in.
+**The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. If you are still speaking when you let go or tap, it hears out the word, a fifth of a second. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in. To help if you report a problem, Futhok keeps how long your last 10 dictations took: times, word counts and whether the text was tidied up, never the words or the app.
 
 **Cleanup and translation.** If you use them, a second model on your phone tidies dictated text or translates the text in the translator's box. It runs in a part of Futhok that Android blocks from the internet. The texts are held only in memory. So that a name comes out the same way when you say it again, names in what you dictated are kept in memory for ten minutes, for the field you are typing in.
 
@@ -37,7 +37,7 @@ The files that can be downloaded, and nothing else:
 
 These are files of numbers that Futhok runs itself. They are not services: once downloaded they work with no connection, in the parts of Futhok that Android blocks from the internet, and their makers receive nothing from your phone. Futhok checks each file against a signed list before using it.
 
-**Report a Problem** opens a page on GitHub in your browser, with your Futhok version, Android version and phone model filled in for you to read first. Nothing is sent unless you submit the report there, under GitHub's own privacy policy.
+**Report a Problem** opens a page on GitHub in your browser, with your Futhok version, Android version, phone model and its memory, where each voice model runs, and the times of your last 10 dictations filled in for you to read first. Nothing is sent unless you submit the report there, under GitHub's own privacy policy.
 
 ## Sharing
 
@@ -45,7 +45,7 @@ Futhok shares no data with anyone, including its developer. There is nothing to 
 
 ## Keeping and deleting
 
-Everything Futhok remembers is on your phone: learned words, where your taps land, your Names & Terms, your settings, the downloaded models and, if you choose to keep copied text for longer than an hour, your clipboard history. It is left out of phone backups and transfers. You can erase the learned words in Futhok's settings under Data & Privacy, and removing the app or clearing its data in Android's settings deletes everything. As no data reaches the developer, there is nothing for the developer to delete.
+Everything Futhok remembers is on your phone: learned words, where your taps land, your Names & Terms, your settings, the downloaded models, the times of your last 10 dictations and, if you choose to keep copied text for longer than an hour, your clipboard history. It is left out of phone backups and transfers. You can erase the learned words in Futhok's settings under Data & Privacy, and removing the app or clearing its data in Android's settings deletes everything. As no data reaches the developer, there is nothing for the developer to delete.
 
 ## Security
 
