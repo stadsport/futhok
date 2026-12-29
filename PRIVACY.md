@@ -1,6 +1,6 @@
 # Futhok Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 28 December 2026
 
 Futhok is a keyboard for Android with offline voice dictation and translation. It is made by the developer of this repository (GitHub: stadsport).
 
@@ -12,11 +12,11 @@ Futhok is a keyboard for Android with offline voice dictation and translation. I
 
 **The microphone.** Futhok listens only from when you start dictation with the mic key until you let go of it or tap it again, move the cursor, type, or close the keyboard. If you are still speaking when you let go or tap, it hears out the word, a fifth of a second. While it listens, the bar above the keys shows it. Your speech is turned into text on your phone. The sound is held only in memory while you dictate; it is never saved, sent anywhere or logged, and neither is the text it becomes, apart from what goes into the field you are typing in.
 
-**Cleanup and translation.** If you use them, a second model on your phone tidies dictated text or translates the text in the translator's box. It runs in a part of Futhok that Android blocks from the internet. The texts are held only in memory.
+**Cleanup and translation.** If you use them, a second model on your phone tidies dictated text or translates the text in the translator's box. It runs in a part of Futhok that Android blocks from the internet. The texts are held only in memory. So that a name comes out the same way when you say it again, names in what you dictated are kept in memory for ten minutes, for the field you are typing in.
 
 **Reading aloud.** The translator's speakers read a text aloud only when you tap one. For that, Futhok hands the text to your phone's text-to-speech app, which is usually Google's. Futhok asks it to use only voices on the phone and not to go online, but that app is not part of Futhok and has its own privacy policy.
 
-**The clipboard.** Futhok looks at what you copy only if you turn on Clipboard History, which is off unless you do. It then keeps the last 20 texts for an hour each, in memory only.
+**The clipboard.** Futhok looks at what you copy only if you turn on Clipboard History, which is off unless you do. It then keeps the last 20 texts for an hour each, in memory only, or only the latest if you choose that. If you choose to keep them for 4 hours, a day or a week, they are also saved on your phone, encrypted, so that they last through a restart. That file is never backed up or sent anywhere, and choosing an hour or less, turning Clipboard History off or clearing it deletes it. Futhok leaves out what apps mark as sensitive, as password managers do, and what you copy in a password field.
 
 **Your personal dictionary.** Words you add go into Android's own personal dictionary, which other keyboards on your phone can read too.
 
@@ -45,11 +45,11 @@ Futhok shares no data with anyone, including its developer. There is nothing to 
 
 ## Keeping and deleting
 
-Everything Futhok remembers is on your phone: learned words, where your taps land, your Names & Terms, your settings and the downloaded models. It is left out of phone backups and transfers. You can erase the learned words in Futhok's settings under Data & Privacy, and removing the app or clearing its data in Android's settings deletes everything. As no data reaches the developer, there is nothing for the developer to delete.
+Everything Futhok remembers is on your phone: learned words, where your taps land, your Names & Terms, your settings, the downloaded models and, if you choose to keep copied text for longer than an hour, your clipboard history. It is left out of phone backups and transfers. You can erase the learned words in Futhok's settings under Data & Privacy, and removing the app or clearing its data in Android's settings deletes everything. As no data reaches the developer, there is nothing for the developer to delete.
 
 ## Security
 
-Learned words are kept in storage that Android encrypts and keeps locked until you first unlock the phone after it starts. Model downloads use HTTPS, and every file is checked against a signed list before it is used.
+Learned words are kept in storage that Android encrypts and keeps locked until you first unlock the phone after it starts. Saved clipboard history is encrypted as well, with a key that Android keeps for Futhok and that never leaves the phone. Model downloads use HTTPS, and every file is checked against a signed list before it is used.
 
 ## Children
 
