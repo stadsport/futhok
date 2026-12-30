@@ -14,7 +14,7 @@
 
 ## Overview
 
-Futhok is a predictive software keyboard for Android which features adaptive autocorrect, swipe/glide/gesture typing, split wide layouts with an optional, adjustable ergonomic tilt, a layout editor, completely offline voice dictation with smart formatting and cleanup support, a built-in, in-line translator with both voice dictation and text-to-speech, and full TalkBack accessibility support. Aside from downloading its voice models during setup, Futhok operates completely offline, it does not store or track any of your data (including voice data), does not require a login, it contains no ads, it is open source, and it is free forever.
+Futhok is a predictive software keyboard for Android which features adaptive autocorrect, swipe/glide/gesture typing, split wide layouts with an optional, adjustable ergonomic tilt, a layout editor, completely offline voice dictation with smart formatting and cleanup support, a built-in, in-line translator with both voice dictation and text-to-speech, full TalkBack accessibility support, and more. Aside from downloading its voice models during setup, Futhok operates completely offline, it does not store or track any of your data (including voice and typing data), does not require a login, it contains no ads, it is open source, and it is free forever.
 
 Today's keyboards rewrite your text with AI in the cloud, collect metrics on how you type, do who-knows-what with your voice, and ship an autocorrect system that seems to get worse by the day. Futhok is designed from the ground up to be fast, private and entirely offline, and to work for *you*, not for shareholders.
 
